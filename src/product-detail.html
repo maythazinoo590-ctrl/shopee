@@ -6,106 +6,88 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Shopee - Product Details</title>
 
-    <!-- Tailwind CSS -->
-    <!--  <script src="https://cdn.tailwindcss.com"></script> -->
-
-    <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-    <!-- <link href="./src/output.css" rel="stylesheet"> -->
     <link href="./output.css" rel="stylesheet">
 </head>
 
-
-<body class="bg-gray-100">
+<body class="bg-gray-100 overflow-x-hidden">
 
     <!-- Reusable Header -->
     <div id="header"></div>
-
     <script src="./js/header.js"></script>
 
-
-    <div class="max-w-5xl mx-auto px-3 py-4 text-xs text-gray-600">
+    <!-- Breadcrumb -->
+    <div class="w-full max-w-7xl mx-auto px-3 py-4 text-xs text-gray-600">
 
         <div class="flex flex-wrap items-center gap-2">
 
             <a href="index.html" class="text-blue-600">Shopee</a>
-
             <i class="fa-solid fa-chevron-right text-gray-400"></i>
 
-            <a href="#" class="text-blue-600">Beauty & Personal Care</a>
-
+            <a href="#" class="text-blue-600">Mobile and Tablets</a>
             <i class="fa-solid fa-chevron-right text-gray-400"></i>
 
-            <a href="#" class="text-blue-600">Make up</a>
-
+            <a href="#" class="text-blue-600">Mobile</a>
             <i class="fa-solid fa-chevron-right text-gray-400"></i>
 
-            <a href="#" class="text-blue-600">Foundation</a>
-
+            <a href="#" class="text-blue-600">Others</a>
             <i class="fa-solid fa-chevron-right text-gray-400"></i>
 
             <span id="productBreadcrumb" class="text-gray-700">
-                Product
+                vivo Y05 (4+64/128GB)
             </span>
 
         </div>
-
     </div>
 
-
     <!-- Product Detail -->
+    <div class="w-full max-w-7xl mx-auto px-2 sm:px-3">
 
-    <div class="max-w-5xl mx-auto px-3">
+        <div class="bg-white rounded-sm p-3 sm:p-4 md:p-5 shadow-sm">
 
-        <div class="bg-white rounded-sm p-4 md:p-5 shadow-sm">
-
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
 
                 <!-- Left Side -->
-
-                <div>
+                <div class="min-w-0">
 
                     <!-- Main Product Image -->
-                    <div class="relative w-full aspect-square overflow-hidden">
+                    <div class="relative w-full aspect-square overflow-hidden bg-white">
 
-                        <img id="mainImage" class="w-full h-full object-contain" alt="Product image">
+                        <img id="galleryMainImage" src="./assets/main/phone.webp" alt="Product image"
+                            class="w-full h-full object-contain">
 
                     </div>
 
                     <!-- Thumbnail Images -->
-                    <div id="productGallery" class="grid grid-cols-5 gap-2 mt-3">
+                    <div id="galleryThumbnails" class="grid grid-cols-5 gap-1.5 sm:gap-2 mt-3">
                     </div>
 
-
-
-
                     <!-- Share & Favorite -->
-                    <div class="flex items-center justify-between mt-6 px-3">
+                    <div class="flex flex-wrap items-center justify-between gap-3 mt-4 sm:mt-6 px-1 sm:px-3">
 
-                        <div class="flex items-center gap-3">
+                        <div class="flex items-center gap-2 sm:gap-3">
 
-                            <span class="text-sm">Share:</span>
+                            <span class="text-xs sm:text-sm">Share:</span>
 
-                            <a href="#" class="text-blue-500 text-xl">
+                            <a href="#" class="text-blue-500 text-lg sm:text-xl">
                                 <i class="fa-brands fa-facebook-messenger"></i>
                             </a>
 
-                            <a href="#" class="text-blue-600 text-xl">
+                            <a href="#" class="text-blue-600 text-lg sm:text-xl">
                                 <i class="fa-brands fa-facebook"></i>
                             </a>
 
-                            <a href="#" class="text-red-600 text-xl">
+                            <a href="#" class="text-red-600 text-lg sm:text-xl">
                                 <i class="fa-brands fa-pinterest"></i>
                             </a>
 
-                            <a href="#" class="text-black text-xl">
+                            <a href="#" class="text-black text-lg sm:text-xl">
                                 <i class="fa-brands fa-x-twitter"></i>
                             </a>
 
                         </div>
 
-
-                        <button onclick="toggleFavorite()" class="flex items-center gap-2 text-sm">
+                        <button onclick="toggleFavorite()" class="flex items-center gap-2 text-xs sm:text-sm">
 
                             <i id="heartIcon" class="fa-regular fa-heart text-red-500 text-xl"></i>
 
@@ -114,30 +96,30 @@
                         </button>
 
                     </div>
-
                 </div>
 
-
                 <!-- Right Side -->
-
-                <div>
+                <div class="min-w-0">
 
                     <!-- Product Name -->
-                    <div class="flex items-start gap-2">
+                    <div class="flex items-start gap-2 flex-wrap">
 
-                        <span id="productShopBadge" class="bg-[#d0011b] text-white text-xs px-2 py-1 mt-1">
+                        <span id="productShopBadge" class="bg-[#d0011b] text-white text-xs px-2 py-1 mt-1 shrink-0">
                             Mall
                         </span>
 
-                        <h1 id="productName" class="text-lg text-gray-800 leading-7">Product</h1>
+                        <h1 id="productName"
+                            class="text-base sm:text-lg text-gray-800 leading-6 sm:leading-7 break-words min-w-0">
+                            Product
+                        </h1>
 
                     </div>
 
-
                     <!-- Rating -->
-                    <div class="flex flex-wrap items-center gap-3 mt-3 text-sm">
+                    <div class="flex flex-wrap items-center gap-2 sm:gap-3 mt-3 text-xs sm:text-sm">
 
                         <div class="flex items-center gap-1">
+
                             <span class="underline decoration-[#ee4d2d] text-gray-800">
                                 4.9
                             </span>
@@ -149,6 +131,7 @@
                                 <i class="fa-solid fa-star"></i>
                                 <i class="fa-solid fa-star"></i>
                             </div>
+
                         </div>
 
                         <span class="text-gray-300">|</span>
@@ -167,30 +150,29 @@
 
                     </div>
 
-
                     <!-- Price -->
-                    <div class="bg-gray-50 mt-4 p-4 flex flex-wrap items-center gap-3">
+                    <div class="bg-gray-50 mt-3 sm:mt-4 p-3 sm:p-4 flex flex-wrap items-center gap-2 sm:gap-3">
 
-                        <span id="productPrice" class="text-2xl text-[#ee4d2d]">฿0</span>
+                        <span id="productPrice" class="text-xl sm:text-2xl text-[#ee4d2d]">฿0</span>
 
-                        <span id="productOriginalPrice" class="text-sm text-gray-400 line-through"></span>
+                        <span id="productOriginalPrice" class="text-xs sm:text-sm text-gray-400 line-through"></span>
 
                         <span id="productDiscount" class="bg-[#ee4d2d]/10 text-[#ee4d2d] text-xs px-2 py-1"></span>
 
                     </div>
 
-
                     <!-- Shipping -->
-                    <div class="grid grid-cols-[100px_1fr] gap-3 mt-6 px-4">
+                    <div
+                        class="grid grid-cols-[80px_minmax(0,1fr)] sm:grid-cols-[100px_minmax(0,1fr)] gap-2 sm:gap-3 mt-5 sm:mt-6 px-1 sm:px-4">
 
-                        <span class="text-sm text-gray-500">
+                        <span class="text-xs sm:text-sm text-gray-500">
                             Shipping
                         </span>
 
-                        <div class="text-sm">
+                        <div class="text-xs sm:text-sm min-w-0">
 
                             <div class="text-teal-600">
-                                <i class="fa-solid fa-truck-fast mr-2"></i>
+                                <i class="fa-solid fa-truck-fast mr-1 sm:mr-2"></i>
                                 8 Nov - 10 Nov
                                 <i class="fa-solid fa-chevron-right text-xs ml-1"></i>
                             </div>
@@ -204,20 +186,19 @@
                             </p>
 
                         </div>
-
                     </div>
 
-
                     <!-- Shopping Guarantee -->
-                    <div class="grid grid-cols-[100px_1fr] gap-3 mt-8 px-4">
+                    <div
+                        class="grid grid-cols-[80px_minmax(0,1fr)] sm:grid-cols-[100px_minmax(0,1fr)] gap-2 sm:gap-3 mt-6 sm:mt-8 px-1 sm:px-4">
 
-                        <span class="text-sm text-gray-500">
+                        <span class="text-xs sm:text-sm text-gray-500">
                             Shopping Guarantee
                         </span>
 
-                        <div class="text-sm text-gray-800">
+                        <div class="text-xs sm:text-sm text-gray-800 min-w-0 break-words">
 
-                            <i class="fa-solid fa-shield-halved text-red-500 mr-2"></i>
+                            <i class="fa-solid fa-shield-halved text-red-500 mr-1 sm:mr-2"></i>
 
                             15 Days Free Return · 100% Authentic
                             · Special Deals · Cheap on Shopee
@@ -226,21 +207,28 @@
 
                     </div>
 
+                    <!-- Description -->
+                    <div
+                        class="grid grid-cols-[80px_minmax(0,1fr)] sm:grid-cols-[100px_minmax(0,1fr)] gap-2 sm:gap-3 mt-6 sm:mt-8 px-1 sm:px-4">
 
-                    <div class="grid grid-cols-[100px_1fr] gap-3 mt-8 px-4">
-                        <span class="text-sm text-gray-500">Description</span>
-                        <p id="productDescription" class="text-sm text-gray-800"></p>
+                        <span class="text-xs sm:text-sm text-gray-500">
+                            Description
+                        </span>
+
+                        <p id="productDescription" class="text-xs sm:text-sm text-gray-800 min-w-0 break-words">
+                        </p>
+
                     </div>
 
-
                     <!-- Quantity -->
-                    <div class="grid grid-cols-[100px_1fr] gap-3 mt-8 px-4">
+                    <div
+                        class="grid grid-cols-[80px_minmax(0,1fr)] sm:grid-cols-[100px_minmax(0,1fr)] gap-2 sm:gap-3 mt-6 sm:mt-8 px-1 sm:px-4">
 
-                        <span class="text-sm text-gray-500">
+                        <span class="text-xs sm:text-sm text-gray-500">
                             Quantity
                         </span>
 
-                        <div class="flex items-center gap-3">
+                        <div class="flex flex-wrap items-center gap-2 sm:gap-3">
 
                             <div class="flex items-center border border-gray-200">
 
@@ -249,7 +237,7 @@
                                 </button>
 
                                 <input id="quantity" type="text" value="1" readonly
-                                    class="w-12 h-8 text-center text-sm outline-none border-x border-gray-200">
+                                    class="w-10 sm:w-12 h-8 text-center text-sm outline-none border-x border-gray-200">
 
                                 <button onclick="changeQuantity(1)" class="w-8 h-8 text-gray-500 hover:bg-gray-100">
                                     +
@@ -262,24 +250,21 @@
                             </span>
 
                         </div>
-
                     </div>
 
-
                     <!-- Buttons -->
-                    <div class="flex flex-wrap gap-3 mt-8 px-4">
+                    <div class="flex flex-wrap gap-2 sm:gap-3 mt-6 sm:mt-8 px-1 sm:px-4">
 
                         <button onclick="addToCart()"
-                            class="flex-1 min-w-37.5 border border-[#ee4d2d] bg-[#ee4d2d]/10 text-[#ee4d2d] py-3 hover:bg-[#ee4d2d]/20">
+                            class="flex-1 min-w-0 sm:min-w-37.5 border border-[#ee4d2d] bg-[#ee4d2d]/10 text-[#ee4d2d] py-2.5 sm:py-3 px-2 text-xs sm:text-sm hover:bg-[#ee4d2d]/20">
 
-                            <i class="fa-solid fa-cart-plus mr-2"></i>
-
+                            <i class="fa-solid fa-cart-plus mr-1 sm:mr-2"></i>
                             Add To Cart
 
                         </button>
 
                         <button onclick="buyNow()"
-                            class="flex-1 min-w-37.5 bg-[#d0011b] text-white py-3 hover:bg-[#b80018]">
+                            class="flex-1 min-w-0 sm:min-w-37.5 bg-[#d0011b] text-white py-2.5 sm:py-3 px-2 text-xs sm:text-sm hover:bg-[#b80018]">
 
                             Buy Now
 
@@ -288,286 +273,309 @@
                     </div>
 
                 </div>
-
             </div>
-
         </div>
 
         <!-- Shop Information -->
-
-        <div class="bg bg-white mt-5 flex items-center w-full border-y border-gray-200 px-8 py-7 gap-6">
+        <div
+            class="bg-white mt-5 flex flex-col lg:flex-row items-stretch lg:items-center w-full border-y border-gray-200 px-3 sm:px-5 lg:px-8 py-4 sm:py-7 gap-4 sm:gap-6">
 
             <!-- Left: Seller Profile -->
-            <div class="flex items-center gap-5 w-[32%] border-r border-gray-200 pr-6">
+            <div
+                class="flex items-center gap-3 sm:gap-5 w-full lg:w-[32%] border-b lg:border-b-0 lg:border-r border-gray-200 pb-4 lg:pb-0 lg:pr-6">
 
                 <!-- Profile Image -->
-                <div class="w-20 h-20 shrink-0 rounded-full border bg-gray-100 flex items-center justify-center">
-                    <i class="fa-regular fa-user text-3xl text-gray-400"></i>
+                <div
+                    class="w-14 h-14 sm:w-20 sm:h-20 shrink-0 rounded-full border bg-gray-100 flex items-center justify-center">
+
+                    <i class="fa-regular fa-user text-2xl sm:text-3xl text-gray-400"></i>
+
                 </div>
 
                 <!-- Profile Details -->
                 <div class="flex-1 min-w-0">
 
-                    <h3 class="font-medium text-base">
+                    <h3 class="font-medium text-sm sm:text-base break-words">
                         chaoyue99.th
                     </h3>
 
-                    <p class="text-sm text-gray-500">
+                    <p class="text-xs sm:text-sm text-gray-500">
                         Active 55 Minutes Ago
                     </p>
 
                     <!-- Buttons -->
-                    <div class="flex gap-2 mt-2">
+                    <div class="flex flex-wrap gap-2 mt-2">
 
-                        <button class="border border-[#ee4d2d] text-[#ee4d2d] px-3 py-2 text-sm">
+                        <button
+                            class="border border-[#ee4d2d] text-[#ee4d2d] px-2 sm:px-3 py-1.5 sm:py-2 text-xs sm:text-sm">
+
                             <i class="fa-solid fa-message"></i>
                             Chat Now
+
                         </button>
 
-                        <button class="border border-gray-300 text-gray-600 px-3 py-2 text-sm">
+                        <button
+                            class="border border-gray-300 text-gray-600 px-2 sm:px-3 py-1.5 sm:py-2 text-xs sm:text-sm">
+
                             <i class="fa-solid fa-store"></i>
                             View Shop
+
                         </button>
 
                     </div>
                 </div>
             </div>
 
-
             <!-- Right: Seller Information -->
-            <div class="flex-1 grid grid-cols-3 gap-x-8 gap-y-5">
+            <div
+                class="flex-1 min-w-0 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-x-6 lg:gap-x-8 gap-y-4 sm:gap-y-5">
 
                 <!-- Column 1 -->
-                <div class="flex flex-col gap-4">
+                <div class="flex flex-col gap-3 sm:gap-4 min-w-0">
 
-                    <div class="flex justify-between items-center">
-                        <span class="text-sm text-gray-400">Ratings</span>
-                        <span class="text-sm text-[#ee4d2d]">1.4k</span>
+                    <div class="flex flex-wrap justify-between items-center gap-1">
+                        <span class="text-xs sm:text-sm text-gray-400">Ratings</span>
+                        <span class="text-xs sm:text-sm text-[#ee4d2d]">1.4k</span>
                     </div>
 
-                    <div class="flex justify-between items-center">
-                        <span class="text-sm text-gray-400">Products</span>
-                        <span class="text-sm text-[#ee4d2d]">370</span>
+                    <div class="flex flex-wrap justify-between items-center gap-1">
+                        <span class="text-xs sm:text-sm text-gray-400">Products</span>
+                        <span class="text-xs sm:text-sm text-[#ee4d2d]">370</span>
                     </div>
 
                 </div>
-
 
                 <!-- Column 2 -->
-                <div class="flex flex-col gap-4">
+                <div class="flex flex-col gap-3 sm:gap-4 min-w-0">
 
-                    <div class="flex justify-between items-center">
-                        <span class="text-sm text-gray-400">Response Rate</span>
-                        <span class="text-sm text-[#ee4d2d]">100%</span>
+                    <div class="flex flex-wrap justify-between items-center gap-1">
+                        <span class="text-xs sm:text-sm text-gray-400">Response Rate</span>
+                        <span class="text-xs sm:text-sm text-[#ee4d2d]">100%</span>
                     </div>
 
-                    <div class="flex justify-between items-center">
-                        <span class="text-sm text-gray-400">Response Time</span>
-                        <span class="text-sm text-[#ee4d2d]">within hours</span>
+                    <div class="flex flex-wrap justify-between items-center gap-1">
+                        <span class="text-xs sm:text-sm text-gray-400">Response Time</span>
+                        <span class="text-xs sm:text-sm text-[#ee4d2d]">within hours</span>
                     </div>
 
                 </div>
 
-
                 <!-- Column 3 -->
-                <div class=" flex flex-col gap-4">
+                <div class="flex flex-col gap-3 sm:gap-4 min-w-0">
 
-                    <div class="flex justify-between items-center">
-                        <span class="text-sm text-gray-400">Joined</span>
-                        <span class="text-sm text-[#ee4d2d]">28 months ago</span>
+                    <div class="flex flex-wrap justify-between items-center gap-1">
+                        <span class="text-xs sm:text-sm text-gray-400">Joined</span>
+                        <span class="text-xs sm:text-sm text-[#ee4d2d]">28 months ago</span>
                     </div>
 
-                    <div class="flex justify-between items-center">
-                        <span class="text-sm text-gray-400">Follower</span>
-                        <span class="text-sm text-[#ee4d2d]">197</span>
+                    <div class="flex flex-wrap justify-between items-center gap-1">
+                        <span class="text-xs sm:text-sm text-gray-400">Follower</span>
+                        <span class="text-xs sm:text-sm text-[#ee4d2d]">197</span>
                     </div>
 
                 </div>
 
             </div>
-
         </div>
 
         <!-- Product Specification -->
-        <div class="bg bg-white mt-5 w-full border-y border-gray-200 px-8 py-7 gap-6">
-            <div class="bg-gray-200 w-full h-10 px-2 py-2 font-bold">Product Specifications</div>
+        <div class="bg-white mt-5 w-full border-y border-gray-200 px-3 sm:px-5 md:px-8 py-4 sm:py-7">
+
+            <div class="bg-gray-200 w-full min-h-10 px-2 py-2 font-bold text-sm sm:text-base">
+                Product Specifications
+            </div>
 
             <!-- Second Div -->
-            <div class="flex gap-x-30 ">
-                <div class="flex flex-col space-y-5.5">
-                    <span class="text-gray-400">Category</span>
-                    <span class="text-gray-400">Stock</span>
-                    <span class="text-gray-400">Shops Form</span>
+            <div
+                class="grid grid-cols-[minmax(100px,0.7fr)_minmax(0,1.5fr)] sm:flex sm:gap-x-10 md:gap-x-20 lg:gap-x-30 gap-y-3 mt-4">
+
+                <div class="flex flex-col space-y-4 sm:space-y-5">
+                    <span class="text-gray-400 text-xs sm:text-sm">Category</span>
+                    <span class="text-gray-400 text-xs sm:text-sm">Stock</span>
+                    <span class="text-gray-400 text-xs sm:text-sm">Shops Form</span>
                 </div>
-                <div class="flex flex-col space-y-5.5">
-                    <span class="text-blue-800">Shopee <span class="text-black"> > </span> Electronic Accessories <span
-                            class="text-black"> > </span>Others</span>
-                    <span class="text-gray-400">INSTOCK</span>
-                    <span class="text-gray-400">Overseas</span>
+
+                <div class="flex flex-col space-y-4 sm:space-y-5 min-w-0 break-words">
+                    <span class="text-blue-800 text-xs sm:text-sm">
+                        Shopee <span class="text-black"> &gt; </span>
+                        Electronic Accessories <span class="text-black"> &gt; </span>Others
+                    </span>
+                    <span class="text-gray-400 text-xs sm:text-sm">INSTOCK</span>
+                    <span class="text-gray-400 text-xs sm:text-sm">Overseas</span>
                 </div>
+
             </div>
 
             <!-- Product Description -->
-            <div class="bg-gray-200 w-full h-10 px-2 py-2 font-bold mt-5">Product Description</div>
-            <p id="longDescription" class="mt-5"></p>
+            <div class="bg-gray-200 w-full min-h-10 px-2 py-2 font-bold mt-4 sm:mt-5 text-sm sm:text-base">
+                Product Description
+            </div>
+
+            <p id="longDescription" class="mt-3 sm:mt-5 text-sm sm:text-base break-words"></p>
 
         </div>
-
 
         <!-- From the same shop -->
-
-        <div class="mt-5 px-4 py-4">
-            <span class="text-gray-500 font-bold">FROM THE SAME SHOP</span>
-
+        <div class="mt-4 sm:mt-5 px-2 sm:px-4 py-3 sm:py-4">
+            <span class="text-gray-500 font-bold text-sm sm:text-base">
+                FROM THE SAME SHOP
+            </span>
         </div>
 
-        <div id="flashViewport" class="relative px-3 pb-4 overflow-hidden">
+        <div id="flashViewport" class="relative px-8 sm:px-10 pb-4 overflow-hidden">
 
             <!-- Left Button -->
-            <button onclick="scrollFlashProducts(-1)" class="absolute left-0 top-1/2 -translate-y-1/2 z-10
-        bg-white shadow-md rounded-full w-9 h-9
-        flex items-center justify-center text-gray-600
-        hover:text-[#ee4d2d]">
+            <button onclick="scrollFlashProducts(-1)"
+                class="absolute left-0 top-1/2 -translate-y-1/2 z-10 bg-white shadow-md rounded-full w-7 h-7 sm:w-9 sm:h-9 flex items-center justify-center text-gray-600 hover:text-[#ee4d2d]">
 
                 <i class="fa-solid fa-chevron-left"></i>
+
             </button>
 
-            <!-- PRODUCT SLIDER -->
-            <div id="flashSlider" class="flex gap-4 transition-transform duration-500 ease-in-out">
+            <!-- Product Slider -->
+            <div id="flashSlider" class="flex gap-3 sm:gap-4 transition-transform duration-500 ease-in-out">
             </div>
 
             <!-- Right Button -->
-            <button onclick="scrollFlashProducts(1)" class="absolute right-0 top-1/2 -translate-y-1/2 z-10
-        bg-white shadow-md rounded-full w-9 h-9
-        flex items-center justify-center text-gray-600
-        hover:text-[#ee4d2d]">
+            <button onclick="scrollFlashProducts(1)"
+                class="absolute right-0 top-1/2 -translate-y-1/2 z-10 bg-white shadow-md rounded-full w-7 h-7 sm:w-9 sm:h-9 flex items-center justify-center text-gray-600 hover:text-[#ee4d2d]">
 
                 <i class="fa-solid fa-chevron-right"></i>
+
             </button>
 
         </div>
 
-        <!-- You may also like  -->
-        <div class="px-3">
-            <span class="text-gray-500 font-bold">YOU MAY ALSO LIKE</span>
+        <!-- You May Also Like -->
+        <div class="px-2 sm:px-3">
+            <span class="text-gray-500 font-bold text-sm sm:text-base">
+                YOU MAY ALSO LIKE
+            </span>
         </div>
-        <div class="w-full max-w-8xl mx-auto px-3 mt-5 mb-10">
+
+        <div class="w-full max-w-8xl mx-auto px-2 sm:px-3 mt-4 sm:mt-5 mb-6 sm:mb-10">
+
             <div class="bg-white shadow-lg">
 
                 <!-- Product Grid -->
                 <div id="productRecommendations"
-                    class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-0.5 bg-gray-200">
+                    class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gap-0.5 bg-gray-200">
                 </div>
-
-
-
-
 
             </div>
         </div>
+
     </div>
-    <div class=" flex justify-center items-center mt-5 mb-5">
-        <button class="bg-white border border-gray-300 px-20 py-1 text-center">Login To See More</button>
+
+    <!-- Login To See More -->
+    <div class="flex justify-center items-center mt-5 mb-5 px-3">
+
+        <button
+            class="bg-white border border-gray-300 w-full max-w-xs sm:max-w-md px-4 sm:px-20 py-2 text-center text-sm">
+            Login To See More
+        </button>
+
     </div>
+
     <div class="border border-2 border-[#ee4d2d]"></div>
 
     <!-- Related Products -->
     <div>
-        <div class="max-w-7xl mx-auto mt-6 300 p-8">
 
-            <h2 class="text-xl font-semibold text-gray-700 mb-6">
+        <div class="max-w-7xl mx-auto mt-6 px-3 sm:px-5 md:p-8">
+
+            <h2 class="text-lg sm:text-xl font-semibold text-gray-700 mb-4 sm:mb-6">
                 Related Products
             </h2>
 
-            <div class="space-y-3 text-sm">
+            <div class="space-y-3 text-xs sm:text-sm">
 
-                <div class="flex justify-between hover:text-[#ee4d2d] cursor-pointer">
-                    <span>1. LCD Screen Display for OnePlus 11 Pro X3 X5</span>
-                    <span class="font-medium">฿550</span>
+                <div class="flex flex-wrap justify-between gap-2 hover:text-[#ee4d2d] cursor-pointer">
+                    <span class="min-w-0 flex-1 break-words">1. LCD Screen Display for OnePlus 11 Pro X3 X5</span>
+                    <span class="font-medium shrink-0">฿550</span>
                 </div>
 
-                <div class="flex justify-between hover:text-[#ee4d2d] cursor-pointer">
-                    <span>2. OPPO A15/A15S LCD Touch Screen</span>
-                    <span class="font-medium">฿239</span>
+                <div class="flex flex-wrap justify-between gap-2 hover:text-[#ee4d2d] cursor-pointer">
+                    <span class="min-w-0 flex-1 break-words">2. OPPO A15/A15S LCD Touch Screen</span>
+                    <span class="font-medium shrink-0">฿239</span>
                 </div>
 
-                <div class="flex justify-between hover:text-[#ee4d2d] cursor-pointer">
-                    <span>3. Redmi 9T LCD Display</span>
-                    <span class="font-medium">฿397</span>
+                <div class="flex flex-wrap justify-between gap-2 hover:text-[#ee4d2d] cursor-pointer">
+                    <span class="min-w-0 flex-1 break-words">3. Redmi 9T LCD Display</span>
+                    <span class="font-medium shrink-0">฿397</span>
                 </div>
 
-                <div class="flex justify-between hover:text-[#ee4d2d] cursor-pointer">
-                    <span>4. VIVO V20 Battery Back Cover</span>
-                    <span class="font-medium">฿177</span>
+                <div class="flex flex-wrap justify-between gap-2 hover:text-[#ee4d2d] cursor-pointer">
+                    <span class="min-w-0 flex-1 break-words">4. VIVO V20 Battery Back Cover</span>
+                    <span class="font-medium shrink-0">฿177</span>
                 </div>
 
-                <div class="flex justify-between hover:text-[#ee4d2d] cursor-pointer">
-                    <span>5. OPPO A36/A76 LCD Touch Screen</span>
-                    <span class="font-medium">฿288</span>
+                <div class="flex flex-wrap justify-between gap-2 hover:text-[#ee4d2d] cursor-pointer">
+                    <span class="min-w-0 flex-1 break-words">5. OPPO A36/A76 LCD Touch Screen</span>
+                    <span class="font-medium shrink-0">฿288</span>
                 </div>
 
-                <div class="flex justify-between hover:text-[#ee4d2d] cursor-pointer">
-                    <span>6. Honor X8 LCD Screen</span>
-                    <span class="font-medium">฿620</span>
+                <div class="flex flex-wrap justify-between gap-2 hover:text-[#ee4d2d] cursor-pointer">
+                    <span class="min-w-0 flex-1 break-words">6. Honor X8 LCD Screen</span>
+                    <span class="font-medium shrink-0">฿620</span>
                 </div>
 
-                <div class="flex justify-between hover:text-[#ee4d2d] cursor-pointer">
-                    <span>7. Redmi 10C LCD Display</span>
-                    <span class="font-medium">฿285</span>
+                <div class="flex flex-wrap justify-between gap-2 hover:text-[#ee4d2d] cursor-pointer">
+                    <span class="min-w-0 flex-1 break-words">7. Redmi 10C LCD Display</span>
+                    <span class="font-medium shrink-0">฿285</span>
                 </div>
 
-                <div class="flex justify-between hover:text-[#ee4d2d] cursor-pointer">
-                    <span>8. Samsung A02s Screen Replacement</span>
-                    <span class="font-medium">฿269</span>
+                <div class="flex flex-wrap justify-between gap-2 hover:text-[#ee4d2d] cursor-pointer">
+                    <span class="min-w-0 flex-1 break-words">8. Samsung A02s Screen Replacement</span>
+                    <span class="font-medium shrink-0">฿269</span>
                 </div>
 
-                <div class="flex justify-between hover:text-[#ee4d2d] cursor-pointer">
-                    <span>9. Samsung A32 4G LCD Display</span>
-                    <span class="font-medium">฿620</span>
+                <div class="flex flex-wrap justify-between gap-2 hover:text-[#ee4d2d] cursor-pointer">
+                    <span class="min-w-0 flex-1 break-words">9. Samsung A32 4G LCD Display</span>
+                    <span class="font-medium shrink-0">฿620</span>
                 </div>
 
-                <div class="flex justify-between hover:text-[#ee4d2d] cursor-pointer">
-                    <span>10. Vivo Y11 LCD Screen</span>
-                    <span class="font-medium">฿349</span>
+                <div class="flex flex-wrap justify-between gap-2 hover:text-[#ee4d2d] cursor-pointer">
+                    <span class="min-w-0 flex-1 break-words">10. Vivo Y11 LCD Screen</span>
+                    <span class="font-medium shrink-0">฿349</span>
                 </div>
 
-                <div class="flex justify-between hover:text-[#ee4d2d] cursor-pointer">
-                    <span>11. Honor X7C LCD Display</span>
-                    <span class="font-medium">฿470</span>
+                <div class="flex flex-wrap justify-between gap-2 hover:text-[#ee4d2d] cursor-pointer">
+                    <span class="min-w-0 flex-1 break-words">11. Honor X7C LCD Display</span>
+                    <span class="font-medium shrink-0">฿470</span>
                 </div>
 
-                <div class="flex justify-between hover:text-[#ee4d2d] cursor-pointer">
-                    <span>12. Vivo V50 LCD Screen</span>
-                    <span class="font-medium">฿530</span>
+                <div class="flex flex-wrap justify-between gap-2 hover:text-[#ee4d2d] cursor-pointer">
+                    <span class="min-w-0 flex-1 break-words">12. Vivo V50 LCD Screen</span>
+                    <span class="font-medium shrink-0">฿530</span>
                 </div>
 
-                <div class="flex justify-between hover:text-[#ee4d2d] cursor-pointer">
-                    <span>13. Realme C53 LCD Touch Screen</span>
-                    <span class="font-medium">฿389</span>
+                <div class="flex flex-wrap justify-between gap-2 hover:text-[#ee4d2d] cursor-pointer">
+                    <span class="min-w-0 flex-1 break-words">13. Realme C53 LCD Touch Screen</span>
+                    <span class="font-medium shrink-0">฿389</span>
                 </div>
 
-                <div class="flex justify-between hover:text-[#ee4d2d] cursor-pointer">
-                    <span>14. OPPO F11 Power Button</span>
-                    <span class="font-medium">฿41</span>
+                <div class="flex flex-wrap justify-between gap-2 hover:text-[#ee4d2d] cursor-pointer">
+                    <span class="min-w-0 flex-1 break-words">14. OPPO F11 Power Button</span>
+                    <span class="font-medium shrink-0">฿41</span>
                 </div>
 
-                <div class="flex justify-between hover:text-[#ee4d2d] cursor-pointer">
-                    <span>15. OPPO A3 LCD Replacement</span>
-                    <span class="font-medium">฿259</span>
+                <div class="flex flex-wrap justify-between gap-2 hover:text-[#ee4d2d] cursor-pointer">
+                    <span class="min-w-0 flex-1 break-words">15. OPPO A3 LCD Replacement</span>
+                    <span class="font-medium shrink-0">฿259</span>
                 </div>
 
             </div>
-
         </div>
 
         <!-- Other Products You Might Like -->
-        <div class="max-w-7xl mx-auto mt-4 p-8 mb-10">
+        <div class="max-w-7xl mx-auto mt-4 px-3 sm:px-5 md:p-8 mb-6 sm:mb-10">
 
-            <h2 class="text-xl font-semibold text-gray-700 mb-6">
+            <h2 class="text-lg sm:text-xl font-semibold text-gray-700 mb-4 sm:mb-6">
                 Other Products You Might Like
             </h2>
 
-            <div class="text-gray-600 leading-8 text-sm">
+            <div class="text-gray-600 leading-7 sm:leading-8 text-xs sm:text-sm break-words">
 
                 Redmi 10X Pro |
                 Xiaomi Mi 9 SE |
@@ -588,24 +596,20 @@
                 iPhone 15 Screen Protector
 
             </div>
-
         </div>
 
+        <!-- Footer -->
         <div id="footer"></div>
-        <script src="./js/footer.js"></script>
-    </div>
-    </div>
+        <script src="./js/footer.js"></script> 
 
     </div>
-    </div>
 
-    </main>
-
-    <!-- Script -->
+    <!-- Flash Slider Script -->
     <script>
         let flashPage = 0;
 
         function scrollFlashProducts(direction) {
+
             const slider = document.getElementById("flashSlider");
             const products = slider.querySelectorAll(".flash-product");
             const gap = 16;
@@ -619,19 +623,24 @@
                 1,
                 Math.floor((slider.parentElement.clientWidth + gap) / (productWidth + gap))
             );
+
             const totalPages = Math.ceil(products.length / productsPerPage);
-            flashPage = Math.max(0, Math.min(flashPage + direction, totalPages - 1));
+
+            flashPage = Math.max(
+                0,
+                Math.min(flashPage + direction, totalPages - 1)
+            );
 
             const moveDistance = flashPage * productsPerPage * (productWidth + gap);
 
             slider.style.transform = `translateX(-${moveDistance}px)`;
         }
     </script>
+
     <!-- JavaScript -->
     <script src="./js/products.js"></script>
     <script src="./js/product-detail.js"></script>
-
-
+    <script src="./js/product-gallery.js"></script>
 
 </body>
 
