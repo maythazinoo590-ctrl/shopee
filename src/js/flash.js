@@ -1,4 +1,3 @@
-
 // FLASH DEALS COUNTDOWN
 
 let countdownTime = (3 * 60 * 60) + (6 * 60) + 23;
@@ -9,15 +8,18 @@ function updateCountdown() {
     const minutesElement = document.getElementById("minutes");
     const secondsElement = document.getElementById("seconds");
 
+    if (!hoursElement || !minutesElement || !secondsElement) {
+        console.error("Flash countdown HTML elements not found!");
+        return;
+    }
+
     const timer = setInterval(() => {
 
         if (countdownTime <= 0) {
             clearInterval(timer);
-
             hoursElement.textContent = "00";
             minutesElement.textContent = "00";
             secondsElement.textContent = "00";
-
             return;
         }
 

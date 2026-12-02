@@ -1,324 +1,229 @@
-flex flex-row space-x-2.5 overflow-x-auto 
 
-ABOUT SHOPEE
-About Us
-Affiliate Program
-Shopee Careers
-Policies
+const products = [
+    {
+        name: "Zenyum Sonic Go 3P Refill Brush Heads Kit (Black/White/Pink)",
+        oldPrice: 24.90,
+        price: 10.90,
+        discount: 56,
+        stock: "SELLING FAST",
+        image: "./assets/promotion/product1.jpeg"
+    },
+    {
+        name: "Zenyum Sonic Go Essential Travel Electric Toothbrush",
+        oldPrice: 59.90,
+        price: 30.90,
+        discount: 48,
+        stock: "SELLING FAST",
+        image: "./assets/promotion/product2.jpeg"
+    },
+    {
+        name: "Herbs Of Gold Evening Primrose Oil 1000Mg (100s)",
+        oldPrice: 33.90,
+        price: 35.70,
+        discount: 15,
+        stock: "SELLING FAST",
+        image: "./assets/promotion/product3.jpeg"
+    },
+    {
+        name: "Dr Althea Gentle Vitamin C Serum (30ml)",
+        oldPrice: 31.00,
+        price: 23.40,
+        discount: 25,
+        stock: "ONLY 8 LEFT",
+        image: "./assets/promotion/product4.jpeg"
+    },
+    {
+        name: "Kinohimitsu ProWhite, a powdered beauty drink supplement",
+        oldPrice: 31.00,
+        price: 23.40,
+        discount: 25,
+        stock: "SELLING FAST",
+        image: "./assets/promotion/product5.webp"
+    },
+    {
+        name: "Karihome Gold Adult Goat Milk Powder (700g)",
+        oldPrice: 31.00,
+        price: 23.40,
+        discount: 25,
+        stock: "ONLY 9 LEFT",
+        image: "./assets/promotion/product6.jpeg"
+    },
+    {
+        name: " Purple and color-coded packs",
+        oldPrice: 31.00,
+        price: 23.40,
+        discount: 25,
+        stock: "ONLY 5 LEFT",
+        image: "./assets/promotion/product7.jpeg"
+    },
 
-Shopee Blog
-Shopee Mall
-Seller Centre
-Flash Deals
-Media Contact
+    {
+        name: " California Creamery Nacho Cheese Sauce",
+        oldPrice: 31.00,
+        price: 23.40,
+        discount: 25,
+        stock: "SELLING FAST",
+        image: "./assets/promotion/product8.jpeg"
+    },
 
-const product = {
-    name: "Samsung Galaxy Phone",
-    shop: "Official Store",
-    price: 159,
-    discount: 20,
-    sold: 69,
-    description: "Samsung phone description",
+    {
+        name: " Kinohimitsu Royal Black,",
+        oldPrice: 31.00,
+        price: 23.40,
+        discount: 25,
+        stock: "ONLY 5 LEFT",
+        image: "./assets/promotion/product9.jpeg"
+    },
+    {
+        name: "Pokka Lychee Oolong Tea in a 250ml ",
+        oldPrice: 31.00,
+        price: 23.40,
+        discount: 25,
+        stock: "ONLY 5 LEFT",
+        image: "./assets/promotion/product10.jpeg"
+    },
+    {
+        name: " Fuze Tea Jasmine Flavoured",
+        oldPrice: 31.00,
+        price: 23.40,
+        discount: 25,
+        stock: "ONLY 5 LEFT",
+        image: "./assets/promotion/product11.jpeg"
+    },
+    {
+        name: "UGREEN HiTune S3",
+        oldPrice: 22.00,
+        price: 23.40,
+        discount: 25,
+        stock: "ONLY 6 LEFT",
+        image: "./assets/promotion/product12.jpeg"
+    },
+    {
+        name: "Fino Premium Touch Hair Oil Serum (Airy Smooth)",
+        oldPrice: 31.00,
+        price: 23.40,
+        discount: 35,
+        stock: "ONLY 5 LEFT",
+        image: "./assets/promotion/product13.jpeg"
+    },
+    {
+        name: "Abib Collagen Eye Patch Jericho Rose Jelly,",
+        oldPrice: 31.00,
+        price: 23.40,
+        discount: 20,
+        stock: "ONLY 10 LEFT",
+        image: "./assets/promotion/product14.jpeg"
+    },
+    {
+        name: "Medicube PDRN Pink Glutathione Capsule Cleansing",
+        oldPrice: 31.00,
+        price: 23.40,
+        discount: 35,
+        stock: "SELLING FAST",
+        image: "./assets/promotion/product15.jpeg"
+    },
+    {
+        name: "BZU BZU Silky Soft Kids Shampoo",
+        oldPrice: 22.00,
+        price: 23.40,
+        discount: 35,
+        stock: "ONLY 6 LEFT",
+        image: "./assets/promotion/product16.jpeg"
+    }
 
-    image: "/img/phone1.jpg", // Main image
 
-    images: [
-        "/img/phone1.jpg",
-        "/img/phone2.jpg",
-        "/img/phone3.jpg",
-        "/img/phone4.jpg",
-        "/img/phone5.jpg"
-    ]
-};
+];
+
+const productList = document.getElementById("product-list");
 
 
+function displayProducts() {
+    productList.innerHTML = products.map((product, index) => `
+        <div class="product-card bg-white p-2 relative min-w-0">
 
+            <span class="absolute top-2 left-0 bg-red-600
+                text-white text-[10px] sm:text-xs px-1 z-10">
+                Mall
+            </span>
 
+            <div class="h-[150px] sm:h-[200px] md:h-[230px] lg:h-[270px]
+                flex items-center justify-center relative bg-white">
 
-<!-- Render Product Details -->
-function renderProduct() {
-    const originalPrice = product.price / (1 - product.discount / 100);
-    const gallery = document.getElementById("productGallery");
-    const mainImage = document.getElementById("mainImage");
+                <img
+                    src="${product.image}"
+                    alt="${product.name}"
+                    class="h-full w-full object-contain"
+                    loading="lazy"
+                >
 
-    document.title = `${product.name} | Shopee`;
-    document.getElementById("productBreadcrumb").textContent = product.name;
-    document.getElementById("productShopBadge").textContent = product.shop;
-    document.getElementById("productName").textContent = product.name;
-    document.getElementById("productSold").textContent = product.sold.toLocaleString();
-    document.getElementById("productPrice").textContent = formatPrice(product.price);
-    document.getElementById("productOriginalPrice").textContent = formatPrice(Math.round(originalPrice));
-    document.getElementById("productDiscount").textContent = `-${product.discount}%`;
-    document.getElementById("productDescription").textContent = product.description;
-    document.getElementById("longDescription").textContent = product.description;
+                <div class="absolute bottom-0 w-full
+                    bg-gradient-to-r from-red-500 to-blue-600
+                    text-white text-[8px] sm:text-[10px] md:text-xs
+                    font-bold p-1 sm:p-2 text-center">
 
-    mainImage.src = product.image;
-    mainImage.alt = product.name;
-    gallery.replaceChildren();
-    const thumbnail = document.createElement("img");
-    thumbnail.src = product.image;
-    thumbnail.alt = `${product.name} thumbnail`;
-    thumbnail.className = "thumbnail w-full aspect-square object-cover cursor-pointer border-2 border-[#ee4d2d]";
-    thumbnail.addEventListener("click", () => {
-        mainImage.src = thumbnail.src;
-    });
-    gallery.append(thumbnail);
-} 
-          <!-- end        -->
+                    12.12 | FREE SHIPPING | SHOPEE VOUCHERS
 
+                </div>
 
-
-
-        <div class="max-w-7xl mx-auto mt-4 bg-white p-6">
-
-            <!-- Header -->
-            <div class="bg-[#f5f5f5] p-4 mb-8">
-                <h2 class="text-[22px] text-black">
-                    Product Description
-                </h2>
             </div>
 
-            <!-- Description Content -->
-            <div class="text-[14px] text-gray-800 leading-8">
+            <div class="p-1">
 
-                <p>รายละเอียดสินค้า</p>
+                <h3 class="text-xs sm:text-sm leading-4 sm:leading-6
+                    h-10 sm:h-14 overflow-hidden line-clamp-3">
+                    ${product.name}
+                </h3>
 
-                <p>
-                    .ใช้เพื่อเปลี่ยนฝาหลังที่ชำรุดเสียหายแตกหรือใช้ไม่ได้
-                    เป็นฝาหลังคุณภาพสูง
-                </p>
+                <div class="mt-2 flex flex-wrap items-center gap-1">
+                    <del class="text-gray-400 text-[10px] sm:text-xs">
+                        $${product.oldPrice.toFixed(2)}
+                    </del>
 
-                <p>
-                    ระยะเวลาจัดส่ง: 1-2 วันทำการหลังจากยืนยันการชำระเงิน
-                    (ระยะเวลาในการจัดส่งจะขึ้นอยู่กับวันหยุด)
-                </p>
+                    <span class="bg-yellow-300 text-red-600
+                        text-[10px] sm:text-xs px-1">
+                        -${product.discount}%
+                    </span>
+                </div>
 
-                <p>
-                    เรียนลูกค้า: เราตรวจสอบผลิตภัณฑ์แต่ละครั้งเพื่อหลีกเลี่ยงปัญหาและให้คุณมั่นใจในการซื้อ
-                </p>
+                <div class="flex flex-wrap justify-between items-center gap-1 mt-1">
 
-                <p>
-                    *หากสินค้ามีปัญหาด้านคุณภาพ โปรดแจ้งให้เราทราบ
-                    ว่าอย่างชัดเจนแสดงความคิดเห็นที่ไม่ดีต่อรูปภาพหรือวิดีโอ
-                    เพื่อให้เราตรวจสอบของเราและเราสนับสนุนการส่งใหม่หรือคืนเงินให้คุณ
-                </p>
+                    <span class="text-base sm:text-xl md:text-2xl
+                        text-orange-600 font-medium">
+                        $${product.price.toFixed(2)}
+                    </span>
 
-                <p>
-                    กรุณาอย่าติดตั้งผลิตภัณฑ์โดยตรงหลังจากได้รับโปรดทดสอบผลิตภัณฑ์ก่อน
-                    และติดต่อผู้ขายหากคุณมีคำถามใด ๆ
-                </p>
+                    <button
+                        onclick="buyProduct(${index})"
+                        class="bg-[#f4432d] text-white
+                        text-[10px] sm:text-xs md:text-sm
+                        px-2 sm:px-3 py-1 sm:py-2 rounded whitespace-nowrap">
+                        Buy Now
+                    </button>
 
-                <p>
-                    *ผู้ขายจะไม่รับผิดชอบต่อผลิตภัณฑ์หากผู้ซื้อติดตั้งผิดพลาด
-                    หลังจากนำข้อเสนอแนะหรือหากสินค้ามีเสียหายระหว่างการติดตั้ง
-                </p>
+                </div>
 
-                <br>
+                <div class="h-3 sm:h-4 bg-orange-200 rounded-full
+                    mt-2 overflow-hidden">
 
-                <p>แพ็คเกจ: แพ็คเกจ</p>
+                    <div class="bg-orange-500 w-3/4 h-full
+                        text-white text-center text-[8px] sm:text-[10px]
+                        leading-3 sm:leading-4 whitespace-nowrap">
+                        ${product.stock}
+                    </div>
 
-                <p>
-                    1 ชิ้น x ปกหลัง
-                </p>
+                </div>
 
             </div>
-
         </div>
+    `).join("");
+}
 
 
-        <!-- Product Ratings -->
-        <div class="max-w-7xl mx-auto mt-4 bg-white p-6">
+function buyProduct(index) {
+    console.log("Selected product:", products[index]);
+}
 
-            <h2 class="text-3xl font-medium mb-6">
-                Product Ratings
-            </h2>
+displayProducts();
 
-            <!-- Rating Summary -->
-            <div class="bg-[#fffaf7] border border-orange-100 p-8">
 
-                <div class="flex gap-10">
 
-                    <!-- Left Rating -->
-                    <div>
-
-                        <div class="text-[#ee4d2d] text-5xl font-medium">
-                            4.9
-                            <span class="text-2xl">
-                                out of 5
-                            </span>
-                        </div>
-
-                        <div class="text-[#ee4d2d] text-3xl mt-3">
-                            ★★★★★
-                        </div>
-
-                    </div>
-
-                    <!-- Filter Buttons -->
-                    <div class="flex flex-wrap gap-4">
-
-                        <button class="px-12 py-2 border border-[#ee4d2d] text-[#ee4d2d] bg-white">
-                            All
-                        </button>
-
-                        <button class="px-8 py-2 border border-gray-300">
-                            5 Star (59)
-                        </button>
-
-                        <button class="px-8 py-2 border border-gray-300">
-                            4 Star (3)
-                        </button>
-
-                        <button class="px-8 py-2 border border-gray-300">
-                            3 Star (0)
-                        </button>
-
-                        <button class="px-8 py-2 border border-gray-300">
-                            2 Star (0)
-                        </button>
-
-                        <button class="px-8 py-2 border border-gray-300">
-                            1 Star (1)
-                        </button>
-
-                        <button class="px-8 py-2 border border-gray-300">
-                            With Comments (9)
-                        </button>
-
-                        <button class="px-8 py-2 border border-gray-300">
-                            With Media (5)
-                        </button>
-
-                        <button class="px-8 py-2 border border-gray-300">
-                            Local Review (50)
-                        </button>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-            <!-- Review 1 -->
-            <div class="py-8 border-b border-gray-200">
-
-                <div class="flex gap-4">
-
-                    <img src="/img/user1.jpg" class="w-12 h-12 rounded-full object-cover">
-
-                    <div class="flex-1">
-
-                        <h4 class="font-medium">
-                            dgjj2d0v22
-                        </h4>
-
-                        <div class="text-[#ee4d2d] mt-1">
-                            ★★★★★
-                        </div>
-
-                        <p class="text-sm text-gray-500 mt-2">
-                            2026-08-05 18:03 | Variation: Purple
-                        </p>
-
-                        <p class="mt-4 leading-8 text-gray-700">
-                            Excellent quality phone case.
-                            Fits Samsung Galaxy A55 perfectly.
-                        </p>
-
-                        <div class="flex gap-3 mt-4">
-
-                            <img src="/img/review1.jpg" class="w-24 h-24 object-cover border">
-
-                            <img src="/img/review2.jpg" class="w-24 h-24 object-cover border">
-
-                        </div>
-
-                        <div class="mt-4 text-gray-400">
-                            👍 8
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-            <!-- Review 2 -->
-            <div class="py-8 border-b border-gray-200">
-
-                <div class="flex gap-4">
-
-                    <img src="/img/user2.jpg" class="w-12 h-12 rounded-full object-cover">
-
-                    <div class="flex-1">
-
-                        <h4 class="font-medium">
-                            noinha1035
-                        </h4>
-
-                        <div class="text-[#ee4d2d] mt-1">
-                            ★★★★★
-                        </div>
-
-                        <p class="text-sm text-gray-500 mt-2">
-                            2026-10-06 10:43 | Variation: Purple
-                        </p>
-
-                        <p class="mt-4 leading-8 text-gray-700">
-                            Good packaging and fast delivery.
-                        </p>
-
-                        <div class="flex gap-3 mt-4">
-
-                            <img src="/img/review3.jpg" class="w-24 h-24 object-cover border">
-
-                            <img src="/img/review4.jpg" class="w-24 h-24 object-cover border">
-
-                        </div>
-
-                        <div class="mt-4 text-gray-400">
-                            👍 1
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-            <!-- Review 3 -->
-            <div class="py-8">
-
-                <div class="flex gap-4">
-
-                    <img src="/img/user3.jpg" class="w-12 h-12 rounded-full object-cover">
-
-                    <div class="flex-1">
-
-                        <h4 class="font-medium">
-                            c7mp2p9bj
-                        </h4>
-
-                        <div class="text-[#ee4d2d] mt-1">
-                            ★★★★★
-                        </div>
-
-                        <p class="text-sm text-gray-500 mt-2">
-                            2025-06-29 22:27 | Variation: Purple
-                        </p>
-
-                        <p class="mt-4 leading-8 text-gray-700">
-                            Nice product and recommended seller.
-                        </p>
-
-                        <div class="mt-4 text-gray-400">
-                            👍 2
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>

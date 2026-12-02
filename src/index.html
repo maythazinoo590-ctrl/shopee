@@ -40,23 +40,58 @@
 
             </div>
 
+
             <!-- Second Group -->
-            <div class="flex items-center gap-3">
+            <div class="flex items-center gap-3 text-white text-sm">
 
-                <i class="fa-solid fa-bell"></i>
-                <a href="#">Notifications</a>
+                <div class="flex items-center gap-1">
+                    <i class="fa-regular fa-bell"></i>
+                    <a href="#">Notifications</a>
+                </div>
 
-                <i class="fa-regular fa-circle-question"></i>
-                <a href="#">Help</a>
+                <div class="flex items-center gap-1">
+                    <i class="fa-regular fa-circle-question"></i>
+                    <a href="#">Help</a>
+                </div>
 
-                <i class="fa-solid fa-globe"></i>
-                <a href="#">English</a>
+                <!-- Language Dropdown -->
+                <details class="relative group">
+
+                    <summary class="flex items-center gap-1 cursor-pointer list-none">
+                        <i class="fa-solid fa-globe"></i>
+                        <span>English</span>
+                        <i class="fa-solid fa-chevron-down text-xs transition-transform group-open:rotate-180"></i>
+                    </summary>
+
+                    <!-- Dropdown Menu -->
+                    <div class="absolute right-0 top-full mt-3 w-44 bg-white text-gray-800
+                    shadow-lg rounded-sm z-50 py-2">
+
+                        <!-- Arrow -->
+                        <div class="absolute -top-2 right-7 w-0 h-0
+                        border-l-8 border-l-transparent
+                        border-r-8 border-r-transparent
+                        border-b-8 border-b-white"></div>
+
+                        <a href="#" class="block px-4 py-2 text-[#ee4d2d] hover:bg-gray-100">
+                            English
+                        </a>
+
+
+                        <a href="#" class="block px-4 py-2 hover:bg-gray-100">
+                            Thailand
+                        </a>
+
+                    </div>
+
+                </details>
 
                 <a href="#">Sign up</a>
                 <span class="text-white/50">|</span>
                 <a href="#">Login</a>
 
             </div>
+
 
         </div>
 
@@ -479,33 +514,28 @@
 
 
     <!-- Flash Sale Div -->
-    <div class="bg-white min-h-screen py-1">
 
-        <div class="w-full max-w-7xl mx-auto px-3 mt-1">
-            <div class="bg-white shadow-2xl">
+    <div class="w-full max-w-7xl mx-auto px-3 mt-1 shadow-lg">
+        <div class="bg-white shadow-2xl">
 
-                <!--  Flash Sale Header -->
-                <div class="flex items-center justify-between px-4 py-4">
+            <!--  Flash Sale Header -->
+            <div class="flex items-center justify-between px-4 py-4">
 
-                    <div class="flex items-center gap-2">
+                <!-- Left side -->
+                <div class="flex items-center gap-2">
+                    <h2 class="text-lg md:text-xl font-extrabold italic text-[#ee4d2d]">
+                        ⚡ FLASH SALE
+                    </h2>
 
-                        <h2 class="text-lg md:text-xl font-extrabold italic text-[#ee4d2d]">
-                            ⚡ FLASH SALE
-                        </h2>
-
-                        <!-- Countdown -->
-                        <div class="flex items-center gap-1 text-white text-sm font-bold">
-
-                            <span id="hours" class="bg-black px-1.5 py-1 rounded-sm">03</span>
-                            <span id="minutes" class="bg-black px-1.5 py-1 rounded-sm">06</span>
-                            <span id="seconds" class="bg-black px-1.5 py-1 rounded-sm">23</span>
-
-                        </div>
-
+                    <!-- Countdown -->
+                    <div class="flex items-center gap-1 text-white text-sm font-bold">
+                        <span id="hours" class="bg-black px-1.5 py-1 rounded-sm">03</span>
+                        <span id="minutes" class="bg-black px-1.5 py-1 rounded-sm">06</span>
+                        <span id="seconds" class="bg-black px-1.5 py-1 rounded-sm">23</span>
                     </div>
-
                 </div>
 
+                <!-- Right side -->
                 <a href="#" class="text-[#ee4d2d] text-xs md:text-sm">
                     See All &gt;
                 </a>
@@ -513,506 +543,509 @@
             </div>
 
 
-            <!-- Flash Sale Product -->
-            <!-- Product Slider -->
-            <div id="flashViewport" class="relative px-3 pb-4 overflow-hidden">
 
-                <!-- Left Button -->
-                <button onclick="scrollFlashProducts(-1)" class="absolute left-0 top-1/2 -translate-y-1/2 z-10
+        </div>
+
+
+        <!-- Flash Sale Product -->
+        <!-- Product Slider -->
+        <div id="flashViewport" class="relative px-3 pb-4 overflow-hidden">
+
+            <!-- Left Button -->
+            <button onclick="scrollFlashProducts(-1)" class="absolute left-0 top-1/2 -translate-y-1/2 z-10
                     bg-white shadow-md rounded-full w-9 h-9
                         flex items-center justify-center text-gray-600
                     hover:text-[#ee4d2d]">
 
-                    <i class="fa-solid fa-chevron-left"></i>
-                </button>
-                <div id="flashSlider" class="flex space-x-2.5 transition-transform duration-500 ease-in-out">
+                <i class="fa-solid fa-chevron-left"></i>
+            </button>
+            <div id="flashSlider" class="flex space-x-2.5 transition-transform duration-500 ease-in-out">
 
-                    <!-- Product 2 -->
-                    <div class="flash-product flex-none w-1/6 relative group cursor-pointer">
-                        <div class="relative">
+                <!-- Product 2 -->
+                <div class="flash-product flex-none w-1/6 relative group cursor-pointer">
+                    <div class="relative">
 
-                            <img src="./assets/flashproducts/mistine.jpeg" class="w-50 aspect-square object-contain">
+                        <img src="./assets/flashproducts/mistine.jpeg" class="w-50 aspect-square object-contain">
 
-                            <span class="absolute top-0 right-0 bg-yellow-400 text-white text-xs px-1 py-1 text-center">
-                                39%<br>OFF
-                            </span>
+                        <span class="absolute top-0 right-0 bg-yellow-400 text-white text-xs px-1 py-1 text-center">
+                            39%<br>OFF
+                        </span>
 
-                            <span class="absolute top-1 left-0 bg-red-600 text-white text-[10px] px-1">
-                                Mall
-                            </span>
+                        <span class="absolute top-1 left-0 bg-red-600 text-white text-[10px] px-1">
+                            Mall
+                        </span>
 
-                            <span class="absolute bottom-0 left-0 bg-red-600 text-white text-[9px] px-2">
-                                Super Brand Day
-                            </span>
-
-                        </div>
-
-                        <div class="text-center mt-3">
-
-                            <p class="text-[#ee4d2d] text-sm font-medium">
-                                ฿429
-                            </p>
-
-                            <div class="bg-[#ffb9a5] rounded-full h-3 mt-2 relative overflow-hidden">
-
-                                <div class="bg-[#ee4d2d] h-full w-[80%]"></div>
-
-                                <span class="absolute inset-0 text-white text-[9px] font-bold">
-                                    SELLING FAST
-                                </span>
-                            </div>
-
-                        </div>
+                        <span class="absolute bottom-0 left-0 bg-red-600 text-white text-[9px] px-2">
+                            Super Brand Day
+                        </span>
 
                     </div>
 
+                    <div class="text-center mt-3">
 
-                    <!-- Product 3 -->
-                    <div class="flash-product flex-none w-1/6 relative group cursor-pointer">
-                        <div class="relative">
+                        <p class="text-[#ee4d2d] text-sm font-medium">
+                            ฿429
+                        </p>
 
-                            <img src="./assets/flashproducts/vaseline1.jpeg" class="w-50 aspect-square object-contain">
+                        <div class="bg-[#ffb9a5] rounded-full h-3 mt-2 relative overflow-hidden">
 
-                            <span class="absolute top-0 right-0 bg-yellow-400 text-white text-xs px-1 py-1 text-center">
-                                39%<br>OFF
+                            <div class="bg-[#ee4d2d] h-full w-[80%]"></div>
+
+                            <span class="absolute inset-0 text-white text-[9px] font-bold">
+                                SELLING FAST
                             </span>
-
-                            <span class="absolute top-1 left-0 bg-red-600 text-white text-[10px] px-1">
-                                Mall
-                            </span>
-
-                            <span class="absolute bottom-0 left-0 bg-red-600 text-white text-[9px] px-2">
-                                Super Brand Day
-                            </span>
-
-                        </div>
-
-                        <div class="text-center mt-3">
-
-                            <p class="text-[#ee4d2d] text-sm font-medium">
-                                ฿429
-                            </p>
-
-                            <div class="bg-[#ffb9a5] rounded-full h-3 mt-2 relative overflow-hidden">
-
-                                <div class="bg-[#ee4d2d] h-full w-[80%]"></div>
-
-                                <span class="absolute inset-0 text-white text-[9px] font-bold">
-                                    SELLING FAST
-                                </span>
-                            </div>
-
                         </div>
 
                     </div>
-
-                    <!-- Product 4 -->
-                    <div class="flash-product flex-none w-1/6 relative group cursor-pointer">
-                        <div class="relative">
-
-                            <img src="./assets/flashproducts/shampoo.jpeg" class="w-50 aspect-square object-contain">
-
-                            <span class="absolute top-0 right-0 bg-yellow-400 text-white text-xs px-1 py-1 text-center">
-                                39%<br>OFF
-                            </span>
-
-                            <span class="absolute top-1 left-0 bg-red-600 text-white text-[10px] px-1">
-                                Mall
-                            </span>
-
-                            <span class="absolute bottom-0 left-0 bg-red-600 text-white text-[9px] px-2">
-                                Super Brand Day
-                            </span>
-
-                        </div>
-
-                        <div class="text-center mt-3">
-
-                            <p class="text-[#ee4d2d] text-sm font-medium">
-                                ฿429
-                            </p>
-
-                            <div class="bg-[#ffb9a5] rounded-full h-3 mt-2 relative overflow-hidden">
-
-                                <div class="bg-[#ee4d2d] h-full w-[80%]"></div>
-
-                                <span class="absolute inset-0 text-white text-[9px] font-bold">
-                                    SELLING FAST
-                                </span>
-                            </div>
-
-                        </div>
-
-                    </div>
-
-
-                    <!-- Product 5 -->
-                    <div class="flash-product flex-none w-1/6 relative group cursor-pointer">
-                        <div class="relative">
-
-                            <img src="./assets/flashproducts/lux.jpeg" class="w-50 aspect-square object-contain">
-
-                            <span class="absolute top-0 right-0 bg-yellow-400 text-white text-xs px-1 py-1 text-center">
-                                39%<br>OFF
-                            </span>
-
-                            <span class="absolute top-1 left-0 bg-red-600 text-white text-[10px] px-1">
-                                Mall
-                            </span>
-
-                            <span class="absolute bottom-0 left-0 bg-red-600 text-white text-[9px] px-2">
-                                Super Brand Day
-                            </span>
-
-                        </div>
-
-                        <div class="text-center mt-3">
-
-                            <p class="text-[#ee4d2d] text-sm font-medium">
-                                ฿429
-                            </p>
-
-                            <div class="bg-[#ffb9a5] rounded-full h-3 mt-2 relative overflow-hidden">
-
-                                <div class="bg-[#ee4d2d] h-full w-[80%]"></div>
-
-                                <span class="absolute inset-0 text-white text-[9px] font-bold">
-                                    SELLING FAST
-                                </span>
-                            </div>
-
-                        </div>
-
-                    </div>
-
-
-                    <!-- Product 6 -->
-                    <div class="flash-product flex-none w-1/6 relative group cursor-pointer">
-                        <div class="relative">
-
-                            <img src="./assets/flashproducts/nivea.jpg" class="w-50 aspect-square object-contain">
-
-                            <span class="absolute top-0 right-0 bg-yellow-400 text-white text-xs px-1 py-1 text-center">
-                                39%<br>OFF
-                            </span>
-
-                            <span class="absolute top-1 left-0 bg-red-600 text-white text-[10px] px-1">
-                                Mall
-                            </span>
-
-                            <span class="absolute bottom-0 left-0 bg-red-600 text-white text-[9px] px-2">
-                                Super Brand Day
-                            </span>
-
-                        </div>
-
-                        <div class="text-center mt-3">
-
-                            <p class="text-[#ee4d2d] text-sm font-medium">
-                                ฿429
-                            </p>
-
-                            <div class="bg-[#ffb9a5] rounded-full h-3 mt-2 relative overflow-hidden">
-
-                                <div class="bg-[#ee4d2d] h-full w-[80%]"></div>
-
-                                <span class="absolute inset-0 text-white text-[9px] font-bold">
-                                    SELLING FAST
-                                </span>
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                    <!-- Product 7 -->
-                    <div class="flash-product flex-none w-1/6 relative group cursor-pointer">
-                        <div class="relative">
-
-                            <img src="./assets/flashproducts/handcream.jpeg" class="w-50 aspect-square object-contain">
-
-                            <span class="absolute top-0 right-0 bg-yellow-400 text-white text-xs px-1 py-1 text-center">
-                                39%<br>OFF
-                            </span>
-
-                            <span class="absolute top-1 left-0 bg-red-600 text-white text-[10px] px-1">
-                                Mall
-                            </span>
-
-                            <span class="absolute bottom-0 left-0 bg-red-600 text-white text-[9px] px-2">
-                                Super Brand Day
-                            </span>
-
-                        </div>
-
-                        <div class="text-center mt-3">
-
-                            <p class="text-[#ee4d2d] text-sm font-medium">
-                                ฿429
-                            </p>
-
-                            <div class="bg-[#ffb9a5] rounded-full h-3 mt-2 relative overflow-hidden">
-
-                                <div class="bg-[#ee4d2d] h-full w-[80%]"></div>
-
-                                <span class="absolute inset-0 text-white text-[9px] font-bold">
-                                    SELLING FAST
-                                </span>
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                    <!-- Product 8 -->
-                    <div class="flash-product flex-none w-1/6 relative group cursor-pointer">
-                        <div class="relative">
-
-                            <img src="./assets/flashproducts/bubble.jpeg" class="w-50 aspect-square object-contain">
-
-                            <span class="absolute top-0 right-0 bg-yellow-400 text-white text-xs px-1 py-1 text-center">
-                                39%<br>OFF
-                            </span>
-
-                            <span class="absolute top-1 left-0 bg-red-600 text-white text-[10px] px-1">
-                                Mall
-                            </span>
-
-                            <span class="absolute bottom-0 left-0 bg-red-600 text-white text-[9px] px-2">
-                                Super Brand Day
-                            </span>
-
-                        </div>
-
-                        <div class="text-center mt-3">
-
-                            <p class="text-[#ee4d2d] text-sm font-medium">
-                                ฿429
-                            </p>
-
-                            <div class="bg-[#ffb9a5] rounded-full h-3 mt-2 relative overflow-hidden">
-
-                                <div class="bg-[#ee4d2d] h-full w-[80%]"></div>
-
-                                <span class="absolute inset-0 text-white text-[9px] font-bold">
-                                    SELLING FAST
-                                </span>
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                    <!-- Product 9 -->
-                    <div class="flash-product flex-none w-1/6 relative group cursor-pointer">
-                        <div class="relative">
-
-                            <img src="./assets/flashproducts/bubbleshower.jpeg"
-                                class="w-50 aspect-square object-contain">
-
-                            <span class="absolute top-0 right-0 bg-yellow-400 text-white text-xs px-1 py-1 text-center">
-                                39%<br>OFF
-                            </span>
-
-                            <span class="absolute top-1 left-0 bg-red-600 text-white text-[10px] px-1">
-                                Mall
-                            </span>
-
-                            <span class="absolute bottom-0 left-0 bg-red-600 text-white text-[9px] px-2">
-                                Super Brand Day
-                            </span>
-
-                        </div>
-
-                        <div class="text-center mt-3">
-
-                            <p class="text-[#ee4d2d] text-sm font-medium">
-                                ฿429
-                            </p>
-
-                            <div class="bg-[#ffb9a5] rounded-full h-3 mt-2 relative overflow-hidden">
-
-                                <div class="bg-[#ee4d2d] h-full w-[80%]"></div>
-
-                                <span class="absolute inset-0 text-white text-[9px] font-bold">
-                                    SELLING FAST
-                                </span>
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                    <!-- Product 11 -->
-                    <div class="flash-product flex-none w-1/6 relative group cursor-pointer">
-                        <div class="relative">
-
-                            <img src="./assets/flashproducts/pantene.jpeg" class="w-50 aspect-square object-contain">
-
-                            <span class="absolute top-0 right-0 bg-yellow-400 text-white text-xs px-1 py-1 text-center">
-                                39%<br>OFF
-                            </span>
-
-                            <span class="absolute top-1 left-0 bg-red-600 text-white text-[10px] px-1">
-                                Mall
-                            </span>
-
-                            <span class="absolute bottom-0 left-0 bg-red-600 text-white text-[9px] px-2">
-                                Super Brand Day
-                            </span>
-
-                        </div>
-
-                        <div class="text-center mt-3">
-
-                            <p class="text-[#ee4d2d] text-sm font-medium">
-                                ฿429
-                            </p>
-
-                            <div class="bg-[#ffb9a5] rounded-full h-3 mt-2 relative overflow-hidden">
-
-                                <div class="bg-[#ee4d2d] h-full w-[80%]"></div>
-
-                                <span class="absolute inset-0 text-white text-[9px] font-bold">
-                                    SELLING FAST
-                                </span>
-                            </div>
-
-                        </div>
-
-                    </div>
-                    <div class="flash-product flex-none w-1/6 relative group cursor-pointer">
-                        <div class="relative">
-
-                            <img src="./assets/flashproducts/essence.jpeg" class="w-50 aspect-square object-contain">
-
-                            <span class="absolute top-0 right-0 bg-yellow-400 text-white text-xs px-1 py-1 text-center">
-                                39%<br>OFF
-                            </span>
-
-                            <span class="absolute top-1 left-0 bg-red-600 text-white text-[10px] px-1">
-                                Mall
-                            </span>
-
-                            <span class="absolute bottom-0 left-0 bg-red-600 text-white text-[9px] px-2">
-                                Super Brand Day
-                            </span>
-
-                        </div>
-
-                        <div class="text-center mt-3">
-
-                            <p class="text-[#ee4d2d] text-sm font-medium">
-                                ฿429
-                            </p>
-
-                            <div class="bg-[#ffb9a5] rounded-full h-3 mt-2 relative overflow-hidden">
-
-                                <div class="bg-[#ee4d2d] h-full w-[80%]"></div>
-
-                                <span class="absolute inset-0 text-white text-[9px] font-bold">
-                                    SELLING FAST
-                                </span>
-                            </div>
-
-                        </div>
-
-                    </div>
-                    <div class="flash-product flex-none w-1/6 relative group cursor-pointer">
-                        <div class="relative">
-
-                            <img src="./assets/flashproducts/shower.jpeg" class="w-50 aspect-square object-contain">
-
-                            <span class="absolute top-0 right-0 bg-yellow-400 text-white text-xs px-1 py-1 text-center">
-                                39%<br>OFF
-                            </span>
-
-                            <span class="absolute top-1 left-0 bg-red-600 text-white text-[10px] px-1">
-                                Mall
-                            </span>
-
-                            <span class="absolute bottom-0 left-0 bg-red-600 text-white text-[9px] px-2">
-                                Super Brand Day
-                            </span>
-
-                        </div>
-
-                        <div class="text-center mt-3">
-
-                            <p class="text-[#ee4d2d] text-sm font-medium">
-                                ฿429
-                            </p>
-
-                            <div class="bg-[#ffb9a5] rounded-full h-3 mt-2 relative overflow-hidden">
-
-                                <div class="bg-[#ee4d2d] h-full w-[80%]"></div>
-
-                                <span class="absolute inset-0 text-white text-[9px] font-bold">
-                                    SELLING FAST
-                                </span>
-                            </div>
-
-                        </div>
-
-                    </div>
-                    <div class="flash-product flex-none w-1/6 relative group cursor-pointer">
-                        <div class="relative">
-
-                            <img src="./assets/flashproducts/serum.jpeg" class="w-50 aspect-square object-contain">
-
-                            <span class="absolute top-0 right-0 bg-yellow-400 text-white text-xs px-1 py-1 text-center">
-                                39%<br>OFF
-                            </span>
-
-                            <span class="absolute top-1 left-0 bg-red-600 text-white text-[10px] px-1">
-                                Mall
-                            </span>
-
-                            <span class="absolute bottom-0 left-0 bg-red-600 text-white text-[9px] px-2">
-                                Super Brand Day
-                            </span>
-
-                        </div>
-
-                        <div class="text-center mt-3">
-
-                            <p class="text-[#ee4d2d] text-sm font-medium">
-                                ฿429
-                            </p>
-
-                            <div class="bg-[#ffb9a5] rounded-full h-3 mt-2 relative overflow-hidden">
-
-                                <div class="bg-[#ee4d2d] h-full w-[80%]"></div>
-
-                                <span class="absolute inset-0 text-white text-[9px] font-bold">
-                                    SELLING FAST
-                                </span>
-                            </div>
-
-                        </div>
-
-                    </div>
-
-
 
                 </div>
-                <!-- Right Button -->
-                <button onclick="scrollFlashProducts(1)" class="absolute right-0 top-1/2 -translate-y-1/2 z-10
+
+
+                <!-- Product 3 -->
+                <div class="flash-product flex-none w-1/6 relative group cursor-pointer">
+                    <div class="relative">
+
+                        <img src="./assets/flashproducts/vaseline1.jpeg" class="w-50 aspect-square object-contain">
+
+                        <span class="absolute top-0 right-0 bg-yellow-400 text-white text-xs px-1 py-1 text-center">
+                            39%<br>OFF
+                        </span>
+
+                        <span class="absolute top-1 left-0 bg-red-600 text-white text-[10px] px-1">
+                            Mall
+                        </span>
+
+                        <span class="absolute bottom-0 left-0 bg-red-600 text-white text-[9px] px-2">
+                            Super Brand Day
+                        </span>
+
+                    </div>
+
+                    <div class="text-center mt-3">
+
+                        <p class="text-[#ee4d2d] text-sm font-medium">
+                            ฿429
+                        </p>
+
+                        <div class="bg-[#ffb9a5] rounded-full h-3 mt-2 relative overflow-hidden">
+
+                            <div class="bg-[#ee4d2d] h-full w-[80%]"></div>
+
+                            <span class="absolute inset-0 text-white text-[9px] font-bold">
+                                SELLING FAST
+                            </span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Product 4 -->
+                <div class="flash-product flex-none w-1/6 relative group cursor-pointer">
+                    <div class="relative">
+
+                        <img src="./assets/flashproducts/shampoo.jpeg" class="w-50 aspect-square object-contain">
+
+                        <span class="absolute top-0 right-0 bg-yellow-400 text-white text-xs px-1 py-1 text-center">
+                            39%<br>OFF
+                        </span>
+
+                        <span class="absolute top-1 left-0 bg-red-600 text-white text-[10px] px-1">
+                            Mall
+                        </span>
+
+                        <span class="absolute bottom-0 left-0 bg-red-600 text-white text-[9px] px-2">
+                            Super Brand Day
+                        </span>
+
+                    </div>
+
+                    <div class="text-center mt-3">
+
+                        <p class="text-[#ee4d2d] text-sm font-medium">
+                            ฿429
+                        </p>
+
+                        <div class="bg-[#ffb9a5] rounded-full h-3 mt-2 relative overflow-hidden">
+
+                            <div class="bg-[#ee4d2d] h-full w-[80%]"></div>
+
+                            <span class="absolute inset-0 text-white text-[9px] font-bold">
+                                SELLING FAST
+                            </span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Product 5 -->
+                <div class="flash-product flex-none w-1/6 relative group cursor-pointer">
+                    <div class="relative">
+
+                        <img src="./assets/flashproducts/lux.jpeg" class="w-50 aspect-square object-contain">
+
+                        <span class="absolute top-0 right-0 bg-yellow-400 text-white text-xs px-1 py-1 text-center">
+                            39%<br>OFF
+                        </span>
+
+                        <span class="absolute top-1 left-0 bg-red-600 text-white text-[10px] px-1">
+                            Mall
+                        </span>
+
+                        <span class="absolute bottom-0 left-0 bg-red-600 text-white text-[9px] px-2">
+                            Super Brand Day
+                        </span>
+
+                    </div>
+
+                    <div class="text-center mt-3">
+
+                        <p class="text-[#ee4d2d] text-sm font-medium">
+                            ฿429
+                        </p>
+
+                        <div class="bg-[#ffb9a5] rounded-full h-3 mt-2 relative overflow-hidden">
+
+                            <div class="bg-[#ee4d2d] h-full w-[80%]"></div>
+
+                            <span class="absolute inset-0 text-white text-[9px] font-bold">
+                                SELLING FAST
+                            </span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Product 6 -->
+                <div class="flash-product flex-none w-1/6 relative group cursor-pointer">
+                    <div class="relative">
+
+                        <img src="./assets/flashproducts/nivea.jpg" class="w-50 aspect-square object-contain">
+
+                        <span class="absolute top-0 right-0 bg-yellow-400 text-white text-xs px-1 py-1 text-center">
+                            39%<br>OFF
+                        </span>
+
+                        <span class="absolute top-1 left-0 bg-red-600 text-white text-[10px] px-1">
+                            Mall
+                        </span>
+
+                        <span class="absolute bottom-0 left-0 bg-red-600 text-white text-[9px] px-2">
+                            Super Brand Day
+                        </span>
+
+                    </div>
+
+                    <div class="text-center mt-3">
+
+                        <p class="text-[#ee4d2d] text-sm font-medium">
+                            ฿429
+                        </p>
+
+                        <div class="bg-[#ffb9a5] rounded-full h-3 mt-2 relative overflow-hidden">
+
+                            <div class="bg-[#ee4d2d] h-full w-[80%]"></div>
+
+                            <span class="absolute inset-0 text-white text-[9px] font-bold">
+                                SELLING FAST
+                            </span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Product 7 -->
+                <div class="flash-product flex-none w-1/6 relative group cursor-pointer">
+                    <div class="relative">
+
+                        <img src="./assets/flashproducts/handcream.jpeg" class="w-50 aspect-square object-contain">
+
+                        <span class="absolute top-0 right-0 bg-yellow-400 text-white text-xs px-1 py-1 text-center">
+                            39%<br>OFF
+                        </span>
+
+                        <span class="absolute top-1 left-0 bg-red-600 text-white text-[10px] px-1">
+                            Mall
+                        </span>
+
+                        <span class="absolute bottom-0 left-0 bg-red-600 text-white text-[9px] px-2">
+                            Super Brand Day
+                        </span>
+
+                    </div>
+
+                    <div class="text-center mt-3">
+
+                        <p class="text-[#ee4d2d] text-sm font-medium">
+                            ฿429
+                        </p>
+
+                        <div class="bg-[#ffb9a5] rounded-full h-3 mt-2 relative overflow-hidden">
+
+                            <div class="bg-[#ee4d2d] h-full w-[80%]"></div>
+
+                            <span class="absolute inset-0 text-white text-[9px] font-bold">
+                                SELLING FAST
+                            </span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Product 8 -->
+                <div class="flash-product flex-none w-1/6 relative group cursor-pointer">
+                    <div class="relative">
+
+                        <img src="./assets/flashproducts/bubble.jpeg" class="w-50 aspect-square object-contain">
+
+                        <span class="absolute top-0 right-0 bg-yellow-400 text-white text-xs px-1 py-1 text-center">
+                            39%<br>OFF
+                        </span>
+
+                        <span class="absolute top-1 left-0 bg-red-600 text-white text-[10px] px-1">
+                            Mall
+                        </span>
+
+                        <span class="absolute bottom-0 left-0 bg-red-600 text-white text-[9px] px-2">
+                            Super Brand Day
+                        </span>
+
+                    </div>
+
+                    <div class="text-center mt-3">
+
+                        <p class="text-[#ee4d2d] text-sm font-medium">
+                            ฿429
+                        </p>
+
+                        <div class="bg-[#ffb9a5] rounded-full h-3 mt-2 relative overflow-hidden">
+
+                            <div class="bg-[#ee4d2d] h-full w-[80%]"></div>
+
+                            <span class="absolute inset-0 text-white text-[9px] font-bold">
+                                SELLING FAST
+                            </span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Product 9 -->
+                <div class="flash-product flex-none w-1/6 relative group cursor-pointer">
+                    <div class="relative">
+
+                        <img src="./assets/flashproducts/bubbleshower.jpeg" class="w-50 aspect-square object-contain">
+
+                        <span class="absolute top-0 right-0 bg-yellow-400 text-white text-xs px-1 py-1 text-center">
+                            39%<br>OFF
+                        </span>
+
+                        <span class="absolute top-1 left-0 bg-red-600 text-white text-[10px] px-1">
+                            Mall
+                        </span>
+
+                        <span class="absolute bottom-0 left-0 bg-red-600 text-white text-[9px] px-2">
+                            Super Brand Day
+                        </span>
+
+                    </div>
+
+                    <div class="text-center mt-3">
+
+                        <p class="text-[#ee4d2d] text-sm font-medium">
+                            ฿429
+                        </p>
+
+                        <div class="bg-[#ffb9a5] rounded-full h-3 mt-2 relative overflow-hidden">
+
+                            <div class="bg-[#ee4d2d] h-full w-[80%]"></div>
+
+                            <span class="absolute inset-0 text-white text-[9px] font-bold">
+                                SELLING FAST
+                            </span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Product 11 -->
+                <div class="flash-product flex-none w-1/6 relative group cursor-pointer">
+                    <div class="relative">
+
+                        <img src="./assets/flashproducts/pantene.jpeg" class="w-50 aspect-square object-contain">
+
+                        <span class="absolute top-0 right-0 bg-yellow-400 text-white text-xs px-1 py-1 text-center">
+                            39%<br>OFF
+                        </span>
+
+                        <span class="absolute top-1 left-0 bg-red-600 text-white text-[10px] px-1">
+                            Mall
+                        </span>
+
+                        <span class="absolute bottom-0 left-0 bg-red-600 text-white text-[9px] px-2">
+                            Super Brand Day
+                        </span>
+
+                    </div>
+
+                    <div class="text-center mt-3">
+
+                        <p class="text-[#ee4d2d] text-sm font-medium">
+                            ฿429
+                        </p>
+
+                        <div class="bg-[#ffb9a5] rounded-full h-3 mt-2 relative overflow-hidden">
+
+                            <div class="bg-[#ee4d2d] h-full w-[80%]"></div>
+
+                            <span class="absolute inset-0 text-white text-[9px] font-bold">
+                                SELLING FAST
+                            </span>
+                        </div>
+
+                    </div>
+
+                </div>
+                <div class="flash-product flex-none w-1/6 relative group cursor-pointer">
+                    <div class="relative">
+
+                        <img src="./assets/flashproducts/essence.jpeg" class="w-50 aspect-square object-contain">
+
+                        <span class="absolute top-0 right-0 bg-yellow-400 text-white text-xs px-1 py-1 text-center">
+                            39%<br>OFF
+                        </span>
+
+                        <span class="absolute top-1 left-0 bg-red-600 text-white text-[10px] px-1">
+                            Mall
+                        </span>
+
+                        <span class="absolute bottom-0 left-0 bg-red-600 text-white text-[9px] px-2">
+                            Super Brand Day
+                        </span>
+
+                    </div>
+
+                    <div class="text-center mt-3">
+
+                        <p class="text-[#ee4d2d] text-sm font-medium">
+                            ฿429
+                        </p>
+
+                        <div class="bg-[#ffb9a5] rounded-full h-3 mt-2 relative overflow-hidden">
+
+                            <div class="bg-[#ee4d2d] h-full w-[80%]"></div>
+
+                            <span class="absolute inset-0 text-white text-[9px] font-bold">
+                                SELLING FAST
+                            </span>
+                        </div>
+
+                    </div>
+
+                </div>
+                <div class="flash-product flex-none w-1/6 relative group cursor-pointer">
+                    <div class="relative">
+
+                        <img src="./assets/flashproducts/shower.jpeg" class="w-50 aspect-square object-contain">
+
+                        <span class="absolute top-0 right-0 bg-yellow-400 text-white text-xs px-1 py-1 text-center">
+                            39%<br>OFF
+                        </span>
+
+                        <span class="absolute top-1 left-0 bg-red-600 text-white text-[10px] px-1">
+                            Mall
+                        </span>
+
+                        <span class="absolute bottom-0 left-0 bg-red-600 text-white text-[9px] px-2">
+                            Super Brand Day
+                        </span>
+
+                    </div>
+
+                    <div class="text-center mt-3">
+
+                        <p class="text-[#ee4d2d] text-sm font-medium">
+                            ฿429
+                        </p>
+
+                        <div class="bg-[#ffb9a5] rounded-full h-3 mt-2 relative overflow-hidden">
+
+                            <div class="bg-[#ee4d2d] h-full w-[80%]"></div>
+
+                            <span class="absolute inset-0 text-white text-[9px] font-bold">
+                                SELLING FAST
+                            </span>
+                        </div>
+
+                    </div>
+
+                </div>
+                <div class="flash-product flex-none w-1/6 relative group cursor-pointer">
+                    <div class="relative">
+
+                        <img src="./assets/flashproducts/serum.jpeg" class="w-50 aspect-square object-contain">
+
+                        <span class="absolute top-0 right-0 bg-yellow-400 text-white text-xs px-1 py-1 text-center">
+                            39%<br>OFF
+                        </span>
+
+                        <span class="absolute top-1 left-0 bg-red-600 text-white text-[10px] px-1">
+                            Mall
+                        </span>
+
+                        <span class="absolute bottom-0 left-0 bg-red-600 text-white text-[9px] px-2">
+                            Super Brand Day
+                        </span>
+
+                    </div>
+
+                    <div class="text-center mt-3">
+
+                        <p class="text-[#ee4d2d] text-sm font-medium">
+                            ฿429
+                        </p>
+
+                        <div class="bg-[#ffb9a5] rounded-full h-3 mt-2 relative overflow-hidden">
+
+                            <div class="bg-[#ee4d2d] h-full w-[80%]"></div>
+
+                            <span class="absolute inset-0 text-white text-[9px] font-bold">
+                                SELLING FAST
+                            </span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+            </div>
+            <!-- Right Button -->
+            <button onclick="scrollFlashProducts(1)" class="absolute right-0 top-1/2 -translate-y-1/2 z-10
         bg-white shadow-md rounded-full w-9 h-9
         flex items-center justify-center text-gray-600
         hover:text-[#ee4d2d]">
 
-                    <i class="fa-solid fa-chevron-right"></i>
-                </button>
-            </div>
-
+                <i class="fa-solid fa-chevron-right"></i>
+            </button>
         </div>
+
     </div>
+
     </section>
 
     <!-- Shopeee Mall -->
-    <div class="w-full max-w-7xl mx-auto px-3 mt-1">
-        <div class="bg-white flex items-center justify-between px-4 py-4">
+    <div class="w-full max-w-7xl mx-auto px-3 mt-10 shadow-lg">
+        <div class="bg-white flex items-center justify-between px-4 py-4 mt-3">
 
             <div class="flex items-center justify-center gap-2">
 
@@ -1189,8 +1222,8 @@
 
 
     <!-- Top Product Div -->
-    <div class="w-full max-w-7xl mx-auto px-3 mt-1">
-        <div class="bg-white shadow-2xl">
+    <div class="max-w-7xl mx-auto px-3 mt-5 shadow-lg">
+        <div class="bg-white ">
             <div class="flex items-center justify-between px-4 py-4">
 
 
@@ -1796,8 +1829,8 @@
 
 
     <!-- Daily Discover Section -->
-    <div class="w-full max-w-7xl mx-auto px-3 mt-8 mb-10">
-        <div class="bg-white shadow-lg">
+    <div class="w-full max-w-7xl mx-auto px-3 mt-8 mb-10 shadow-lg">
+        <div class="bg-white">
             <!-- Section Header -->
             <div class="border-b-2 border-[#ee4d2d] bg-white">
 
