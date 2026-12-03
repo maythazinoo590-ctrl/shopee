@@ -1,5 +1,4 @@
-
-<header class="bg-[#ee4d2d] text-white">
+<header class="bg-[#ee4d2d] text-white w-full">
 
     <!-- Top Navigation -->
     <div class="hidden lg:flex w-full max-w-7xl mx-auto items-center justify-between px-3 py-2 text-xs">
@@ -7,16 +6,16 @@
         <!-- First Group -->
         <div class="flex items-center gap-3">
 
-            <a href="#">Selling Centre</a>
+            <a href="#" class="whitespace-nowrap">Selling Centre</a>
             <span class="text-white/50">|</span>
 
-            <a href="#">Start Selling</a>
+            <a href="#" class="whitespace-nowrap">Start Selling</a>
             <span class="text-white/50">|</span>
 
-            <a href="#">Download</a>
+            <a href="#" class="whitespace-nowrap">Download</a>
             <span class="text-white/50">|</span>
 
-            <a href="#">Follow us on</a>
+            <a href="#" class="whitespace-nowrap">Follow us on</a>
 
             <a href="#"><i class="fa-brands fa-facebook text-base"></i></a>
             <a href="#"><i class="fa-brands fa-instagram text-base"></i></a>
@@ -25,7 +24,7 @@
         </div>
 
         <!-- Second Group -->
-        <div class="flex items-center gap-3">
+        <div class="flex items-center gap-3 shrink-0">
 
             <i class="fa-solid fa-bell"></i>
             <a href="#">Notifications</a>
@@ -33,12 +32,43 @@
             <i class="fa-regular fa-circle-question"></i>
             <a href="#">Help</a>
 
-            <i class="fa-solid fa-globe"></i>
-            <a href="#">English</a>
+            <!-- Language Dropdown -->
+            <details class="relative group">
 
-            <a href="#">Sign up</a>
+                <summary class="flex items-center gap-1 cursor-pointer list-none whitespace-nowrap">
+
+                    <i class="fa-solid fa-globe"></i>
+                    <span>English</span>
+
+                    <i class="fa-solid fa-chevron-down text-xs transition-transform group-open:rotate-180"></i>
+
+                </summary>
+
+                <!-- Dropdown Menu -->
+                <div class="absolute right-0 top-full mt-3 w-44 bg-white text-gray-800
+                    shadow-lg rounded-sm z-50 py-2">
+
+                    <!-- Arrow -->
+                    <div class="absolute -top-2 right-7 w-0 h-0
+                        border-l-8 border-l-transparent
+                        border-r-8 border-r-transparent
+                        border-b-8 border-b-white"></div>
+
+                    <a href="#" class="block px-4 py-2 text-[#ee4d2d] hover:bg-gray-100">
+                        English
+                    </a>
+
+                    <a href="#" class="block px-4 py-2 hover:bg-gray-100">
+                        Thailand
+                    </a>
+
+                </div>
+
+            </details>
+
+            <a href="#" class="whitespace-nowrap">Sign up</a>
             <span class="text-white/50">|</span>
-            <a href="#">Login</a>
+            <a href="#" class="whitespace-nowrap">Login</a>
 
         </div>
 
@@ -46,12 +76,14 @@
 
 
     <!-- Logo + Search + Cart -->
-    <div class="mx-auto flex w-full max-w-7xl items-center gap-2 sm:gap-4 lg:gap-5 px-3 sm:px-4 py-2 sm:py-3">
+    <div class="mx-auto flex w-full max-w-7xl items-center gap-2 sm:gap-4 lg:gap-5 px-2 sm:px-4 py-2 sm:py-3">
 
         <!-- Logo -->
-        <a href="index.html" class="flex shrink-0 items-center gap-1 sm:gap-2 text-lg sm:text-2xl lg:text-3xl font-bold">
+        <a href="index.html"
+            class="flex shrink-0 items-center gap-1 sm:gap-2 text-lg sm:text-2xl lg:text-3xl font-bold">
 
-            <img src="/img/shopee.png" class="h-8 w-8 sm:h-10 sm:w-10 lg:h-12 lg:w-12 object-contain" alt="Shopee Logo">
+            <img src="./assets/img/shopee.png" class="h-8 w-8 sm:h-10 sm:w-10 lg:h-12 lg:w-12 object-contain"
+                alt="Shopee Logo">
 
             <span>Shopee</span>
 
@@ -62,7 +94,7 @@
         <div class="flex flex-1 flex-col min-w-0 gap-1">
 
             <!-- Search Bar -->
-            <form action="category.html" method="GET" class="flex w-full rounded-sm bg-white p-1">
+            <form action="searchresult.html" method="GET" class="flex w-full min-w-0 rounded-sm bg-white p-1">
 
                 <input type="search" name="search" placeholder="Search for products..."
                     class="min-w-0 flex-1 px-2 sm:px-3 py-2 text-xs sm:text-sm text-gray-800 outline-none">
@@ -70,8 +102,11 @@
                 <button type="submit" class="shrink-0 rounded-sm bg-[#ee4d2d] px-3 sm:px-6 py-2 text-white">
 
                     <i class="fa-solid fa-magnifying-glass"></i>
+
                 </button>
+
             </form>
+
 
             <!-- Suggested Product Links -->
             <div class="hidden sm:flex items-center gap-3 overflow-x-auto whitespace-nowrap text-xs text-white">
@@ -88,14 +123,14 @@
 
         </div>
 
+
         <!-- Cart -->
-        <a href="cart.html" aria-label="Shopping cart" class="shrink-0 text-lg sm:text-xl lg:text-2xl">
+        <a href="cart.html" aria-label="Shopping cart" class="shrink-0 text-lg sm:text-xl lg:text-2xl px-1 sm:px-2">
 
             <i class="fa-solid fa-cart-shopping"></i>
 
         </a>
 
     </div>
-
 
 </header>

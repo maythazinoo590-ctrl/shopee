@@ -15,7 +15,7 @@
 <body>
 
     <!-- nav bar -->
-    <header class="bg-[#ee4d2d] text-white">
+    <header class="bg-[#ee4d2d] text-white w-full">
 
         <!-- Top Navigation -->
         <div class="hidden lg:flex w-full max-w-7xl mx-auto items-center justify-between px-3 py-2 text-xs">
@@ -23,16 +23,16 @@
             <!-- First Group -->
             <div class="flex items-center gap-3">
 
-                <a href="#">Selling Centre</a>
+                <a href="#" class="whitespace-nowrap">Selling Centre</a>
                 <span class="text-white/50">|</span>
 
-                <a href="#">Start Selling</a>
+                <a href="#" class="whitespace-nowrap">Start Selling</a>
                 <span class="text-white/50">|</span>
 
-                <a href="#">Download</a>
+                <a href="#" class="whitespace-nowrap">Download</a>
                 <span class="text-white/50">|</span>
 
-                <a href="#">Follow us on</a>
+                <a href="#" class="whitespace-nowrap">Follow us on</a>
 
                 <a href="#"><i class="fa-brands fa-facebook text-base"></i></a>
                 <a href="#"><i class="fa-brands fa-instagram text-base"></i></a>
@@ -40,27 +40,25 @@
 
             </div>
 
-
             <!-- Second Group -->
-            <div class="flex items-center gap-3 text-white text-sm">
+            <div class="flex items-center gap-3 shrink-0">
 
-                <div class="flex items-center gap-1">
-                    <i class="fa-regular fa-bell"></i>
-                    <a href="#">Notifications</a>
-                </div>
+                <i class="fa-solid fa-bell"></i>
+                <a href="#">Notifications</a>
 
-                <div class="flex items-center gap-1">
-                    <i class="fa-regular fa-circle-question"></i>
-                    <a href="#">Help</a>
-                </div>
+                <i class="fa-regular fa-circle-question"></i>
+                <a href="#">Help</a>
 
                 <!-- Language Dropdown -->
                 <details class="relative group">
 
-                    <summary class="flex items-center gap-1 cursor-pointer list-none">
+                    <summary class="flex items-center gap-1 cursor-pointer list-none whitespace-nowrap">
+
                         <i class="fa-solid fa-globe"></i>
                         <span>English</span>
+
                         <i class="fa-solid fa-chevron-down text-xs transition-transform group-open:rotate-180"></i>
+
                     </summary>
 
                     <!-- Dropdown Menu -->
@@ -77,7 +75,6 @@
                             English
                         </a>
 
-
                         <a href="#" class="block px-4 py-2 hover:bg-gray-100">
                             Thailand
                         </a>
@@ -86,23 +83,24 @@
 
                 </details>
 
-                <a href="#">Sign up</a>
+                <a href="#" class="whitespace-nowrap">Sign up</a>
                 <span class="text-white/50">|</span>
-                <a href="#">Login</a>
+                <a href="#" class="whitespace-nowrap">Login</a>
 
             </div>
-
 
         </div>
 
 
         <!-- Logo + Search + Cart -->
-        <div class="mx-auto flex w-full max-w-7xl items-center gap-5 px-3 py-3">
+        <div class="mx-auto flex w-full max-w-7xl items-center gap-2 sm:gap-4 lg:gap-5 px-2 sm:px-4 py-2 sm:py-3">
 
             <!-- Logo -->
-            <a href="index.html" class="flex shrink-0 items-center gap-2 text-xl font-bold sm:text-2xl lg:text-3xl">
+            <a href="index.html"
+                class="flex shrink-0 items-center gap-1 sm:gap-2 text-lg sm:text-2xl lg:text-3xl font-bold">
 
-                <img src="/img/shopee.png" class="h-12 w-12 object-contain" alt="Shopee Logo">
+                <img src="./assets/img/shopee.png" class="h-8 w-8 sm:h-10 sm:w-10 lg:h-12 lg:w-12 object-contain"
+                    alt="Shopee Logo">
 
                 <span>Shopee</span>
 
@@ -113,19 +111,25 @@
             <div class="flex flex-1 flex-col min-w-0 gap-1">
 
                 <!-- Search Bar -->
-                <form action="category.html" method="GET" class="flex w-full rounded-sm bg-white p-1">
+
+                <form action="searchresult.html" method="GET" class="flex w-full min-w-0 rounded-sm bg-white p-1">
 
                     <input type="search" name="search" placeholder="Search for products..."
-                        class="min-w-0 flex-1 px-3 py-2 text-sm text-gray-800 outline-none">
+                        class="min-w-0 flex-1 px-2 sm:px-3 py-2 text-xs sm:text-sm text-gray-800 outline-none">
 
-                    <button type="submit" class="shrink-0 rounded-sm bg-[#ee4d2d] px-6 py-2 text-white">
+                    <button type="submit" class="shrink-0 rounded-sm bg-[#ee4d2d] px-3 sm:px-6 py-2 text-white">
 
                         <i class="fa-solid fa-magnifying-glass"></i>
+
                     </button>
+
                 </form>
 
+
+
+
                 <!-- Suggested Product Links -->
-                <div class="flex items-center gap-3 overflow-hidden whitespace-nowrap text-xs text-white">
+                <div class="hidden sm:flex items-center gap-3 overflow-x-auto whitespace-nowrap text-xs text-white">
 
                     <a href="#" class="hover:text-gray-200">16 Pro Max Phone</a>
                     <a href="#" class="hover:text-gray-200">iPhone 18</a>
@@ -139,15 +143,15 @@
 
             </div>
 
+
             <!-- Cart -->
-            <a href="cart.html" aria-label="Shopping cart" class="shrink-0 text-2xl">
+            <a href="cart.html" aria-label="Shopping cart" class="shrink-0 text-lg sm:text-xl lg:text-2xl px-1 sm:px-2">
 
                 <i class="fa-solid fa-cart-shopping"></i>
 
             </a>
 
         </div>
-
 
     </header>
 
@@ -167,23 +171,26 @@
                     <div class="relative h-64 md:h-80 lg:h-96 overflow-hidden rounded-lg">
 
                         <div class="hidden duration-700 ease-in-out" data-carousel-item="active">
-                            <img src="/img/pic1.webp" class="absolute w-full h-full object-cover" alt="Image 1">
+                            <img src="./assets/img/pic1.webp" class="absolute w-full h-full object-cover" alt="Image 1">
                         </div>
 
                         <div class="hidden duration-700 ease-in-out" data-carousel-item>
-                            <img src="/img/pic2.webp" class="absolute w-full h-full object-cover" alt="Image 2">
+                            <img src="./assets/img/pic2.webp" class="absolute w-full h-full object-cover" alt="Image 2">
                         </div>
 
                         <div class="hidden duration-700 ease-in-out" data-carousel-item>
-                            <img src="/img/pic3.webp" class="absolute inset-0 w-full h-full object-cover" alt="Image 3">
+                            <img src="./assets/img/pic3.webp" class="absolute inset-0 w-full h-full object-cover"
+                                alt="Image 3">
                         </div>
 
                         <div class="hidden duration-700 ease-in-out" data-carousel-item>
-                            <img src="/img/pic4.webp" class="absolute inset-0 w-full h-full object-cover" alt="Image 4">
+                            <img src="./assets/img/pic4.webp" class="absolute inset-0 w-full h-full object-cover"
+                                alt="Image 4">
                         </div>
 
                         <div class="hidden duration-700 ease-in-out" data-carousel-item>
-                            <img src="/img/pic5.webp" class="absolute inset-0 w-full h-full object-cover" alt="Image 5">
+                            <img src="./assets/img/pic5.webp" class="absolute inset-0 w-full h-full object-cover"
+                                alt="Image 5">
                         </div>
 
                     </div>
@@ -212,9 +219,11 @@
                 <!-- Two Right Images -->
                 <div class="hidden lg:flex flex-col gap-3">
 
-                    <img src="/img/pic1.webp" class="w-full h-[186px] object-cover rounded-lg" alt="Side image 1">
+                    <img src="./assets/img/pic1.webp" class="w-full h-[186px] object-cover rounded-lg"
+                        alt="Side image 1">
 
-                    <img src="/img/image2.webp" class="w-full h-[186px] object-cover rounded-lg" alt="Side image 2">
+                    <img src="./assets/img/image2.webp" class="w-full h-[186px] object-cover rounded-lg"
+                        alt="Side image 2">
 
                 </div>
 
@@ -225,37 +234,38 @@
             <div class="grid grid-cols-4 sm:grid-cols-7 gap-4 py-5 text-center">
 
                 <div class="flex flex-col items-center gap-2">
-                    <img src="/img/free.webp" class="w-15 h-15 object-cover rounded-lg" alt="Free Shipping">
+                    <img src="./assets/img/free.webp" class="w-15 h-15 object-cover rounded-lg" alt="Free Shipping">
                     <p class="text-xs sm:text-sm">Free Shipping</p>
                 </div>
 
                 <div class="flex flex-col items-center gap-2">
-                    <img src="/img/fulfilled.webp" class="w-15 h-15 object-cover rounded-lg" alt="Fulfilled">
+                    <img src="./assets/img/fulfilled.webp" class="w-15 h-15 object-cover rounded-lg" alt="Fulfilled">
                     <p class="text-xs sm:text-sm">Fulfilled</p>
                 </div>
 
                 <div class="flex flex-col items-center gap-2">
-                    <img src="/img/shopeetrendy.webp" class="w-15 h-15 object-cover rounded-lg" alt="Shopee Trendy">
+                    <img src="./assets/img/shopeetrendy.webp" class="w-15 h-15 object-cover rounded-lg"
+                        alt="Shopee Trendy">
                     <p class="text-xs sm:text-sm">Shopee Trendy</p>
                 </div>
 
                 <div class="flex flex-col items-center gap-2">
-                    <img src="/img/mall.webp" class="w-15 h-15 object-cover rounded-lg" alt="Shopee Mall">
+                    <img src="./assets/img/mall.webp" class="w-15 h-15 object-cover rounded-lg" alt="Shopee Mall">
                     <p class="text-xs sm:text-sm">Shopee Mall</p>
                 </div>
 
                 <div class="flex flex-col items-center gap-2">
-                    <img src="/img/fashion.webp" class="w-15 h-15 object-cover rounded-lg" alt="Fashion">
+                    <img src="./assets/img/fashion.webp" class="w-15 h-15 object-cover rounded-lg" alt="Fashion">
                     <p class="text-xs sm:text-sm">Fashion</p>
                 </div>
 
                 <div class="flex flex-col items-center gap-2">
-                    <img src="/img/cheap.webp" class="w-15 h-15 object-cover rounded-lg" alt="Cheap on Shopee">
+                    <img src="./assets/img/cheap.webp" class="w-15 h-15 object-cover rounded-lg" alt="Cheap on Shopee">
                     <p class="text-xs sm:text-sm">Cheap on Shopee</p>
                 </div>
 
                 <div class="flex flex-col items-center gap-2">
-                    <img src="/img/market.webp" class="w-15 h-15 object-cover rounded-lg" alt="Supermarket">
+                    <img src="./assets/img/market.webp" class="w-15 h-15 object-cover rounded-lg" alt="Supermarket">
                     <p class="text-xs sm:text-sm">Supermarket</p>
                 </div>
 
@@ -265,3762 +275,357 @@
     </div>
 
     <!-- Third Banner -->
-    <div class="w-full h-full max-w-5xl mx-auto px-3 py-5">
-        <img src="/img/Third.webp" class="w-full object-cover rounded-lg" alt="Bottom Banner">
+    <div class="w-full h-full max-w-7xl mx-auto px-3 py-5">
+        <img src="./assets/img/Third.webp" class="w-full object-cover rounded-lg" alt="Bottom Banner">
     </div>
 
 
     <!-- Categories Section -->
-    <div class="w-full max-w-7xl mx-auto px-3 py-7">
 
-        <div class="bg-white shadow-lg rounded-sm p-4">
+    <div class="w-full max-w-7xl mx-auto px-2 sm:px-3 lg:px-4 py-4 sm:py-6 lg:py-7">
+
+        <div class="bg-white shadow-lg rounded-sm p-2 sm:p-4">
 
             <!-- Title -->
-            <h2 class="text-lg font-medium text-grey-500 mb-5">
+            <h2 class="text-base sm:text-lg font-medium text-gray-500 mb-3 sm:mb-5">
                 CATEGORIES
             </h2>
 
-            <!-- Slider Wrapper -->
             <div class="relative">
 
                 <!-- Left Button -->
                 <button type="button" onclick="scrollCategories(-1)" class="absolute left-0 top-1/2 -translate-y-1/2 z-10
-                bg-white shadow-md rounded-full w-9 h-9
-                flex items-center justify-center hover:bg-gray-100 border border-gray-200">
-                    <i class="fa-solid fa-chevron-left"></i>
+                bg-white shadow-md rounded-full
+                w-7 h-7 sm:w-9 sm:h-9
+                flex items-center justify-center
+                hover:bg-gray-100 border border-gray-200">
+
+                    <i class="fa-solid fa-chevron-left text-xs sm:text-sm"></i>
                 </button>
 
-                <!-- Categories Viewport -->
-                <div id="categoryViewport" class="overflow-hidden mx-10">
-
+                <!-- Viewport -->
+                <div id="categoryViewport" class="overflow-hidden mx-8 sm:mx-10">
 
                     <!-- Categories Slider -->
                     <div id="categorySlider" class="grid grid-rows-2 grid-flow-col
-    auto-cols-[10%]
-    transition-transform duration-500 ease-in-out">
+                    auto-cols-[50%]
+                    sm:auto-cols-[25%]
+                    md:auto-cols-[20%]
+                    lg:auto-cols-[12.5%]
+                    xl:auto-cols-[10%]
+                    transition-transform duration-500 ease-in-out">
 
-                        <!-- Category 1 -->
-                        <a href="https://shopee.co.th/Beauty-Personal-Care-cat.11044959"
-                            class="flex flex-col items-center text-center min-w-0 group p-2 hover:border hover:border-orange-500 transition border border-1 border-gray-100">
-                            <img src="./assets/categories/beauty.webp"
-                                class="w-50 h-16 object-contain group-hover:scale-105 transition">
-                            <p class="text-xs mt-2 line-clamp-2">Beauty & Personal Care</p>
-                        </a>
-
-
-
-                        <!-- Category 2 -->
-                        <a href="https://shopee.co.th/Health-Wellness-cat.11044942"
-                            class="flex flex-col items-center text-center min-w-0 group p-2 hover:border hover:border-orange-500 transition border border-1 border-gray-100">
-                            <img src="./assets/categories/mask.webp"
-                                class="w-16 h-16 object-contain group-hover:scale-105 transition">
-                            <p class="text-xs mt-2 line-clamp-2">Health & Wellness</p>
-                        </a>
-
-
-                        <!-- Category 3 -->
-
-                        <a href="https://shopee.co.th/Men-Clothes-cat.11044945"
-                            class="flex flex-col items-center text-center min-w-0 group p-2 hover:border hover:border-orange-500 transition border border-1 border-gray-100">
-
-                            <img src="./assets/categories/men.webp"
-                                class="w-16 h-16 object-contain group-hover:scale-105 transition">
-                            <p class="text-xs mt-2 line-clamp-2">Men Clothes</p>
-                        </a>
-
-
-                        <!-- Category 4 -->
-                        <a href="https://shopee.co.th/Women-Clothes-cat.11044944"
-                            class="flex flex-col items-center text-center min-w-0 group p-2 hover:border hover:border-orange-500 transition border border-1 border-gray-100">
-                            <img src="./assets/categories/dress.webp"
-                                class="w-16 h-16 object-contain group-hover:scale-105 transition">
-                            <p class="text-xs mt-2 line-clamp-2">Women Clothes</p>
-                        </a>
-
-                        <!-- Category 5 -->
-                        <a href="https://shopee.co.th/Bags-cat.11044964 "
-                            class="flex flex-col items-center text-center min-w-0 group p-2 hover:border hover:border-orange-500 transition border border-1 border-gray-100">
-                            <img src="./assets/categories/bags.webp"
-                                class="w-16 h-16 object-contain group-hover:scale-105 transition">
-                            <p class="text-xs mt-2 line-clamp-2">Bags</p>
-                        </a>
-
-                        <!-- Category 6 -->
-                        <a href="https://shopee.co.th/Men-Shoes-cat.11044949"
-                            class="flex flex-col items-center text-center min-w-0 group p-2 hover:border hover:border-orange-500 transition border border-1 border-gray-100">
-                            <img src="./assets/categories/menshoes.webp"
-                                class="w-16 h-16 object-contain group-hover:scale-105 transition">
-                            <p class="text-xs mt-2 line-clamp-2">Men Shoes</p>
-                        </a>
-
-                        <!-- Category 7 -->
-                        <a href="https://shopee.co.th/Women-Shoes-cat.11044948 "
-                            class="flex flex-col items-center text-center min-w-0 group p-2 hover:border hover:border-orange-500 transitionborder border-1 border-gray-100">
-                            <img src="./assets/categories/womanshoes.webp"
-                                class="w-16 h-16 object-contain group-hover:scale-105 transition">
-                            <p class="text-xs mt-2 line-clamp-2">Women Shoes</p>
-                        </a>
-
-                        <!-- Category 8 -->
-                        <a href="https://shopee.co.th/Fashion-Accessories-cat.11044954"
-                            class="flex flex-col items-center text-center min-w-0 group p-2 hover:border hover:border-orange-500 transition border border-1 border-gray-100">
-                            <img src="./assets/categories/necklace.webp"
-                                class="w-16 h-16 object-contain group-hover:scale-105 transition">
-                            <p class="text-xs mt-2 line-clamp-2">Fashion Accessories</p>
-                        </a>
-
-                        <!-- Category 9 -->
-                        <a href="https://shopee.co.th/Watches-Glasses-cat.11044952"
-                            class="flex flex-col items-center text-center min-w-0 group p-2 hover:border hover:border-orange-500 transition border border-1 border-gray-100">
-                            <img src="./assets/categories/watch.webp"
-                                class="w-16 h-16 object-contain group-hover:scale-105 transition">
-                            <p class="text-xs mt-2 line-clamp-2">Watches & Glasses</p>
-                        </a>
-
-                        <!-- Category 10 -->
-                        <a href="https://shopee.co.th/Home-Living-cat.11044956"
-                            class="flex flex-col items-center text-center min-w-0 group p-2 hover:border hover:border-orange-500 transition border border-1 border-gray-100">
-                            <img src="./assets/categories/bed.webp"
-                                class="w-16 h-16 object-contain group-hover:scale-105 transition">
-                            <p class="text-xs mt-2 line-clamp-2">Home & Living</p>
-                        </a>
-
-                        <!-- Category 11 -->
-                        <a href="https://shopee.co.th/Electronics-Accessories-cat.11044946"
-                            class="flex flex-col items-center text-center min-w-0 group p-2 hover:border hover:border-orange-500 transition border border-1 border-gray-100">
-                            <img src="./assets/categories/headphone.webp"
-                                class="w-16 h-16 object-contain group-hover:scale-105 transition">
-                            <p class="text-xs mt-2 line-clamp-2">Electronics Accessories</p>
-                        </a>
-
-                        <!-- Category 12 -->
-                        <a href="https://shopee.co.th/Mobile-Tablets-cat.11044951"
-                            class="flex flex-col items-center text-center min-w-0 group p-2 hover:border hover:border-orange-500 transition border border-1 border-gray-100">
-                            <img src="./assets/categories/phone.webp"
-                                class="w-16 h-16 object-contain group-hover:scale-105 transition">
-                            <p class="text-xs mt-2 line-clamp-2">Mobile & Tablets</p>
-                        </a>
-
-                        <!-- Category 13 -->
-                        <a href="https://shopee.co.th/Home-Appliances-cat.11044955"
-                            class="flex flex-col items-center text-center min-w-0 group p-2 hover:border hover:border-orange-500 transition border border-1 border-gray-100">
-                            <img src="./assets/categories/tv.webp"
-                                class="w-16 h-16 object-contain group-hover:scale-105 transition">
-                            <p class="text-xs mt-2 line-clamp-2">Home Appliances</p>
-                        </a>
-
-                        <!-- Category 14 -->
-                        <a href="https://shopee.co.th/Computers-Laptops-cat.11044958"
-                            class="flex flex-col items-center text-center min-w-0 group p-2 hover:border hover:border-orange-500 transition border border-1 border-gray-100">
-                            <img src="./assets/categories/computer.webp"
-                                class="w-16 h-16 object-contain group-hover:scale-105 transition">
-                            <p class="text-xs mt-2 line-clamp-2">Computers & Laptops</p>
-                        </a>
-
-                        <!-- Category 15 -->
-                        <a href="https://shopee.co.th/Cameras-cat.11044963"
-                            class="flex flex-col items-center text-center min-w-0 group p-2 hover:border hover:border-orange-500 transition border border-1 border-gray-100">
-                            <img src="./assets/categories/camera.webp"
-                                class="w-16 h-16 object-contain group-hover:scale-105 transition">
-                            <p class="text-xs mt-2 line-clamp-2">Cameras</p>
-                        </a>
-
-                        <!-- Category 16 -->
-                        <a href="https://shopee.co.th/Food-Beverages-cat.11044943"
-                            class="flex flex-col items-center text-center min-w-0 group p-2 hover:border hover:border-orange-500 transition border border-1 border-gray-100">
-                            <img src="./assets/categories/food.webp"
-                                class="w-16 h-16 object-contain group-hover:scale-105 transition">
-                            <p class="text-xs mt-2 line-clamp-2">Food & Beverages</p>
-                        </a>
-
-                        <!-- Category 17 -->
-                        <a href="https://shopee.co.th/Baby-Toys-cat.11044960"
-                            class="flex flex-col items-center text-center min-w-0 group p-2 hover:border hover:border-orange-500 transition border border-1 border-gray-100">
-                            <img src="./assets/categories/milk.webp"
-                                class="w-16 h-16 object-contain group-hover:scale-105 transition">
-                            <p class="text-xs mt-2 line-clamp-2">Baby & Toys</p>
-                        </a>
-
-                        <!-- Category 18 -->
-                        <a href="https://shopee.co.th/Sports-Outdoors-cat.11044962"
-                            class="flex flex-col items-center text-center min-w-0 group p-2 hover:border hover:border-orange-500 transition border border-1 border-gray-100">
-                            <img src="./assets/categories/bicycle.webp"
-                                class="w-16 h-16 object-contain group-hover:scale-105 transition">
-                            <p class="text-xs mt-2 line-clamp-2">Sports & Outdoors</p>
-                        </a>
-
-                        <!-- Category 19 -->
-                        <a href="https://shopee.co.th/Pets-cat.11044947"
-                            class="flex flex-col items-center text-center min-w-0 group p-2 hover:border hover:border-orange-500 transition border border-1 border-gray-100">
-                            <img src="./assets/categories/pet.webp"
-                                class="w-16 h-16 object-contain group-hover:scale-105 transition">
-                            <p class="text-xs mt-2 line-clamp-2">Pets</p>
-                        </a>
-
-                        <!-- Category 20 -->
-                        <a href="https://shopee.co.th/Gaming-Accessories-cat.11044961"
-                            class="flex flex-col items-center text-center min-w-0 group p-2 hover:border hover:border-orange-500 transition">
-                            <img src="./assets/categories/gaming.webp"
-                                class="w-16 h-16 object-contain group-hover:scale-105 transition">
-                            <p class="text-xs mt-2 line-clamp-2">Gaming & Accessories</p>
-                        </a>
-
-                        <!-- Category 21 (Placeholder to show border) -->
-                        <a href="https://shopee.co.th/Gaming-Accessories-cat.11044961"
-                            class="flex flex-col items-center text-center min-w-0 group p-2 hover:border hover:border-orange-500 transition">
-                            <img src="./assets/categories/motors.webp"
-                                class="w-16 h-16 object-contain group-hover:scale-105 transition">
-                            <p class="text-xs mt-2 line-clamp-2">Motors</p>
-                        </a>
-
-                        <!-- Category 22 -->
-                        <a href="https://shopee.co.th/Gaming-Accessories-cat.11044961"
-                            class="flex flex-col items-center text-center min-w-0 group p-2 hover:border hover:border-orange-500 transition border border-1 border-gray-100">
-                            <img src="./assets/categories/Voucher.webp"
-                                class="w-16 h-16 object-contain group-hover:scale-105 transition">
-                            <p class="text-xs mt-2 line-clamp-2">Tickets and Vouchers</p>
-                        </a>
-
-                        <!-- Category 23 -->
-                        <a href="https://shopee.co.th/Gaming-Accessories-cat.11044961"
-                            class="flex flex-col items-center text-center min-w-0 group p-2 hover:border hover:border-orange-500 transition border border-1 border-gray-100">
-                            <img src="./assets/categories/Book.webp"
-                                class="w-16 h-16 object-contain group-hover:scale-105 transition">
-                            <p class="text-xs mt-2 line-clamp-2">Stationery, Books & Hobbies</p>
-                        </a>
-
-                        <!-- Category 24 -->
-                        <a href="https://shopee.co.th/Gaming-Accessories-cat.11044961"
-                            class="flex flex-col items-center text-center min-w-0 group p-2 hover:border hover:border-orange-500 transition border border-1 border-gray-100">
-                            <img src="./assets/categories/shopeepay.webp"
-                                class="w-16 h-16 object-contain group-hover:scale-105 transition">
-                            <p class="text-xs mt-2 line-clamp-2">ShopeePay Near Me</p>
-                        </a>
+                        <!-- JavaScript will display categories here -->
 
                     </div>
+
                 </div>
 
                 <!-- Right Button -->
                 <button type="button" onclick="scrollCategories(1)" class="absolute right-0 top-1/2 -translate-y-1/2 z-10
-                bg-white shadow-md rounded-full w-9 h-9
-                flex items-center justify-center hover:bg-gray-100 border border-gray-200">
-                    <i class="fa-solid fa-chevron-right"></i>
+                bg-white shadow-md rounded-full
+                w-7 h-7 sm:w-9 sm:h-9
+                flex items-center justify-center
+                hover:bg-gray-100 border border-gray-200">
+
+                    <i class="fa-solid fa-chevron-right text-xs sm:text-sm"></i>
                 </button>
 
             </div>
-
         </div>
     </div>
+    <!-- Category Section JavaScript  -->
+    <script src="./js/category.js"></script>
 
+    <!-- Flash Sale Product -->
+    <!-- Product Slider -->
+    <div class="w-full max-w-7xl mx-auto px-2 sm:px-3 mt-1 shadow-lg">
 
-    <!-- Flash Sale Div -->
-
-    <div class="w-full max-w-7xl mx-auto px-3 mt-1 shadow-lg">
         <div class="bg-white shadow-2xl">
 
-            <!--  Flash Sale Header -->
-            <div class="flex items-center justify-between px-4 py-4">
+            <!-- Flash Sale Header -->
+            <div class="flex flex-wrap items-center justify-between gap-2 px-3 sm:px-4 py-3 sm:py-4">
 
-                <!-- Left side -->
-                <div class="flex items-center gap-2">
-                    <h2 class="text-lg md:text-xl font-extrabold italic text-[#ee4d2d]">
+                <!-- Left Side -->
+                <div class="flex flex-wrap items-center gap-2">
+
+                    <h2 class="text-base sm:text-lg md:text-xl font-extrabold italic text-[#ee4d2d]">
                         ⚡ FLASH SALE
                     </h2>
 
                     <!-- Countdown -->
-                    <div class="flex items-center gap-1 text-white text-sm font-bold">
+                    <div class="flex items-center gap-1 text-white text-xs sm:text-sm font-bold">
                         <span id="hours" class="bg-black px-1.5 py-1 rounded-sm">03</span>
                         <span id="minutes" class="bg-black px-1.5 py-1 rounded-sm">06</span>
                         <span id="seconds" class="bg-black px-1.5 py-1 rounded-sm">23</span>
                     </div>
+
                 </div>
 
-                <!-- Right side -->
-                <a href="#" class="text-[#ee4d2d] text-xs md:text-sm">
+                <!-- Right Side -->
+                <a href="#" class="text-[#ee4d2d] text-xs sm:text-sm shrink-0">
                     See All &gt;
                 </a>
 
             </div>
 
-
-
         </div>
 
-
-        <!-- Flash Sale Product -->
-        <!-- Product Slider -->
-        <div id="flashViewport" class="relative px-3 pb-4 overflow-hidden">
+        <!-- Flash Sale Products -->
+        <div id="flashViewport" class="relative px-2 sm:px-3 pb-4 overflow-hidden">
 
             <!-- Left Button -->
-            <button onclick="scrollFlashProducts(-1)" class="absolute left-0 top-1/2 -translate-y-1/2 z-10
-                    bg-white shadow-md rounded-full w-9 h-9
-                        flex items-center justify-center text-gray-600
-                    hover:text-[#ee4d2d]">
+            <button type="button" onclick="scrollFlashProducts(-1)" class="absolute left-0 top-1/2 -translate-y-1/2 z-10
+            bg-white shadow-md rounded-full
+            w-7 h-7 sm:w-9 sm:h-9
+            flex items-center justify-center text-gray-600
+            hover:text-[#ee4d2d]">
 
-                <i class="fa-solid fa-chevron-left"></i>
+                <i class="fa-solid fa-chevron-left text-xs sm:text-sm"></i>
             </button>
-            <div id="flashSlider" class="flex space-x-2.5 transition-transform duration-500 ease-in-out">
 
-                <!-- Product 2 -->
-                <div class="flash-product flex-none w-1/6 relative group cursor-pointer">
-                    <div class="relative">
+            <!-- Product Slider -->
+            <div id="flashSlider" class="flex gap-2 sm:gap-2.5 transition-transform duration-500 ease-in-out">
 
-                        <img src="./assets/flashproducts/mistine.jpeg" class="w-50 aspect-square object-contain">
-
-                        <span class="absolute top-0 right-0 bg-yellow-400 text-white text-xs px-1 py-1 text-center">
-                            39%<br>OFF
-                        </span>
-
-                        <span class="absolute top-1 left-0 bg-red-600 text-white text-[10px] px-1">
-                            Mall
-                        </span>
-
-                        <span class="absolute bottom-0 left-0 bg-red-600 text-white text-[9px] px-2">
-                            Super Brand Day
-                        </span>
-
-                    </div>
-
-                    <div class="text-center mt-3">
-
-                        <p class="text-[#ee4d2d] text-sm font-medium">
-                            ฿429
-                        </p>
-
-                        <div class="bg-[#ffb9a5] rounded-full h-3 mt-2 relative overflow-hidden">
-
-                            <div class="bg-[#ee4d2d] h-full w-[80%]"></div>
-
-                            <span class="absolute inset-0 text-white text-[9px] font-bold">
-                                SELLING FAST
-                            </span>
-                        </div>
-
-                    </div>
-
-                </div>
-
-
-                <!-- Product 3 -->
-                <div class="flash-product flex-none w-1/6 relative group cursor-pointer">
-                    <div class="relative">
-
-                        <img src="./assets/flashproducts/vaseline1.jpeg" class="w-50 aspect-square object-contain">
-
-                        <span class="absolute top-0 right-0 bg-yellow-400 text-white text-xs px-1 py-1 text-center">
-                            39%<br>OFF
-                        </span>
-
-                        <span class="absolute top-1 left-0 bg-red-600 text-white text-[10px] px-1">
-                            Mall
-                        </span>
-
-                        <span class="absolute bottom-0 left-0 bg-red-600 text-white text-[9px] px-2">
-                            Super Brand Day
-                        </span>
-
-                    </div>
-
-                    <div class="text-center mt-3">
-
-                        <p class="text-[#ee4d2d] text-sm font-medium">
-                            ฿429
-                        </p>
-
-                        <div class="bg-[#ffb9a5] rounded-full h-3 mt-2 relative overflow-hidden">
-
-                            <div class="bg-[#ee4d2d] h-full w-[80%]"></div>
-
-                            <span class="absolute inset-0 text-white text-[9px] font-bold">
-                                SELLING FAST
-                            </span>
-                        </div>
-
-                    </div>
-
-                </div>
-
-                <!-- Product 4 -->
-                <div class="flash-product flex-none w-1/6 relative group cursor-pointer">
-                    <div class="relative">
-
-                        <img src="./assets/flashproducts/shampoo.jpeg" class="w-50 aspect-square object-contain">
-
-                        <span class="absolute top-0 right-0 bg-yellow-400 text-white text-xs px-1 py-1 text-center">
-                            39%<br>OFF
-                        </span>
-
-                        <span class="absolute top-1 left-0 bg-red-600 text-white text-[10px] px-1">
-                            Mall
-                        </span>
-
-                        <span class="absolute bottom-0 left-0 bg-red-600 text-white text-[9px] px-2">
-                            Super Brand Day
-                        </span>
-
-                    </div>
-
-                    <div class="text-center mt-3">
-
-                        <p class="text-[#ee4d2d] text-sm font-medium">
-                            ฿429
-                        </p>
-
-                        <div class="bg-[#ffb9a5] rounded-full h-3 mt-2 relative overflow-hidden">
-
-                            <div class="bg-[#ee4d2d] h-full w-[80%]"></div>
-
-                            <span class="absolute inset-0 text-white text-[9px] font-bold">
-                                SELLING FAST
-                            </span>
-                        </div>
-
-                    </div>
-
-                </div>
-
-
-                <!-- Product 5 -->
-                <div class="flash-product flex-none w-1/6 relative group cursor-pointer">
-                    <div class="relative">
-
-                        <img src="./assets/flashproducts/lux.jpeg" class="w-50 aspect-square object-contain">
-
-                        <span class="absolute top-0 right-0 bg-yellow-400 text-white text-xs px-1 py-1 text-center">
-                            39%<br>OFF
-                        </span>
-
-                        <span class="absolute top-1 left-0 bg-red-600 text-white text-[10px] px-1">
-                            Mall
-                        </span>
-
-                        <span class="absolute bottom-0 left-0 bg-red-600 text-white text-[9px] px-2">
-                            Super Brand Day
-                        </span>
-
-                    </div>
-
-                    <div class="text-center mt-3">
-
-                        <p class="text-[#ee4d2d] text-sm font-medium">
-                            ฿429
-                        </p>
-
-                        <div class="bg-[#ffb9a5] rounded-full h-3 mt-2 relative overflow-hidden">
-
-                            <div class="bg-[#ee4d2d] h-full w-[80%]"></div>
-
-                            <span class="absolute inset-0 text-white text-[9px] font-bold">
-                                SELLING FAST
-                            </span>
-                        </div>
-
-                    </div>
-
-                </div>
-
-
-                <!-- Product 6 -->
-                <div class="flash-product flex-none w-1/6 relative group cursor-pointer">
-                    <div class="relative">
-
-                        <img src="./assets/flashproducts/nivea.jpg" class="w-50 aspect-square object-contain">
-
-                        <span class="absolute top-0 right-0 bg-yellow-400 text-white text-xs px-1 py-1 text-center">
-                            39%<br>OFF
-                        </span>
-
-                        <span class="absolute top-1 left-0 bg-red-600 text-white text-[10px] px-1">
-                            Mall
-                        </span>
-
-                        <span class="absolute bottom-0 left-0 bg-red-600 text-white text-[9px] px-2">
-                            Super Brand Day
-                        </span>
-
-                    </div>
-
-                    <div class="text-center mt-3">
-
-                        <p class="text-[#ee4d2d] text-sm font-medium">
-                            ฿429
-                        </p>
-
-                        <div class="bg-[#ffb9a5] rounded-full h-3 mt-2 relative overflow-hidden">
-
-                            <div class="bg-[#ee4d2d] h-full w-[80%]"></div>
-
-                            <span class="absolute inset-0 text-white text-[9px] font-bold">
-                                SELLING FAST
-                            </span>
-                        </div>
-
-                    </div>
-
-                </div>
-
-                <!-- Product 7 -->
-                <div class="flash-product flex-none w-1/6 relative group cursor-pointer">
-                    <div class="relative">
-
-                        <img src="./assets/flashproducts/handcream.jpeg" class="w-50 aspect-square object-contain">
-
-                        <span class="absolute top-0 right-0 bg-yellow-400 text-white text-xs px-1 py-1 text-center">
-                            39%<br>OFF
-                        </span>
-
-                        <span class="absolute top-1 left-0 bg-red-600 text-white text-[10px] px-1">
-                            Mall
-                        </span>
-
-                        <span class="absolute bottom-0 left-0 bg-red-600 text-white text-[9px] px-2">
-                            Super Brand Day
-                        </span>
-
-                    </div>
-
-                    <div class="text-center mt-3">
-
-                        <p class="text-[#ee4d2d] text-sm font-medium">
-                            ฿429
-                        </p>
-
-                        <div class="bg-[#ffb9a5] rounded-full h-3 mt-2 relative overflow-hidden">
-
-                            <div class="bg-[#ee4d2d] h-full w-[80%]"></div>
-
-                            <span class="absolute inset-0 text-white text-[9px] font-bold">
-                                SELLING FAST
-                            </span>
-                        </div>
-
-                    </div>
-
-                </div>
-
-                <!-- Product 8 -->
-                <div class="flash-product flex-none w-1/6 relative group cursor-pointer">
-                    <div class="relative">
-
-                        <img src="./assets/flashproducts/bubble.jpeg" class="w-50 aspect-square object-contain">
-
-                        <span class="absolute top-0 right-0 bg-yellow-400 text-white text-xs px-1 py-1 text-center">
-                            39%<br>OFF
-                        </span>
-
-                        <span class="absolute top-1 left-0 bg-red-600 text-white text-[10px] px-1">
-                            Mall
-                        </span>
-
-                        <span class="absolute bottom-0 left-0 bg-red-600 text-white text-[9px] px-2">
-                            Super Brand Day
-                        </span>
-
-                    </div>
-
-                    <div class="text-center mt-3">
-
-                        <p class="text-[#ee4d2d] text-sm font-medium">
-                            ฿429
-                        </p>
-
-                        <div class="bg-[#ffb9a5] rounded-full h-3 mt-2 relative overflow-hidden">
-
-                            <div class="bg-[#ee4d2d] h-full w-[80%]"></div>
-
-                            <span class="absolute inset-0 text-white text-[9px] font-bold">
-                                SELLING FAST
-                            </span>
-                        </div>
-
-                    </div>
-
-                </div>
-
-                <!-- Product 9 -->
-                <div class="flash-product flex-none w-1/6 relative group cursor-pointer">
-                    <div class="relative">
-
-                        <img src="./assets/flashproducts/bubbleshower.jpeg" class="w-50 aspect-square object-contain">
-
-                        <span class="absolute top-0 right-0 bg-yellow-400 text-white text-xs px-1 py-1 text-center">
-                            39%<br>OFF
-                        </span>
-
-                        <span class="absolute top-1 left-0 bg-red-600 text-white text-[10px] px-1">
-                            Mall
-                        </span>
-
-                        <span class="absolute bottom-0 left-0 bg-red-600 text-white text-[9px] px-2">
-                            Super Brand Day
-                        </span>
-
-                    </div>
-
-                    <div class="text-center mt-3">
-
-                        <p class="text-[#ee4d2d] text-sm font-medium">
-                            ฿429
-                        </p>
-
-                        <div class="bg-[#ffb9a5] rounded-full h-3 mt-2 relative overflow-hidden">
-
-                            <div class="bg-[#ee4d2d] h-full w-[80%]"></div>
-
-                            <span class="absolute inset-0 text-white text-[9px] font-bold">
-                                SELLING FAST
-                            </span>
-                        </div>
-
-                    </div>
-
-                </div>
-
-                <!-- Product 11 -->
-                <div class="flash-product flex-none w-1/6 relative group cursor-pointer">
-                    <div class="relative">
-
-                        <img src="./assets/flashproducts/pantene.jpeg" class="w-50 aspect-square object-contain">
-
-                        <span class="absolute top-0 right-0 bg-yellow-400 text-white text-xs px-1 py-1 text-center">
-                            39%<br>OFF
-                        </span>
-
-                        <span class="absolute top-1 left-0 bg-red-600 text-white text-[10px] px-1">
-                            Mall
-                        </span>
-
-                        <span class="absolute bottom-0 left-0 bg-red-600 text-white text-[9px] px-2">
-                            Super Brand Day
-                        </span>
-
-                    </div>
-
-                    <div class="text-center mt-3">
-
-                        <p class="text-[#ee4d2d] text-sm font-medium">
-                            ฿429
-                        </p>
-
-                        <div class="bg-[#ffb9a5] rounded-full h-3 mt-2 relative overflow-hidden">
-
-                            <div class="bg-[#ee4d2d] h-full w-[80%]"></div>
-
-                            <span class="absolute inset-0 text-white text-[9px] font-bold">
-                                SELLING FAST
-                            </span>
-                        </div>
-
-                    </div>
-
-                </div>
-                <div class="flash-product flex-none w-1/6 relative group cursor-pointer">
-                    <div class="relative">
-
-                        <img src="./assets/flashproducts/essence.jpeg" class="w-50 aspect-square object-contain">
-
-                        <span class="absolute top-0 right-0 bg-yellow-400 text-white text-xs px-1 py-1 text-center">
-                            39%<br>OFF
-                        </span>
-
-                        <span class="absolute top-1 left-0 bg-red-600 text-white text-[10px] px-1">
-                            Mall
-                        </span>
-
-                        <span class="absolute bottom-0 left-0 bg-red-600 text-white text-[9px] px-2">
-                            Super Brand Day
-                        </span>
-
-                    </div>
-
-                    <div class="text-center mt-3">
-
-                        <p class="text-[#ee4d2d] text-sm font-medium">
-                            ฿429
-                        </p>
-
-                        <div class="bg-[#ffb9a5] rounded-full h-3 mt-2 relative overflow-hidden">
-
-                            <div class="bg-[#ee4d2d] h-full w-[80%]"></div>
-
-                            <span class="absolute inset-0 text-white text-[9px] font-bold">
-                                SELLING FAST
-                            </span>
-                        </div>
-
-                    </div>
-
-                </div>
-                <div class="flash-product flex-none w-1/6 relative group cursor-pointer">
-                    <div class="relative">
-
-                        <img src="./assets/flashproducts/shower.jpeg" class="w-50 aspect-square object-contain">
-
-                        <span class="absolute top-0 right-0 bg-yellow-400 text-white text-xs px-1 py-1 text-center">
-                            39%<br>OFF
-                        </span>
-
-                        <span class="absolute top-1 left-0 bg-red-600 text-white text-[10px] px-1">
-                            Mall
-                        </span>
-
-                        <span class="absolute bottom-0 left-0 bg-red-600 text-white text-[9px] px-2">
-                            Super Brand Day
-                        </span>
-
-                    </div>
-
-                    <div class="text-center mt-3">
-
-                        <p class="text-[#ee4d2d] text-sm font-medium">
-                            ฿429
-                        </p>
-
-                        <div class="bg-[#ffb9a5] rounded-full h-3 mt-2 relative overflow-hidden">
-
-                            <div class="bg-[#ee4d2d] h-full w-[80%]"></div>
-
-                            <span class="absolute inset-0 text-white text-[9px] font-bold">
-                                SELLING FAST
-                            </span>
-                        </div>
-
-                    </div>
-
-                </div>
-                <div class="flash-product flex-none w-1/6 relative group cursor-pointer">
-                    <div class="relative">
-
-                        <img src="./assets/flashproducts/serum.jpeg" class="w-50 aspect-square object-contain">
-
-                        <span class="absolute top-0 right-0 bg-yellow-400 text-white text-xs px-1 py-1 text-center">
-                            39%<br>OFF
-                        </span>
-
-                        <span class="absolute top-1 left-0 bg-red-600 text-white text-[10px] px-1">
-                            Mall
-                        </span>
-
-                        <span class="absolute bottom-0 left-0 bg-red-600 text-white text-[9px] px-2">
-                            Super Brand Day
-                        </span>
-
-                    </div>
-
-                    <div class="text-center mt-3">
-
-                        <p class="text-[#ee4d2d] text-sm font-medium">
-                            ฿429
-                        </p>
-
-                        <div class="bg-[#ffb9a5] rounded-full h-3 mt-2 relative overflow-hidden">
-
-                            <div class="bg-[#ee4d2d] h-full w-[80%]"></div>
-
-                            <span class="absolute inset-0 text-white text-[9px] font-bold">
-                                SELLING FAST
-                            </span>
-                        </div>
-
-                    </div>
-
-                </div>
-
-
+                <!-- Products will display here using JavaScript -->
 
             </div>
-            <!-- Right Button -->
-            <button onclick="scrollFlashProducts(1)" class="absolute right-0 top-1/2 -translate-y-1/2 z-10
-        bg-white shadow-md rounded-full w-9 h-9
-        flex items-center justify-center text-gray-600
-        hover:text-[#ee4d2d]">
 
-                <i class="fa-solid fa-chevron-right"></i>
+            <!-- Right Button -->
+            <button type="button" onclick="scrollFlashProducts(1)" class="absolute right-0 top-1/2 -translate-y-1/2 z-10
+            bg-white shadow-md rounded-full
+            w-7 h-7 sm:w-9 sm:h-9
+            flex items-center justify-center text-gray-600
+            hover:text-[#ee4d2d]">
+
+                <i class="fa-solid fa-chevron-right text-xs sm:text-sm"></i>
             </button>
+
         </div>
 
     </div>
 
+    <!-- Flash Sale JavaScript -->
+    <script src="./js/flashsale.js"></script>
+
     </section>
 
+
     <!-- Shopeee Mall -->
-    <div class="w-full max-w-7xl mx-auto px-3 mt-10 shadow-lg">
-        <div class="bg-white flex items-center justify-between px-4 py-4 mt-3">
 
-            <div class="flex items-center justify-center gap-2">
 
-                <h2 class="text-lg md:text-xl font-extrabold italic text-[#ee4d2d]">
+    <div class="w-full max-w-7xl mx-auto px-2 sm:px-3 lg:px-4 mt-5 sm:mt-8 lg:mt-10 shadow-lg">
+
+        <!-- Shopee Mall Header -->
+        <div
+            class="bg-white flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 px-3 sm:px-4 py-3 sm:py-4 mt-3">
+
+            <!-- Left Side -->
+            <div class="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-3 min-w-0">
+
+                <h2 class="text-base sm:text-lg md:text-xl font-extrabold italic text-[#ee4d2d] whitespace-nowrap">
                     SHOPEE MALL
                 </h2>
-                <div class="flex items-center gap-2 ">
-                    <span class="text-gray-500">|</span>
-                    <img src="/img/special.png" class="w-5">
-                    <span class="text-black-500 text-2xs">Special Deals</span>
-                    <img src="/img/authentic.png" class="w-5">
-                    <span class="text-black-500 text-2xs">100% Authentic</span>
-                    <img src="/img/return.png" class="w-5">
-                    <span class="text-black-500 text-2xs">15 days Return/Refund</span>
+
+                <!-- Mall Benefits -->
+                <div class="flex flex-wrap items-center gap-x-2 sm:gap-x-3 gap-y-2">
+
+                    <span class="hidden sm:inline text-gray-500">|</span>
+
+                    <div class="flex items-center gap-1">
+                        <img src="./assets/img/special.png" class="w-4 h-4 sm:w-5 sm:h-5 object-contain"
+                            alt="Special Deals">
+
+                        <span class="text-gray-700 text-[10px] sm:text-xs whitespace-nowrap">
+                            Special Deals
+                        </span>
+                    </div>
+
+                    <div class="flex items-center gap-1">
+                        <img src="./assets/img/authentic.png" class="w-4 h-4 sm:w-5 sm:h-5 object-contain"
+                            alt="Authentic">
+
+                        <span class="text-gray-700 text-[10px] sm:text-xs whitespace-nowrap">
+                            100% Authentic
+                        </span>
+                    </div>
+
+                    <div class="flex items-center gap-1">
+                        <img src="./assets/img/return.png" class="w-4 h-4 sm:w-5 sm:h-5 object-contain" alt="Return">
+
+                        <span class="text-gray-700 text-[10px] sm:text-xs whitespace-nowrap">
+                            15 days Return/Refund
+                        </span>
+                    </div>
+
                 </div>
             </div>
 
-            <a href="#" class="text-[#ee4d2d] text-xs md:text-sm">
+            <!-- See All -->
+            <a href="#" class="text-[#ee4d2d] text-xs sm:text-sm shrink-0 self-end sm:self-center">
                 See All &gt;
             </a>
 
         </div>
-        <div class="border border-b-gray"></div>
 
-        <!-- For Picture -->
-        <!-- FLASH SALE SECTION -->
-        <div id="flashSlider" class="relative flex w-full h-[460px]">
+        <div class="border-b border-gray-200"></div>
+
+        <!-- Shopee Mall Products -->
+        <div id="mallSlider" class="relative flex flex-col sm:flex-row w-full
+        min-w-0 bg-white
+        min-h-[420px]
+        sm:h-[380px]
+        lg:h-[460px]">
 
             <!-- LEFT BANNER -->
-            <div class="w-[32%] shrink-0">
-                <img src="/img/pic7.webp" class="w-full h-full object-cover" alt="Flash Sale Banner">
+            <div class="w-full sm:w-[32%] sm:shrink-0
+            h-[150px] sm:h-full overflow-hidden">
+
+                <img src="./assets/mallProducts/pic7.webp" class="w-full h-full object-cover" alt="Shopee Mall Banner">
+
             </div>
 
-
             <!-- RIGHT PRODUCT SLIDER -->
-            <div class="relative flex-1 min-w-0">
+            <div class="relative flex-1 min-w-0
+            h-[270px] sm:h-full">
 
                 <!-- PRODUCT VIEWPORT -->
                 <div id="productViewport" class="relative w-full h-full overflow-hidden">
 
-
                     <!-- LEFT BUTTON -->
-                    <button type="button" onclick="scrollProducts(-1)" class="absolute left-2 top-1/2 -translate-y-1/2 z-20
-                bg-white shadow-md rounded-full w-9 h-9
-                flex items-center justify-center
-                hover:bg-gray-100 border border-gray-200">
+                    <button type="button" onclick="scrollProducts(-1)" class="absolute left-1 sm:left-2 top-1/2 -translate-y-1/2 z-20
+                    bg-white shadow-md rounded-full
+                    w-7 h-7 sm:w-8 sm:h-8 lg:w-9 lg:h-9
+                    flex items-center justify-center
+                    hover:bg-gray-100 border border-gray-200">
 
-                        <i class="fa-solid fa-chevron-left"></i>
+                        <i class="fa-solid fa-chevron-left text-xs sm:text-sm"></i>
+
                     </button>
-
 
                     <!-- PRODUCT SLIDER -->
                     <div id="productSlider" class="h-full grid grid-rows-2 grid-flow-col
-                auto-cols-[25%]
-                transition-transform duration-500 ease-in-out">
+                    auto-cols-[50%]
+                    sm:auto-cols-[33.333%]
+                    md:auto-cols-[25%]
+                    lg:auto-cols-[25%]
+                    transition-transform duration-500 ease-in-out">
 
-
-                        <!-- PRODUCT 1 -->
-                        <div class="flash-product p-3 flex items-center justify-center">
-                            <img src="/img/Dr.Pong.webp" class="w-full h-full object-contain" alt="Dr.Pong">
-                        </div>
-
-
-                        <!-- PRODUCT 2 -->
-                        <div class="flash-product p-3 flex items-center justify-center">
-                            <img src="/img/soft.jpeg" class="w-full h-full object-contain" alt="Baby Product">
-                        </div>
-
-
-                        <!-- PRODUCT 3 -->
-                        <div class="flash-product p-3 flex items-center justify-center">
-                            <img src="/img/detergent.webp" class="w-full h-full object-contain" alt="Detergent">
-                        </div>
-
-
-                        <!-- PRODUCT 4 -->
-                        <div class="flash-product p-3 flex items-center justify-center">
-                            <img src="/img/toothbrush.webp" class="w-full h-full object-contain" alt="Detergent">
-                        </div>
-
-
-                        <!-- PRODUCT 5 -->
-                        <div class="flash-product p-3 flex items-center justify-center">
-                            <img src="/img/cera.webp" class="w-full h-full object-contain" alt="Detergent">
-                        </div>
-
-
-                        <!-- PRODUCT 6 -->
-                        <div class="flash-product p-3 flex items-center justify-center">
-                            <img src="/img/loreal.webp" class="w-full h-full object-contain" alt="Detergent">
-                        </div>
-
-
-                        <!-- PRODUCT 7 -->
-                        <div class="flash-product p-3 flex items-center justify-center">
-                            <img src="/img/skintific.webp" class="w-full h-full object-contain" alt="Detergent">
-                        </div>
-
-
-                        <!-- PRODUCT 8 -->
-                        <div class="flash-product p-3 flex items-center justify-center">
-                            <img src="/img/nivea1.webp" class="w-full h-full object-contain" alt="Detergent">
-                        </div>
-
-
-                        <!-- PRODUCT 9 -->
-                        <div class="flash-product p-3 flex items-center justify-center">
-                            <img src="/img/mizumi.webp" class="w-full h-full object-contain" alt="Detergent">
-                        </div>
-
-
-                        <!-- PRODUCT 10 -->
-                        <div class="flash-product p-3 flex items-center justify-center">
-                            <img src="/img/vaseline.webp" class="w-full h-full object-contain" alt="Detergent">
-                        </div>
-
-
-                        <!-- PRODUCT 11 -->
-                        <div class="flash-product p-3 flex items-center justify-center">
-                            <img src="/img/maybelline.webp" class="w-full h-full object-contain" alt="Detergent">
-                        </div>
-
-
-                        <!-- PRODUCT 12 -->
-                        <div class="flash-product p-3 flex items-center justify-center">
-                            <img src="/img/inovate.webp" class="w-full h-full object-contain" alt="Detergent">
-                        </div>
-
-
-                        <!-- PRODUCT 13 -->
-                        <div class="flash-product p-3 flex items-center justify-center">
-                            <img src="/img/official.webp" class="w-full h-full object-contain" alt="Detergent">
-                        </div>
-
-
-                        <!-- PRODUCT 14 -->
-                        <div class="flash-product p-3 flex items-center justify-center">
-                            <img src="/img/dodo.webp" class="w-full h-full object-contain" alt="Detergent">
-                        </div>
-
-
-                        <!-- PRODUCT 15 -->
-                        <div class="flash-product p-3 flex items-center justify-center">
-                            <img src="/img/laroche.webp" class="w-full h-full object-contain" alt="Detergent">
-                        </div>
-
-
-                        <!-- PRODUCT 16 -->
-                        <div class="flash-product p-3 flex items-center justify-center">
-                            <img src="/img/official.webp" class="w-full h-full object-contain" alt="Detergent">
-                        </div>
-
+                        <!-- Products will display here using JavaScript -->
 
                     </div>
 
-
                     <!-- RIGHT BUTTON -->
-                    <button type="button" onclick="scrollProducts(1)" class="absolute right-2 top-1/2 -translate-y-1/2 z-20
-                bg-white shadow-md rounded-full w-9 h-9
-                flex items-center justify-center
-                hover:bg-gray-100 border border-gray-200">
+                    <button type="button" onclick="scrollProducts(1)" class="absolute right-1 sm:right-2 top-1/2 -translate-y-1/2 z-20
+                    bg-white shadow-md rounded-full
+                    w-7 h-7 sm:w-8 sm:h-8 lg:w-9 lg:h-9
+                    flex items-center justify-center
+                    hover:bg-gray-100 border border-gray-200">
 
-                        <i class="fa-solid fa-chevron-right"></i>
+                        <i class="fa-solid fa-chevron-right text-xs sm:text-sm"></i>
+
                     </button>
-
 
                 </div>
             </div>
 
         </div>
     </div>
-    </div>
+
+
+    <!-- Shopee Mall JS -->
+    <script src="./js/shopeemall.js"></script>
+
+
 
 
 
     <!-- Top Product Div -->
-    <div class="max-w-7xl mx-auto px-3 mt-5 shadow-lg">
-        <div class="bg-white ">
-            <div class="flex items-center justify-between px-4 py-4">
+    <div class="w-full max-w-7xl mx-auto px-2 sm:px-3 mt-5 sm:mt-8 shadow-lg">
+        <div class="bg-white">
 
+            <!-- Header -->
+            <div class="flex items-center justify-between gap-2 px-3 sm:px-4 py-3 sm:py-4">
 
-                <div class="flex items-center gap-2">
+                <h2 class="text-base sm:text-lg md:text-xl font-bold text-[#ee4d2d]">
+                    TOP PRODUCTS
+                </h2>
 
-                    <h2 class="text-lg md:text-xl font-bold text-[#ee4d2d]">
-                        TOP PRODUCTS
-                    </h2>
-                </div>
-                <div class="border border-gray-400"></div>
-
-                <a href="#" class="text-[#ee4d2d] text-xs md:text-sm">
+                <a href="#" class="text-[#ee4d2d] text-xs sm:text-sm whitespace-nowrap">
                     See All &gt;
                 </a>
 
             </div>
 
-
-            <div class="border border-b-gray"></div>
+            <div class="border border-gray-200"></div>
 
             <!-- Top Product Slider -->
+            <div id="topProductViewport" class="relative overflow-hidden px-8 sm:px-10 py-3">
 
-            <div id="topProductViewport" class="relative overflow-hidden px-10 py-3">
                 <!-- Left Button -->
                 <button type="button" onclick="scrollTopProducts(-1)" class="absolute left-0 top-1/2 -translate-y-1/2 z-20
-                bg-white shadow-md rounded-full w-9 h-9
+                bg-white shadow-md rounded-full
+                w-7 h-7 sm:w-9 sm:h-9
                 flex items-center justify-center
                 hover:bg-gray-100 border border-gray-200">
 
-                    <i class="fa-solid fa-chevron-left"></i>
+                    <i class="fa-solid fa-chevron-left text-xs sm:text-sm"></i>
 
                 </button>
-                <div id="topProductSlider" class="grid grid-flow-col auto-cols-[16.666667%] gap-3
-            w-full transition-transform duration-500 ease-in-out">
 
-                    <!-- Product 1 -->
-                    <div class="relative min-w-0 group cursor-pointer">
+                <!-- Products will be added by JavaScript -->
+                <div id="topProductSlider" class="grid grid-flow-col
+                auto-cols-[50%]
+                sm:auto-cols-[33.333333%]
+                md:auto-cols-[25%]
+                lg:auto-cols-[16.666667%]
+                gap-2 sm:gap-3
+                w-full transition-transform duration-500 ease-in-out">
 
-                        <div class="relative">
-
-                            <img src="/img/towel.jpeg" class="w-50 aspect-square object-contain">
-
-                            <span class="absolute top-2 left-0 bg-amber-500
-                        text-white text-xs px-1 py-1 text-center">
-                                TOP
-                            </span>
-
-                        </div>
-
-                        <span class="block bg-gray-300 text-white text-xs px-1 py-1 text-center">
-                            Monthly Sales 76k+
-                        </span>
-
-                        <span class="block text-black text-xs px-1 py-1 text-center">
-                            Towel
-                        </span>
-
-                    </div>
-
-                    <!-- Product 2 -->
-                    <div class="relative min-w-0 group cursor-pointer">
-
-                        <div class="relative">
-
-                            <img src="/img/sweater.jpeg" class="w-50 aspect-square object-contain">
-
-                            <span class="absolute top-2 left-0 bg-amber-500
-                        text-white text-xs px-1 py-1 text-center">
-                                TOP
-                            </span>
-
-                        </div>
-
-                        <span class="block bg-gray-300 text-white text-xs px-1 py-1">
-                            Monthly Sales 76k+
-                        </span>
-
-                        <span class="block text-black text-xs px-1 py-1 text-center">
-                            Sweater
-                        </span>
-
-                    </div>
-
-
-                    <!-- Product 3 -->
-                    <div class="relative min-w-0 group cursor-pointer">
-
-                        <div class="relative">
-
-                            <img src="/img/kidcloth.jpeg" class="w-50 aspect-square object-contain">
-
-                            <span class="absolute top-2 left-0 bg-amber-500
-                        text-white text-xs px-1 py-1 text-center">
-                                TOP
-                            </span>
-
-                        </div>
-
-                        <span class="block bg-gray-300 text-white text-xs px-1 py-1 text-center">
-                            Monthly Sales 76k+
-                        </span>
-
-                        <span class="block text-black text-xs px-1 py-1 text-center">
-                            Clothes One set
-                        </span>
-
-                    </div>
-
-                    <!-- Product 4 -->
-                    <div class="relative min-w-0 group cursor-pointer">
-
-                        <div class="relative">
-
-                            <img src="/img/towel.jpeg" class="w-50 aspect-square object-contain">
-
-                            <span class="absolute top-2 left-0 bg-amber-500
-                        text-white text-xs px-1 py-1 text-center">
-                                TOP
-                            </span>
-
-                        </div>
-
-                        <span class="block bg-gray-300 text-white text-xs px-1 py-1">
-                            Monthly Sales 76k+
-                        </span>
-
-                        <span class="block text-black text-xs px-1 py-1 text-center">
-                            Towel
-                        </span>
-
-                    </div>
-
-                    <!-- Product 5 -->
-                    <div class="relative min-w-0 group cursor-pointer">
-
-                        <div class="relative">
-
-                            <img src="/img/pillow.jpeg" class="w-50 aspect-square object-contain">
-
-                            <span class="absolute top-2 left-0 bg-amber-500
-                        text-white text-xs px-1 py-1 text-center">
-                                TOP
-                            </span>
-
-                        </div>
-
-                        <span class="block bg-gray-300 text-white text-xs px-1 py-1 text-center">
-                            Monthly Sales 76k+
-                        </span>
-
-                        <span class="block text-black text-xs px-1 py-1 text-center">
-                            Pillow
-                        </span>
-
-                    </div>
-
-                    <!-- Product 6-->
-                    <div class="relative min-w-0 group cursor-pointer">
-
-                        <div class="relative">
-
-                            <img src="/img/maxj.jpeg" class="w-50 aspect-square object-contain">
-
-                            <span class="absolute top-2 left-0 bg-amber-500
-                        text-white text-xs px-1 py-1 text-center">
-                                TOP
-                            </span>
-
-                        </div>
-
-                        <span class="block bg-gray-300 text-white text-xs px-1 py-1 text-center">
-                            Monthly Sales 76k+
-                        </span>
-
-                        <span class="block text-black text-xs px-1 py-1 text-center">
-                            MaxJ Cat Litter
-                        </span>
-
-                    </div>
-
-                    <!-- Product 8 -->
-                    <div class="relative min-w-0 group cursor-pointer">
-
-                        <div class="relative">
-
-                            <img src="/img/maxmo.jpeg" class="w-50 aspect-square object-contain">
-
-                            <span class="absolute top-2 left-0 bg-amber-500
-                        text-white text-xs px-1 py-1 text-center">
-                                TOP
-                            </span>
-
-                        </div>
-
-                        <span class="block bg-gray-300 text-white text-xs px-1 py-1">
-                            Monthly Sales 76k+
-                        </span>
-
-                        <span class="block text-black text-xs px-1 py-1 text-center">
-                            Maxmo
-                        </span>
-
-                    </div>
-
-                    <!-- Product 9 -->
-                    <div class="relative min-w-0 group cursor-pointer">
-
-                        <div class="relative">
-
-                            <img src="/img/concealer.jpeg" class="w-50 aspect-square object-contain">
-
-                            <span class="absolute top-2 left-0 bg-amber-500
-                        text-white text-xs px-1 py-1 text-center">
-                                TOP
-                            </span>
-
-                        </div>
-
-                        <span class="block bg-gray-300 text-white text-xs px-1 py-1 text-center">
-                            Monthly Sales 76k+
-                        </span>
-
-                        <span class="block text-black text-xs px-1 py-1 text-center">
-                            Concealer
-                        </span>
-
-                    </div>
-
-                    <!-- Product 10 -->
-                    <div class="relative min-w-0 group cursor-pointer">
-
-                        <div class="relative">
-
-                            <img src="/img/dishwash.jpeg" class="w-50 aspect-square object-contain">
-
-                            <span class="absolute top-2 left-0 bg-amber-500
-                        text-white text-xs px-1 py-1 text-center">
-                                TOP
-                            </span>
-
-                        </div>
-
-                        <span class="block bg-gray-300 text-white text-xs px-1 py-1 text-center">
-                            Monthly Sales 76k+
-                        </span>
-
-                        <span class="block text-black text-xs px-1 py-1 text-center">
-                            Dish Wash
-                        </span>
-
-                    </div>
-
-                    <!-- Product 11 -->
-                    <div class="relative min-w-0 group cursor-pointer">
-
-                        <div class="relative">
-
-                            <img src="/img/hanger.jpeg" class="w-50 aspect-square object-contain">
-
-                            <span class="absolute top-2 left-0 bg-amber-500
-                        text-white text-xs px-1 py-1 text-center">
-                                TOP
-                            </span>
-
-                        </div>
-
-                        <span class="block bg-gray-300 text-white text-xs px-1 py-1 text-center">
-                            Monthly Sales 76k+
-                        </span>
-
-                        <span class="block text-black text-xs px-1 py-1 text-center">
-                            Hanger
-                        </span>
-
-                    </div>
-
-                    <!-- Product 12 -->
-                    <div class="relative min-w-0 group cursor-pointer">
-
-                        <div class="relative">
-
-                            <img src="/img/clearnose.jpeg" class="w-50 aspect-square object-contain">
-
-                            <span class="absolute top-2 left-0 bg-amber-500
-                        text-white text-xs px-1 py-1 text-center">
-                                TOP
-                            </span>
-
-                        </div>
-
-                        <span class="block bg-gray-300 text-white text-xs px-1 py-1 text-center">
-                            Monthly Sales 76k+
-                        </span>
-
-                        <span class="block text-black text-xs px-1 py-1 text-center">
-                            Clear Nose
-                        </span>
-
-                    </div>
-
-                    <!-- Product 13 -->
-                    <div class="relative min-w-0 group cursor-pointer">
-
-                        <div class="relative">
-
-                            <img src="/img/macaseed.jpeg" class="w-50 aspect-square object-contain">
-
-                            <span class="absolute top-2 left-0 bg-amber-500
-                        text-white text-xs px-1 py-1 text-center">
-                                TOP
-                            </span>
-
-                        </div>
-
-                        <span class="block bg-gray-300 text-white text-xs px-1 py-1 text-center">
-                            Monthly Sales 76k+
-                        </span>
-
-                        <span class="block text-black text-xs px-1 py-1 text-center">
-                            Maca Seed
-                        </span>
-
-                    </div>
-
-                    <!-- Product 14 -->
-                    <div class="relative min-w-0 group cursor-pointer">
-
-                        <div class="relative">
-
-                            <img src="/img/cushy.jpeg" class="w-50 aspect-square object-contain">
-
-                            <span class="absolute top-2 left-0 bg-amber-500
-                        text-white text-xs px-1 py-1 text-center">
-                                TOP
-                            </span>
-
-                        </div>
-
-                        <span class="block bg-gray-300 text-white text-xs px-1 py-1 text-center">
-                            Monthly Sales 76k+
-                        </span>
-
-                        <span class="block text-black text-xs px-1 py-1 text-center">
-                            Cushy
-                        </span>
-
-                    </div>
-
-                    <!-- Product 15 -->
-                    <div class="relative min-w-0 group cursor-pointer">
-
-                        <div class="relative">
-
-                            <img src="/img/shelf.jpeg" class="w-50 aspect-square object-contain">
-
-                            <span class="absolute top-2 left-0 bg-amber-500
-                        text-white text-xs px-1 py-1 text-center">
-                                TOP
-                            </span>
-
-                        </div>
-
-                        <span class="block bg-gray-300 text-white text-xs px-1 py-1 text-center">
-                            Monthly Sales 76k+
-                        </span>
-
-                        <span class="block text-black text-xs px-1 py-1 text-center">
-                            Shelf
-                        </span>
-
-                    </div>
-
-                    <!-- Product 16 -->
-                    <div class="relative min-w-0 group cursor-pointer">
-
-                        <div class="relative">
-
-                            <img src="/img/towel.jpeg" class="w-50 aspect-square object-contain">
-
-                            <span class="absolute top-2 left-0 bg-amber-500
-                        text-white text-xs px-1 py-1 text-center">
-                                TOP
-                            </span>
-
-                        </div>
-
-                        <span class="block bg-gray-300 text-white text-xs px-1 py-1">
-                            Monthly Sales 76k+
-                        </span>
-
-                        <span class="block text-black text-xs px-1 py-1 text-center">
-                            Towel
-                        </span>
-
-                    </div>
-
-
-                    <!-- Product 17 -->
-                    <div class="relative min-w-0 group cursor-pointer">
-
-                        <div class="relative">
-
-                            <img src="/img/towel1.jpeg" class="w-50 aspect-square object-contain">
-
-                            <span class="absolute top-2 left-0 bg-amber-500
-                        text-white text-xs px-1 py-1 text-center">
-                                TOP
-                            </span>
-
-                        </div>
-
-                        <span class="block bg-gray-300 text-white text-xs px-1 py-1 text-center">
-                            Monthly Sales 76k+
-                        </span>
-
-                        <span class="block text-black text-xs px-1 py-1 text-center">
-                            Towel
-                        </span>
-
-                    </div>
-
-                    <!-- Product 18 -->
-                    <div class="relative min-w-0 group cursor-pointer">
-
-                        <div class="relative">
-
-                            <img src="/img/towel2.jpeg" class="w-50 aspect-square object-contain">
-
-                            <span class="absolute top-2 left-0 bg-amber-500
-                        text-white text-xs px-1 py-1 text-center">
-                                TOP
-                            </span>
-
-                        </div>
-
-                        <span class="block bg-gray-300 text-white text-xs px-1 py-1 text-center">
-                            Monthly Sales 76k+
-                        </span>
-
-                        <span class="block text-black text-xs px-1 py-1 text-center">
-                            Towel
-                        </span>
-
-                    </div>
-                    <!-- Product 20 -->
-                    <div class="relative min-w-0 group cursor-pointer">
-
-                        <div class="relative">
-
-                            <img src="/img/towel.jpeg" class="w-50 aspect-square object-contain text-center">
-
-                            <span class="absolute top-2 left-0 bg-amber-500
-                        text-white text-xs px-1 py-1 text-center">
-                                TOP
-                            </span>
-
-                        </div>
-
-                        <span class="block bg-gray-300 text-white text-xs px-1 py-1">
-                            Monthly Sales 76k+
-                        </span>
-
-                        <span class="block text-black text-xs px-1 py-1 text-center">
-                            Towel
-                        </span>
-
-                    </div>
-
-                    <!-- Product 21 -->
-                    <div class="relative min-w-0 group cursor-pointer">
-
-                        <div class="relative">
-
-                            <img src="/img/Kumo.jpeg" class="w-50 aspect-square object-contain">
-
-                            <span class="absolute top-2 left-0 bg-amber-500
-                        text-white text-xs px-1 py-1 text-center">
-                                TOP
-                            </span>
-
-                        </div>
-
-                        <span class="block bg-gray-300 text-white text-xs px-1 py-1 text-center">
-                            Monthly Sales 76k+
-                        </span>
-
-                        <span class="block text-black text-xs px-1 py-1 text-center">
-                            Kumo Baby Diaper
-                        </span>
-
-                    </div>
-
-                    <!-- Product 22 -->
-                    <div class="relative min-w-0 group cursor-pointer">
-
-                        <div class="relative">
-
-                            <img src="/img/tv.jpeg" class="w-50 aspect-square object-contain">
-
-                            <span class="absolute top-2 left-0 bg-amber-500
-                        text-white text-xs px-1 py-1 text-center">
-                                TOP
-                            </span>
-
-                        </div>
-
-                        <span class="block bg-gray-300 text-white text-xs px-1 py-1 text-center">
-                            Monthly Sales 76k+
-                        </span>
-
-                        <span class="block text-black text-xs px-1 py-1 text-center">
-                            Smart TV
-                        </span>
-
-                    </div>
-
-                    <!-- Product 23 -->
-                    <div class="relative min-w-0 group cursor-pointer">
-
-                        <div class="relative">
-
-                            <img src="/img/phone.jpeg" class="w-50 aspect-square object-contain">
-
-                            <span class="absolute top-2 left-0 bg-amber-500
-                        text-white text-xs px-1 py-1 text-center">
-                                TOP
-                            </span>
-
-                        </div>
-
-                        <span class="block bg-gray-300 text-white text-xs px-1 py-1 text-center">
-                            Monthly Sales 76k+
-                        </span>
-
-                        <span class="block text-black text-xs px-1 py-1 text-center">
-                            Tempered Glass Screen
-                        </span>
-
-                    </div>
-
-                    <!-- Product 24 -->
-                    <div class="relative min-w-0 group cursor-pointer">
-
-                        <div class="relative">
-
-                            <img src="/img/duniopillow.jpeg" class="w-50 aspect-square object-contain">
-
-                            <span class="absolute top-2 left-0 bg-amber-500
-                        text-white text-xs px-1 py-1 text-center">
-                                TOP
-                            </span>
-
-                        </div>
-
-                        <span class="block bg-gray-300 text-white text-xs px-1 py-1 text-center">
-                            Monthly Sales 76k+
-                        </span>
-
-                        <span class="block text-black text-xs px-1 py-1 text-center">
-                            Towel
-                        </span>
-
-                    </div>
-
-                    <!-- Product 25 -->
-                    <div class="relative min-w-0 group cursor-pointer">
-
-                        <div class="relative">
-
-                            <img src="/img/tissue1.jpeg" class="w-50 aspect-square object-contain">
-
-                            <span class="absolute top-2 left-0 bg-amber-500
-                        text-white text-xs px-1 py-1 text-center">
-                                TOP
-                            </span>
-
-                        </div>
-
-                        <span class="block bg-gray-300 text-white text-xs px-1 py-1">
-                            Monthly Sales 76k+
-                        </span>
-
-                        <span class="block text-black text-xs px-1 py-1 text-center">
-                            Towel
-                        </span>
-
-                    </div>
-                    <!-- Right Button -->
-                    <button type="button" onclick="scrollTopProducts(1)" class="absolute right-0 top-1/2 -translate-y-1/2 z-20
-                        bg-white shadow-md rounded-full w-9 h-9
-                        flex items-center justify-center
-                        hover:bg-gray-100 border border-gray-200">
-
-                        <i class="fa-solid fa-chevron-right"></i>
-
-                    </button>
                 </div>
+
+                <!-- Right Button -->
+                <button type="button" onclick="scrollTopProducts(1)" class="absolute right-0 top-1/2 -translate-y-1/2 z-20
+                bg-white shadow-md rounded-full
+                w-7 h-7 sm:w-9 sm:h-9
+                flex items-center justify-center
+                hover:bg-gray-100 border border-gray-200">
+
+                    <i class="fa-solid fa-chevron-right text-xs sm:text-sm"></i>
+
+                </button>
+
             </div>
         </div>
     </div>
+
+    <!-- JavaScript -->
+    <script src="./js/topproducts.js"></script>
 
 
 
 
     <!-- Daily Discover Section -->
-    <div class="w-full max-w-7xl mx-auto px-3 mt-8 mb-10 shadow-lg">
+    <div class="w-full max-w-7xl mx-auto px-2 sm:px-3 md:px-4 mt-4 sm:mt-6 md:mt-8 mb-6 sm:mb-8 md:mb-10 shadow-lg">
+
         <div class="bg-white">
+
             <!-- Section Header -->
             <div class="border-b-2 border-[#ee4d2d] bg-white">
-
-                <h2 class="text-center text-[#ee4d2d] font-medium
-                   py-4 text-lg">
+                <h2 class="text-center text-[#ee4d2d] font-medium py-3 sm:py-4 text-base sm:text-lg">
                     DAILY DISCOVER
                 </h2>
-
             </div>
 
-
-            <!-- Product Grid -->
-            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6
-                gap-[2px] bg-gray-200">
-
-
-                <!-- PRODUCT 1 -->
-                <div class="bg-white group cursor-pointer
-              border border-transparent hover:border-[#ee4d2d]
-             relative">
-
-                    <!-- Product Image -->
-                    <div class="relative">
-
-                        <img src="./assets/products/card.jpeg" class="w-full aspect-square object-cover">
-
-                        <!-- Discount -->
-                        <span class="absolute top-0 right-0
-                     bg-[#ee4d2d]/80 text-white
-                     text-xs px-2 py-1">
-                            -74%
-                        </span>
-
-                    </div>
-
-                    <!-- Product Details -->
-                    <div class="p-2">
-
-                        <div class="line-clamp-2">
-                            <span class="border border-[#ee4d2d] text-white text-xs bg-red-700 w-6 h-5">Mall</span>
-
-
-                            True 5G Prepaid SIM Card – 190GB Mobile Internet Package
-
-                        </div>
-
-                        <div>
-                            <span class="border border-[#ee4d2d] text-[#ee4d2d] text-xs p-1 rounded-sm">New
-                                UserExclusive</span>
-
-                        </div>
-
-                        <div class="flex justify-between items-center mt-3">
-
-                            <span class="text-[#ee4d2d] text-base">
-                                ฿13
-                            </span>
-
-                            <span class="text-xs text-gray-500">
-                                289 sold
-                            </span>
-
-                        </div>
-
-                    </div>
-
-                    <!-- Find Similar -->
-                    <div class="absolute top-full left-0 w-full
-                bg-[#ee4d2d] text-white text-center
-                py-2 text-sm z-20
-                opacity-0 invisible
-                group-hover:opacity-100
-                group-hover:visible
-                transition-all duration-200">
-
-
-                        Find Similar
-
-                    </div>
-                </div>
-
-                <!-- PRODUCT 2 -->
-
-                <div class="bg-white group cursor-pointer
-            border border-transparent hover:border-[#ee4d2d]
-            relative">
-
-                    <!-- Product Image -->
-                    <div class="relative overflow-hidden">
-
-                        <!-- Main Product Image -->
-                        <img src="./assets/products/tissue.jpeg" class="w-full aspect-square object-cover
-                    transition-transform duration-300
-                    group-hover:scale-105">
-
-                        <!-- Promotional Banner Image -->
-                        <img src="./assets/products/promo-banner.png" class="absolute bottom-0 left-0 w-full
-                    h-auto object-contain z-10
-                    pointer-events-none">
-
-                        <!-- Discount -->
-                        <span class="absolute top-0 right-0 z-20
-                     bg-[#ee4d2d]/80 text-white
-                     text-xs px-2 py-1">
-                            -99%
-                        </span>
-
-                    </div>
-
-                    <!-- Product Details -->
-                    <div class="p-2">
-
-                        <div class="line-clamp-2">
-                            <span
-                                class="border border-[#ee4d2d] text-white text-xs bg-[#ee4d2d] w-6 h-5">Preferred</span>
-
-
-                            Thermal Paper Roll (Receipt Paper Roll)
-                        </div>
-
-                        <div class="flex gap-x-2">
-                            <span
-                                class="border border-[#ee4d2d] text-[#ee4d2d] text-xs p-1 rounded-sm w-30 line-clamp-1 tracking-wider">New
-                                User Exclusive</span>
-                            <span
-                                class="border border-[#ee4d2d] text-[#ee4d2d] text-xs p-1 rounded-sm  line-clamp-1 w-30">VIP
-                                Exclusive Exclusive</span>
-                        </div>
-
-                        <div class="flex justify-between items-center mt-3">
-
-                            <span class="text-[#ee4d2d] text-base">
-                                ฿145
-                            </span>
-
-                            <span class="text-xs text-gray-500">
-                                239 sold
-                            </span>
-
-                        </div>
-
-                    </div>
-
-                    <!-- Find Similar (Hover) -->
-                    <div class="absolute top-full left-0 w-full
-                bg-[#ee4d2d] text-white text-center
-                py-2 text-sm z-30
-                opacity-0 invisible
-                group-hover:opacity-100
-                group-hover:visible
-                transition-all duration-200">
-
-                        Find Similar
-
-                    </div>
-
-                </div>
-
-
-                <!-- PRODUCT 3 -->
-                <div class="bg-white group cursor-pointer
-            border border-transparent hover:border-[#ee4d2d]
-            relative">
-
-                    <!-- Product Image -->
-                    <div class="relative overflow-hidden">
-
-                        <!-- Main Product Image -->
-                        <img src="./assets/products/vivov80.jpeg" class="w-full aspect-square object-cover
-                    transition-transform duration-300
-                    group-hover:scale-105">
-
-                        <!-- Promotional Banner Image -->
-                        <img src="./assets/products/promo-banner.png" class="absolute bottom-0 left-0 w-full
-                    h-auto object-contain z-10
-                    pointer-events-none">
-
-                        <!-- Discount -->
-                        <span class="absolute top-0 right-0 z-20
-                     bg-[#ee4d2d]/80 text-white
-                     text-xs px-2 py-1">
-                            -37%
-                        </span>
-
-                    </div>
-
-                    <!-- Product Details -->
-                    <div class="p-2">
-
-
-                        <div class="line-clamp-2">
-                            <span class="border border-[#ee4d2d] text-white text-xs bg-red-700 w-6 h-5">Mall</span>
-
-
-                            Vivo V80 Lite 5G Smartphone (Pink)
-
-                        </div>
-
-
-                        <div class="flex gap-x-2">
-                            <span
-                                class="border border-[#ee4d2d] text-[#ee4d2d] text-xs p-1 rounded-sm w-30 line-clamp-1 tracking-wider">New
-                                User Exclusive</span>
-                            <span
-                                class="border border-[#ee4d2d] text-[#ee4d2d] text-xs p-1 rounded-sm  line-clamp-1 w-30">VIP
-                                Exclusive 1 % price off </span>
-                        </div>
-
-                        <div class="flex justify-between items-center mt-3">
-
-                            <span class="text-[#ee4d2d] text-base">
-                                ฿21,999
-                            </span>
-
-                            <span class="text-xs text-gray-500">
-                                289 sold
-                            </span>
-
-                        </div>
-
-                    </div>
-
-                    <!-- Find Similar (Hover) -->
-                    <div class="absolute top-full left-0 w-full
-                bg-[#ee4d2d] text-white text-center
-                py-2 text-sm z-30
-                opacity-0 invisible
-                group-hover:opacity-100
-                group-hover:visible
-                transition-all duration-200">
-
-                        Find Similar
-
-                    </div>
-
-                </div>
-
-                <!-- PRODUCT 4 -->
-                <div class="bg-white group cursor-pointer
-            border border-transparent hover:border-[#ee4d2d]
-            relative">
-
-                    <!-- Product Image -->
-                    <div class="relative overflow-hidden">
-
-                        <!-- Main Product Image -->
-                        <img src="./assets/products/latamall.jpeg" class="w-full aspect-square object-cover
-                    transition-transform duration-300
-                    group-hover:scale-105">
-
-                        <!-- Promotional Banner Image -->
-                        <img src="./assets/products/promo-banner.png" class="absolute bottom-0 left-0 w-full
-                    h-auto object-contain z-10
-                    pointer-events-none">
-
-                        <!-- Discount -->
-                        <span class="absolute top-0 right-0 z-20
-                     bg-[#ee4d2d]/80 text-white
-                     text-xs px-2 py-1">
-                            -40%
-                        </span>
-
-                    </div>
-
-                    <!-- Product Details -->
-                    <div class="p-2">
-                        <div class="line-clamp-2">
-                            <span
-                                class="border border-[#ee4d2d] text-white text-xs bg-[#ee4d2d] w-6 h-5">Preferred</span>
-
-                            LATAMALL Natural Latex Mattress (Rubber Mattress)
-
-                        </div>
-
-
-                        <div class="flex gap-x-2">
-                            <span class="border border-[#ee4d2d] text-[#ee4d2d] text-xs rounded-sm tracking-wider">New
-                                User Exclusive</span>
-
-                        </div>
-                        <div class="flex justify-between items-center mt-3">
-
-                            <span class="text-[#ee4d2d] text-base">
-                                ฿700
-                            </span>
-
-                            <span class="text-xs text-gray-500">
-                                500 sold
-                            </span>
-
-                        </div>
-
-                    </div>
-
-                    <!-- Find Similar -->
-                    <div class="absolute top-full left-0 w-full
-                bg-[#ee4d2d] text-white text-center
-                py-2 text-sm z-20
-                opacity-0 invisible
-                group-hover:opacity-100
-                group-hover:visible
-                transition-all duration-200">
-
-
-                        Find Similar
-
-                    </div>
-                </div>
-
-                <!-- PRODUCT 5 -->
-                <div class="bg-white group cursor-pointer
-              border border-transparent hover:border-[#ee4d2d]
-             relative">
-
-                    <!-- Product Image -->
-                    <div class="relative">
-
-                        <img src="./assets/products/durian.jpeg" class="w-full aspect-square object-cover">
-
-                        <!-- Discount -->
-                        <span class="absolute top-0 right-0
-                     bg-[#ee4d2d]/80 text-white
-                     text-xs px-2 py-1">
-                            -60%
-                        </span>
-
-                    </div>
-
-                    <!-- Product Details -->
-                    <div class="p-2">
-
-
-                        <div class="line-clamp-2">
-                            <span class="border border-[#ee4d2d] text-white text-xs bg-red-700 w-6 h-5">Mall</span>
-
-
-                            Dry Durian Chips 100% Natural
-                        </div>
-
-
-                        <div class="flex justify-between items-center mt-3">
-
-                            <span class="text-[#ee4d2d] text-base">
-                                ฿137
-                            </span>
-
-                            <span class="text-xs text-gray-500">
-                                289 sold
-                            </span>
-
-                        </div>
-
-                    </div>
-
-                    <!-- Find Similar -->
-                    <div class="absolute top-full left-0 w-full
-                bg-[#ee4d2d] text-white text-center
-                py-2 text-sm z-20
-                opacity-0 invisible
-                group-hover:opacity-100
-                group-hover:visible
-                transition-all duration-200">
-
-
-                        Find Similar
-
-                    </div>
-                </div>
-
-                <!-- PRODUCT 6 -->
-                <div class="bg-white group cursor-pointer
-            border border-transparent hover:border-[#ee4d2d]
-            relative">
-
-                    <!-- Product Image -->
-                    <div class="relative overflow-hidden">
-
-                        <!-- Main Product Image -->
-                        <img src="./assets/products/keychain.jpeg" class="w-full aspect-square object-cover
-                    transition-transform duration-300
-                    group-hover:scale-105">
-
-                        <!-- Promotional Banner Image -->
-                        <img src="./assets/products/promo-banner.png" class="absolute bottom-0 left-0 w-full
-                    h-auto object-contain z-10
-                    pointer-events-none">
-
-                        <!-- Discount -->
-                        <span class="absolute top-0 right-0 z-20
-                     bg-[#ee4d2d]/80 text-white
-                     text-xs px-2 py-1">
-                            -33%
-                        </span>
-
-                    </div>
-
-                    <!-- Product Details -->
-                    <div class="p-2">
-
-                        <p class="text-sm text-gray-700 line-clamp-2 h-10">
-                            Dopamine Baby Three Years
-                        </p>
-
-                        <div class="flex gap-x-2">
-                            <span
-                                class="border border-[#ee4d2d] text-[#ee4d2d] text-xs p-1 rounded-sm w-30 line-clamp-1 tracking-wider">New
-                                User Exclusive</span>
-                            <span
-                                class="border border-[#ee4d2d] text-[#ee4d2d] text-xs p-1 rounded-sm  line-clamp-1 w-30">VIP
-                                Exclusive Price 1% off </span>
-                        </div>
-                        <div class="flex justify-between items-center mt-3">
-
-                            <span class="text-[#ee4d2d] text-base">
-                                ฿137
-                            </span>
-
-                            <span class="text-xs text-gray-500">
-                                289 sold
-                            </span>
-
-                        </div>
-
-                    </div>
-
-                    <!-- Find Similar -->
-                    <div class="absolute top-full left-0 w-full
-                bg-[#ee4d2d] text-white text-center
-                py-2 text-sm z-20
-                opacity-0 invisible
-                group-hover:opacity-100
-                group-hover:visible
-                transition-all duration-200">
-
-
-                        Find Similar
-
-                    </div>
-                </div>
-
-                <!-- PRODUCT 7 -->
-                <div class="bg-white group cursor-pointer
-              border border-transparent hover:border-[#ee4d2d]
-             relative">
-
-                    <!-- Product Image -->
-                    <div class="relative">
-
-                        <img src="./assets/products/watch.jpeg" class="w-full aspect-square object-cover">
-
-                        <!-- Discount -->
-                        <span class="absolute top-0 right-0
-                     bg-[#ee4d2d]/80 text-white
-                     text-xs px-2 py-1">
-                            -40%
-                        </span>
-
-                    </div>
-
-                    <!-- Product Details -->
-                    <div class="p-2">
-
-                        <div class="line-clamp-2">
-                            <span class="border border-[#ee4d2d] text-white text-xs bg-red-700 w-6 h-5">Mall</span>
-
-
-                            Y68 / D20 Smart Bracelet,
-
-                        </div>
-
-                        <div class="flex gap-x-2">
-                            <span
-                                class="border border-[#ee4d2d] text-[#ee4d2d] text-xs p-1 rounded-sm w-30 line-clamp-1 tracking-wider">Cheap
-                                On
-                                Shopee</span>
-                            <span
-                                class="border border-[#ee4d2d] text-[#ee4d2d] text-xs p-1 rounded-sm w-30 line-clamp-1 tracking-wider">New
-                                User
-                                Exclusive</span>
-                        </div>
-
-                        <div class="flex justify-between items-center mt-3">
-
-                            <span class="text-[#ee4d2d] text-base">
-                                ฿137
-                            </span>
-
-                            <span class="text-xs text-gray-500">
-                                289 sold
-                            </span>
-
-                        </div>
-
-                    </div>
-
-                    <!-- Find Similar -->
-                    <div class="absolute top-full left-0 w-full
-                bg-[#ee4d2d] text-white text-center
-                py-2 text-sm z-20
-                opacity-0 invisible
-                group-hover:opacity-100
-                group-hover:visible
-                transition-all duration-200">
-
-
-                        Find Similar
-
-                    </div>
-                </div>
-
-                <!-- PRODUCT 8 -->
-                <div class="bg-white group cursor-pointer
-            border border-transparent hover:border-[#ee4d2d]
-            relative">
-
-                    <!-- Product Image -->
-                    <div class="relative overflow-hidden">
-
-                        <!-- Main Product Image -->
-                        <img src="./assets/products/cycle.jpeg" class="w-full aspect-square object-cover
-                    transition-transform duration-300
-                    group-hover:scale-105">
-
-                        <!-- Promotional Banner Image -->
-                        <img src="./assets/products/promotion.webp" class="absolute bottom-0 left-0 w-full
-                    h-auto object-contain z-10
-                    pointer-events-none">
-
-                        <!-- Discount -->
-                        <span class="absolute top-0 right-0 z-20
-                     bg-[#ee4d2d]/80 text-white
-                     text-xs px-2 py-1">
-                            -55%
-                        </span>
-
-                    </div>
-
-                    <!-- Product Details -->
-                    <div class="p-2">
-
-
-                        <div class="line-clamp-2">
-                            <span
-                                class="border border-[#ee4d2d] text-white text-xs bg-[#ee4d2d] w-6 h-5">Preferred</span>
-                            Anchi electric bike (e-bike)
-
-
-                        </div>
-
-                        <div>
-                            <span class="border border-[#ee4d2d] text-[#ee4d2d] text-xs p-1 rounded-sm">Cheap On
-                                Shopee Trendy</span>
-
-                        </div>
-                        <div class="flex justify-between items-center mt-3">
-
-                            <span class="text-[#ee4d2d] text-base">
-                                ฿137
-                            </span>
-
-                            <span class="text-xs text-gray-500">
-                                289 sold
-                            </span>
-
-                        </div>
-
-                    </div>
-
-                    <!-- Find Similar -->
-                    <div class="absolute top-full left-0 w-full
-                bg-[#ee4d2d] text-white text-center
-                py-2 text-sm z-20
-                opacity-0 invisible
-                group-hover:opacity-100
-                group-hover:visible
-                transition-all duration-200">
-
-
-                        Find Similar
-
-                    </div>
-                </div>
-
-                <!-- PRODUCT 9 -->
-                <div class="bg-white group cursor-pointer
-            border border-transparent hover:border-[#ee4d2d]
-            relative">
-
-                    <!-- Product Image -->
-                    <div class="relative overflow-hidden">
-
-                        <!-- Main Product Image -->
-                        <img src="./assets/products/luggage.jpeg" class="w-full aspect-square object-cover
-                    transition-transform duration-300
-                    group-hover:scale-105">
-
-                        <!-- Promotional Banner Image -->
-                        <img src="./assets/products/promotion.webp" class="absolute bottom-0 left-0 w-full
-                    h-auto object-contain z-10
-                    pointer-events-none">
-
-                        <!-- Discount -->
-                        <span class="absolute top-0 right-0 z-20
-                     bg-[#ee4d2d]/80 text-white
-                     text-xs px-2 py-1">
-                            -35%
-                        </span>
-
-                    </div>
-
-                    <!-- Product Details -->
-                    <div class="p-2">
-
-
-                        <div class="line-clamp-2">
-                            <span
-                                class="border border-[#ee4d2d] text-white text-xs bg-[#ee4d2d] w-6 h-5">Preferred</span>
-
-
-                            Vertical-ribbed hard-shell rolling suitcases
-                        </div>
-
-                        <div class="flex gap-x-2">
-                            <span
-                                class="border border-[#ee4d2d] text-[#ee4d2d] text-xs p-1 rounded-sm w-30 line-clamp-1 tracking-wider">Cheap
-                                On
-                                Shopee</span>
-                            <span
-                                class="border border-[#ee4d2d] text-[#ee4d2d] text-xs p-1 rounded-sm w-30 line-clamp-1 tracking-wider">New
-                                User
-                                Exclusive</span>
-                        </div>
-                        <div class="flex justify-between items-center mt-3">
-
-                            <span class="text-[#ee4d2d] text-base">
-                                ฿137
-                            </span>
-
-                            <span class="text-xs text-gray-500">
-                                289 sold
-                            </span>
-
-                        </div>
-
-                    </div>
-
-                    <!-- Find Similar -->
-                    <div class="absolute top-full left-0 w-full
-                bg-[#ee4d2d] text-white text-center
-                py-2 text-sm z-20
-                opacity-0 invisible
-                group-hover:opacity-100
-                group-hover:visible
-                transition-all duration-200">
-
-
-                        Find Similar
-
-                    </div>
-                </div>
-
-                <!-- PRODUCT 10 -->
-                <div class="bg-white group cursor-pointer
-            border border-transparent hover:border-[#ee4d2d]
-            relative">
-
-                    <!-- Product Image -->
-                    <div class="relative overflow-hidden">
-
-                        <!-- Main Product Image -->
-                        <img src="./assets/products/sweatpant.jpeg" class="w-full aspect-square object-cover
-                    transition-transform duration-300
-                    group-hover:scale-105">
-
-                        <!-- Promotional Banner Image -->
-                        <img src="./assets/products/promo-banner.png" class="absolute bottom-0 left-0 w-full
-                    h-auto object-contain z-10
-                    pointer-events-none">
-
-                        <!-- Discount -->
-                        <span class="absolute top-0 right-0 z-20
-                     bg-[#ee4d2d]/80 text-white
-                     text-xs px-2 py-1">
-                            -45%
-                        </span>
-
-                    </div>
-
-                    <!-- Product Details -->
-                    <div class="p-2">
-
-                        <div class="line-clamp-2">
-                            <span class="border border-[#ee4d2d] text-white text-xs bg-red-700 w-6 h-5">Mall</span>
-                            Light-blue, high-waisted, wide-leg baggy denim jeans
-
-                        </div>
-
-                        <div>
-                            <span class="border border-[#ee4d2d] text-[#ee4d2d] text-xs p-1 rounded-sm">Cheap On
-                                Shopee</span>
-
-                        </div>
-                        <div class="flex justify-between items-center mt-3">
-
-                            <span class="text-[#ee4d2d] text-base">
-                                ฿133
-                            </span>
-
-                            <span class="text-xs text-gray-500">
-                                400 sold
-                            </span>
-
-                        </div>
-
-                    </div>
-
-                    <!-- Find Similar -->
-                    <div class="absolute top-full left-0 w-full
-                bg-[#ee4d2d] text-white text-center
-                py-2 text-sm z-20
-                opacity-0 invisible
-                group-hover:opacity-100
-                group-hover:visible
-                transition-all duration-200">
-
-
-                        Find Similar
-
-                    </div>
-                </div>
-
-                <!-- PRODUCT 10 -->
-                <div class="bg-white group cursor-pointer
-            border border-transparent hover:border-[#ee4d2d]
-            relative">
-
-                    <!-- Product Image -->
-                    <div class="relative overflow-hidden">
-
-                        <!-- Main Product Image -->
-                        <img src="./assets/products/cup.jpeg" class="w-full aspect-square object-cover
-                    transition-transform duration-300
-                    group-hover:scale-105">
-
-                        <!-- Promotional Banner Image -->
-                        <img src="./assets/products/promotion.webp" class="absolute bottom-0 left-0 w-full
-                    h-auto object-contain z-10
-                    pointer-events-none">
-
-                        <!-- Discount -->
-                        <span class="absolute top-0 right-0 z-20
-                     bg-[#ee4d2d]/80 text-white
-                     text-xs px-2 py-1">
-                            -50%
-                        </span>
-
-                    </div>
-
-                    <!-- Product Details -->
-                    <div class="p-2">
-
-                        <p class="text-sm text-gray-700 line-clamp-2 h-10">
-                            WaterLoco (or CIVAGO) 710ml (26oz) insulated stainless steel
-                        </p>
-                        <div>
-                            <span class="border border-[#ee4d2d] text-[#ee4d2d] text-xs p-1 rounded-sm">VIP
-                                Exclusive Price 6% off </span>
-
-                        </div>
-                        <div class="flex justify-between items-center mt-3">
-
-                            <span class="text-[#ee4d2d] text-base">
-                                ฿237
-                            </span>
-
-                            <span class="text-xs text-gray-500">
-                                300 sold
-                            </span>
-
-                        </div>
-
-                    </div>
-
-                    <!-- Find Similar -->
-                    <div class="absolute top-full left-0 w-full
-                bg-[#ee4d2d] text-white text-center
-                py-2 text-sm z-20
-                opacity-0 invisible
-                group-hover:opacity-100
-                group-hover:visible
-                transition-all duration-200">
-
-
-                        Find Similar
-
-                    </div>
-                </div>
-
-                <!-- PRODUCT 12 -->
-                <div class="bg-white group cursor-pointer
-            border border-transparent hover:border-[#ee4d2d]
-            relative">
-
-                    <!-- Product Image -->
-                    <div class="relative overflow-hidden">
-
-                        <!-- Main Product Image -->
-                        <img src="./assets/products/eyeshadow.jpeg" class="w-full aspect-square object-cover
-                    transition-transform duration-300
-                    group-hover:scale-105">
-
-                        <!-- Promotional Banner Image -->
-                        <img src="./assets/products/promotion.webp" class="absolute bottom-0 left-0 w-full
-                    h-auto object-contain z-10
-                    pointer-events-none">
-
-                        <!-- Discount -->
-                        <span class="absolute top-0 right-0 z-20
-                     bg-[#ee4d2d]/80 text-white
-                     text-xs px-2 py-1">
-                            -50%
-                        </span>
-
-                    </div>
-
-                    <!-- Product Details -->
-                    <div class="p-2">
-
-                        <div class="line-clamp-2">
-                            <span
-                                class="border border-[#ee4d2d] text-white text-xs bg-[#ee4d2d] w-6 h-5">Preferred</span>
-
-
-                            OUKEYA Blink Blink Blush
-                        </div>
-
-                        <div class="flex justify-between items-center mt-3">
-
-                            <span class="text-[#ee4d2d] text-base">
-                                ฿300
-                            </span>
-
-                            <span class="text-xs text-gray-500">
-                                460 sold
-                            </span>
-
-                        </div>
-
-                    </div>
-
-                    <!-- Find Similar -->
-                    <div class="absolute top-full left-0 w-full
-                bg-[#ee4d2d] text-white text-center
-                py-2 text-sm z-20
-                opacity-0 invisible
-                group-hover:opacity-100
-                group-hover:visible
-                transition-all duration-200">
-
-
-                        Find Similar
-
-                    </div>
-                </div>
-
-                <!-- PRODUCT 13 -->
-                <div class="bg-white group cursor-pointer
-            border border-transparent hover:border-[#ee4d2d]
-            relative">
-
-                    <!-- Product Image -->
-                    <div class="relative overflow-hidden">
-
-                        <!-- Main Product Image -->
-                        <img src="./assets/products/cap.jpeg" class="w-full aspect-square object-cover
-                    transition-transform duration-300
-                    group-hover:scale-105">
-
-                        <!-- Promotional Banner Image -->
-                        <img src="./assets/products/promo-banner.png" class="absolute bottom-0 left-0 w-full
-                    h-auto object-contain z-10
-                    pointer-events-none">
-
-                        <!-- Discount -->
-                        <span class="absolute top-0 right-0 z-20
-                     bg-[#ee4d2d]/80 text-white
-                     text-xs px-2 py-1">
-                            -35%
-                        </span>
-
-                    </div>
-
-                    <!-- Product Details -->
-                    <div class="p-2">
-                        <div class="line-clamp-2">
-                            <span class="border border-[#ee4d2d] text-white text-xs bg-red-700 w-6 h-5">Mall</span>
-
-
-                            Korean-style "Nothing" letter embroidery casual cotton baseball
-
-                        </div>
-
-                        <div class="flex justify-between items-center mt-3">
-
-                            <span class="text-[#ee4d2d] text-base">
-                                ฿312
-                            </span>
-
-                            <span class="text-xs text-gray-500">
-                                300 sold
-                            </span>
-
-                        </div>
-
-                    </div>
-
-                    <!-- Find Similar -->
-                    <div class="absolute top-full left-0 w-full
-                bg-[#ee4d2d] text-white text-center
-                py-2 text-sm z-20
-                opacity-0 invisible
-                group-hover:opacity-100
-                group-hover:visible
-                transition-all duration-200">
-
-
-                        Find Similar
-
-                    </div>
-                </div>
-
-                <!-- PRODUCT 14 -->
-                <div class="bg-white group cursor-pointer
-            border border-transparent hover:border-[#ee4d2d]
-            relative">
-
-                    <!-- Product Image -->
-                    <div class="relative overflow-hidden">
-
-                        <!-- Main Product Image -->
-                        <img src="./assets/products/hoodie.jpeg" class="w-full aspect-square object-cover
-                    transition-transform duration-300
-                    group-hover:scale-105">
-
-                        <!-- Promotional Banner Image -->
-                        <img src="/img/promotion.webp" class="absolute bottom-0 left-0 w-full
-                    h-auto object-contain z-10
-                    pointer-events-none">
-
-                        <!-- Discount -->
-                        <span class="absolute top-0 right-0 z-20
-                     bg-[#ee4d2d]/80 text-white
-                     text-xs px-2 py-1">
-                            -65%
-                        </span>
-
-                    </div>
-
-                    <!-- Product Details -->
-                    <div class="p-2">
-                        <div class="line-clamp-2">
-                            <span class="border border-[#ee4d2d] text-white text-xs bg-red-700 w-6 h-5">Mall</span>
-
-
-                            Brown,coffee-colored Stay Humble zip-up hoodie
-                        </div>
-
-                        <div class="flex gap-x-2">
-                            <span
-                                class="border border-[#ee4d2d] text-[#ee4d2d] text-xs p-1 rounded-sm w-30 line-clamp-1 tracking-wider">Cheap
-                                On
-                                Shopee</span>
-                            <span
-                                class="border border-[#ee4d2d] text-[#ee4d2d] text-xs p-1 rounded-sm w-30 line-clamp-1 tracking-wider">New
-                                User
-                                Exclusive</span>
-                        </div>
-
-                        <div class="flex justify-between items-center mt-3">
-
-                            <span class="text-[#ee4d2d] text-base">
-                                ฿234
-                            </span>
-
-                            <span class="text-xs text-gray-500">
-                                400 sold
-                            </span>
-
-                        </div>
-
-                    </div>
-
-                    <!-- Find Similar -->
-                    <div class="absolute top-full left-0 w-full
-                bg-[#ee4d2d] text-white text-center
-                py-2 text-sm z-20
-                opacity-0 invisible
-                group-hover:opacity-100
-                group-hover:visible
-                transition-all duration-200">
-
-
-                        Find Similar
-
-                    </div>
-                </div>
-
-                <!-- PRODUCT 14 -->
-                <div class="bg-white group cursor-pointer
-            border border-transparent hover:border-[#ee4d2d]
-            relative">
-
-                    <!-- Product Image -->
-                    <div class="relative overflow-hidden">
-
-                        <!-- Main Product Image -->
-                        <img src="./assets/products/crocs.jpeg" class="w-full aspect-square object-cover
-                    transition-transform duration-300
-                    group-hover:scale-105">
-
-                        <!-- Promotional Banner Image -->
-                        <img src="./assets/products/promo-banner.png" class="absolute bottom-0 left-0 w-full
-                    h-auto object-contain z-10
-                    pointer-events-none">
-
-                        <!-- Discount -->
-                        <span class="absolute top-0 right-0 z-20
-                     bg-[#ee4d2d]/80 text-white
-                     text-xs px-2 py-1">
-                            -35%
-                        </span>
-
-                    </div>
-
-                    <!-- Product Details -->
-                    <div class="p-2">
-
-                        <div class="line-clamp-2">
-                            <span
-                                class="border border-[#ee4d2d] text-white text-xs bg-[#ee4d2d] w-6 h-5">Preferred</span>
-
-
-                            Crocs Classic Clog
-                        </div>
-
-                        <div>
-                            <span class="border border-[#ee4d2d] text-[#ee4d2d] text-xs p-1 rounded-sm">VIP
-                                Exclusive Price 5% off</span>
-                        </div>
-
-                        <div class="flex justify-between items-center mt-3">
-
-                            <span class="text-[#ee4d2d] text-base">
-                                ฿237
-                            </span>
-
-                            <span class="text-xs text-gray-500">
-                                300 sold
-                            </span>
-
-                        </div>
-
-                    </div>
-
-                    <!-- Find Similar -->
-                    <div class="absolute top-full left-0 w-full
-                bg-[#ee4d2d] text-white text-center
-                py-2 text-sm z-20
-                opacity-0 invisible
-                group-hover:opacity-100
-                group-hover:visible
-                transition-all duration-200">
-
-
-                        Find Similar
-
-                    </div>
-                </div>
-
-                <!-- PRODUCT 16 -->
-                <div class="bg-white group cursor-pointer
-            border border-transparent hover:border-[#ee4d2d]
-            relative">
-
-                    <!-- Product Image -->
-                    <div class="relative overflow-hidden">
-
-                        <!-- Main Product Image -->
-                        <img src="./assets/products/pajama.jpeg" class="w-full aspect-square object-cover
-                    transition-transform duration-300
-                    group-hover:scale-105">
-
-                        <!-- Promotional Banner Image -->
-                        <img src="./assets/products/promotion.webp" class="absolute bottom-0 left-0 w-full
-                    h-auto object-contain z-10
-                    pointer-events-none">
-
-                        <!-- Discount -->
-                        <span class="absolute top-0 right-0 z-20
-                     bg-[#ee4d2d]/80 text-white
-                     text-xs px-2 py-1">
-                            -20%
-                        </span>
-
-                    </div>
-
-                    <!-- Product Details -->
-                    <div class="p-2">
-
-                        <div class="line-clamp-2">
-                            <span class="border border-[#ee4d2d] text-white text-xs bg-red-700 w-6 h-5">Mall</span>
-
-
-                            Cartoon bear-patterned long-sleeve
-
-                        </div>
-
-                        <div>
-                            <span class="border border-[#ee4d2d] text-[#ee4d2d] text-xs p-1 rounded-sm">VIP
-                                Cheap On Shopee</span>
-                        </div>
-
-                        <div class="flex justify-between items-center mt-3">
-
-                            <span class="text-[#ee4d2d] text-base">
-                                ฿137
-                            </span>
-
-                            <span class="text-xs text-gray-500">
-                                300 sold
-                            </span>
-
-                        </div>
-
-                    </div>
-
-                    <!-- Find Similar -->
-                    <div class="absolute top-full left-0 w-full
-                bg-[#ee4d2d] text-white text-center
-                py-2 text-sm z-20
-                opacity-0 invisible
-                group-hover:opacity-100
-                group-hover:visible
-                transition-all duration-200">
-
-
-                        Find Similar
-
-                    </div>
-                </div>
-
-                <!-- PRODUCT 17 -->
-                <div class="bg-white group cursor-pointer
-            border border-transparent hover:border-[#ee4d2d]
-            relative">
-
-                    <!-- Product Image -->
-                    <div class="relative overflow-hidden">
-
-                        <!-- Main Product Image -->
-                        <img src="./assets/products/refrigerator.jpeg" class="w-full aspect-square object-cover
-                    transition-transform duration-300
-                    group-hover:scale-105">
-
-                        <!-- Promotional Banner Image -->
-                        <img src="./assets/products/promo-banner.png" class="absolute bottom-0 left-0 w-full
-                    h-auto object-contain z-10
-                    pointer-events-none">
-
-                        <!-- Discount -->
-                        <span class="absolute top-0 right-0 z-20
-                     bg-[#ee4d2d]/80 text-white
-                     text-xs px-2 py-1">
-                            -40%
-                        </span>
-
-                    </div>
-
-                    <!-- Product Details -->
-                    <div class="p-2">
-
-                        <div class="line-clamp-2">
-                            <span class="border border-[#ee4d2d] text-white text-xs bg-red-700 w-6 h-5">Mall</span>
-
-
-                            Aconatic Double Door Refrigerator
-
-                        </div>
-
-                        <div class="flex justify-between items-center mt-3">
-
-                            <span class="text-[#ee4d2d] text-base">
-                                ฿500
-                            </span>
-
-                            <span class="text-xs text-gray-500">
-                                400 sold
-                            </span>
-
-                        </div>
-
-                    </div>
-
-                    <!-- Find Similar -->
-                    <div class="absolute top-full left-0 w-full
-                bg-[#ee4d2d] text-white text-center
-                py-2 text-sm z-20
-                opacity-0 invisible
-                group-hover:opacity-100
-                group-hover:visible
-                transition-all duration-200">
-
-
-                        Find Similar
-
-                    </div>
-                </div>
-
-                <!-- PRODUCT 18 -->
-                <div class="bg-white group cursor-pointer
-            border border-transparent hover:border-[#ee4d2d]
-            relative">
-
-                    <!-- Product Image -->
-                    <div class="relative overflow-hidden">
-
-                        <!-- Main Product Image -->
-                        <img src="./assets/products/tote.jpeg" class="w-full aspect-square object-cover
-                    transition-transform duration-300
-                    group-hover:scale-105">
-
-                        <!-- Promotional Banner Image -->
-                        <img src="./assets/products/promotion.webp" class="absolute bottom-0 left-0 w-full
-                    h-auto object-contain z-10
-                    pointer-events-none">
-
-                        <!-- Discount -->
-                        <span class="absolute top-0 right-0 z-20
-                     bg-[#ee4d2d]/80 text-white
-                     text-xs px-2 py-1">
-                            -50%
-                        </span>
-
-                    </div>
-
-                    <!-- Product Details -->
-                    <div class="p-2">
-
-                        <div class="line-clamp-2">
-                            <span
-                                class="border border-[#ee4d2d] text-white text-xs bg-[#ee4d2d] w-6 h-5">Preferred</span>
-
-
-                            White Tote Bag
-                        </div>
-
-                        <div class="flex justify-between items-center mt-3">
-
-                            <span class="text-[#ee4d2d] text-base">
-                                ฿100
-                            </span>
-
-                            <span class="text-xs text-gray-500">
-                                200 sold
-                            </span>
-
-                        </div>
-
-                    </div>
-
-                    <!-- Find Similar -->
-                    <div class="absolute top-full left-0 w-full
-                bg-[#ee4d2d] text-white text-center
-                py-2 text-sm z-20
-                opacity-0 invisible
-                group-hover:opacity-100
-                group-hover:visible
-                transition-all duration-200">
-
-
-                        Find Similar
-
-                    </div>
-                </div>
-
-                <!-- PRODUCT 19 -->
-                <div class="bg-white group cursor-pointer
-            border border-transparent hover:border-[#ee4d2d]
-            relative">
-
-                    <!-- Product Image -->
-                    <div class="relative overflow-hidden">
-
-                        <!-- Main Product Image -->
-                        <img src="./assets/products/ring.jpeg" class="w-full aspect-square object-cover
-                    transition-transform duration-300
-                    group-hover:scale-105">
-
-                        <!-- Promotional Banner Image -->
-                        <!-- <img src="./assets/products/promo-banner.png" class="absolute bottom-0 left-0 w-full
-                    h-auto object-contain z-10
-                    pointer-events-none"> -->
-
-                        <!-- Discount -->
-                        <span class="absolute top-0 right-0 z-20
-                     bg-[#ee4d2d]/80 text-white
-                     text-xs px-2 py-1">
-                            -50%
-                        </span>
-
-                    </div>
-
-                    <!-- Product Details -->
-                    <div class="p-2">
-
-                        <div class="line-clamp-2">
-                            <span
-                                class="border border-[#ee4d2d] text-white text-xs bg-[#ee4d2d] w-6 h-5">Preferred</span>
-
-
-                            Purity Thai gold rings
-                        </div>
-
-                        <div>
-                            <span class="border border-[#ee4d2d] text-[#ee4d2d] text-xs p-1 rounded-sm">Cheap On
-                                Shopee</span>
-                        </div>
-
-                        <div class="flex justify-between items-center mt-3">
-
-                            <span class="text-[#ee4d2d] text-base">
-                                ฿136
-                            </span>
-
-                            <span class="text-xs text-gray-500">
-                                289 sold
-                            </span>
-
-                        </div>
-
-                    </div>
-
-                    <!-- Find Similar -->
-                    <div class="absolute top-full left-0 w-full
-                bg-[#ee4d2d] text-white text-center
-                py-2 text-sm z-20
-                opacity-0 invisible
-                group-hover:opacity-100
-                group-hover:visible
-                transition-all duration-200">
-
-
-                        Find Similar
-
-                    </div>
-                </div>
-
-                <!-- PRODUCT 20 -->
-                <div class="bg-white group cursor-pointer
-            border border-transparent hover:border-[#ee4d2d]
-            relative">
-
-                    <!-- Product Image -->
-                    <div class="relative overflow-hidden">
-
-                        <!-- Main Product Image -->
-                        <img src="./assets/products/cycle2.jpeg" class="w-full aspect-square object-cover
-                    transition-transform duration-300
-                    group-hover:scale-105">
-
-                        <!-- Promotional Banner Image -->
-                        <img src="./assets/products/promotion.webp" class="absolute bottom-0 left-0 w-full
-                    h-auto object-contain z-10
-                    pointer-events-none">
-
-                        <!-- Discount -->
-                        <span class="absolute top-0 right-0 z-20
-                     bg-[#ee4d2d]/80 text-white
-                     text-xs px-2 py-1">
-                            -50%
-                        </span>
-
-                    </div>
-
-                    <!-- Product Details -->
-                    <div class="p-2">
-
-
-                        <div class="line-clamp-2">
-                            <span class="border border-[#ee4d2d] text-white text-xs bg-red-700 w-6 h-5">Mall</span>
-
-
-                            Mini Pocket bike
-
-                        </div>
-
-                        <div>
-                            <span class="border border-[#ee4d2d] text-[#ee4d2d] text-xs p-1 rounded-sm">Cheap On
-                                Shopee
-                            </span>
-
-                        </div>
-                        <div class="flex justify-between items-center mt-3">
-
-                            <span class="text-[#ee4d2d] text-base">
-                                ฿237
-                            </span>
-
-                            <span class="text-xs text-gray-500">
-                                300 sold
-                            </span>
-
-                        </div>
-
-                    </div>
-
-                    <!-- Find Similar -->
-                    <div class="absolute top-full left-0 w-full
-                bg-[#ee4d2d] text-white text-center
-                py-2 text-sm z-20
-                opacity-0 invisible
-                group-hover:opacity-100
-                group-hover:visible
-                transition-all duration-200">
-
-
-                        Find Similar
-
-                    </div>
-                </div>
-
-                <!-- PRODUCT 21 -->
-                <div class="bg-white group cursor-pointer
-            border border-transparent hover:border-[#ee4d2d]
-            relative">
-
-                    <!-- Product Image -->
-                    <div class="relative overflow-hidden">
-
-                        <!-- Main Product Image -->
-                        <img src="./assets/products/superday.jpeg" class="w-full aspect-square object-cover
-                    transition-transform duration-300
-                    group-hover:scale-105">
-
-                        <!-- Promotional Banner Image -->
-                        <img src="./assets/products/promo-banner.png" class="absolute bottom-0 left-0 w-full
-                    h-auto object-contain z-10
-                    pointer-events-none">
-
-                        <!-- Discount -->
-                        <span class="absolute top-0 right-0 z-20
-                     bg-[#ee4d2d]/80 text-white
-                     text-xs px-2 py-1">
-                            -50%
-                        </span>
-
-                    </div>
-
-                    <!-- Product Details -->
-                    <div class="p-2">
-
-
-                        <div class="line-clamp-2">
-                            <span class="border border-[#ee4d2d] text-white text-xs bg-red-700 w-6 h-5">Mall</span>
-
-
-                            Hisense 40-inch Full HD VIDAA Smart TV
-
-                        </div>
-
-                        <div>
-                            <span class="border border-[#ee4d2d] text-[#ee4d2d] text-xs p-1 rounded-sm">Cheap On
-                                Shopee
-                            </span>
-                        </div>
-                        <div class="flex justify-between items-center mt-3">
-
-                            <span class="text-[#ee4d2d] text-base">
-                                ฿437
-                            </span>
-
-                            <span class="text-xs text-gray-500">
-                                289 sold
-                            </span>
-
-                        </div>
-
-                    </div>
-
-                    <!-- Find Similar -->
-                    <div class="absolute top-full left-0 w-full
-                bg-[#ee4d2d] text-white text-center
-                py-2 text-sm z-20
-                opacity-0 invisible
-                group-hover:opacity-100
-                group-hover:visible
-                transition-all duration-200">
-
-
-                        Find Similar
-
-                    </div>
-                </div>
-
-                <!-- PRODUCT 22 -->
-                <div class="bg-white group cursor-pointer
-            border border-transparent hover:border-[#ee4d2d]
-            relative">
-
-                    <!-- Product Image -->
-                    <div class="relative overflow-hidden">
-
-                        <!-- Main Product Image -->
-                        <img src="./assets/products/hisense.png" class="w-full aspect-square object-cover
-                    transition-transform duration-300
-                    group-hover:scale-105">
-
-                        <!-- Promotional Banner Image -->
-                        <img src="./assets/products/promotion.webp" class="absolute bottom-0 left-0 w-full
-                    h-auto object-contain z-10
-                    pointer-events-none">
-
-                        <!-- Discount -->
-                        <span class="absolute top-0 right-0 z-20
-                     bg-[#ee4d2d]/80 text-white
-                     text-xs px-2 py-1">
-                            -40%
-                        </span>
-
-                    </div>
-
-                    <!-- Product Details -->
-                    <div class="p-2">
-
-
-                        <div class="line-clamp-2">
-                            <span class="border border-[#ee4d2d] text-white text-xs bg-red-700 w-6 h-5">Mall</span>
-
-
-                            Hisense CE-Series Inverter Air Conditioner
-
-                        </div>
-
-                        <div class="">
-                            <span class="border border-[#ee4d2d] text-[#ee4d2d] text-xs p-1 rounded-sm">Cheap On
-                                Shopee
-                            </span>
-
-                        </div>
-
-                        <div class="flex justify-between items-center mt-3">
-
-                            <span class="text-[#ee4d2d] text-base">
-                                ฿137
-                            </span>
-
-                            <span class="text-xs text-gray-500">
-                                289 sold
-                            </span>
-
-                        </div>
-
-                    </div>
-
-                    <!-- Find Similar -->
-                    <div class="absolute top-full left-0 w-full
-                bg-[#ee4d2d] text-white text-center
-                py-2 text-sm z-20
-                opacity-0 invisible
-                group-hover:opacity-100
-                group-hover:visible
-                transition-all duration-200">
-
-
-                        Find Similar
-
-                    </div>
-                </div>
-
-                <!-- PRODUCT 23 -->
-                <div class="bg-white group cursor-pointer
-            border border-transparent hover:border-[#ee4d2d]
-            relative">
-
-                    <!-- Product Image -->
-                    <div class="relative overflow-hidden">
-
-                        <!-- Main Product Image -->
-                        <img src="./assets/products/cycle.jpeg" class="w-full aspect-square object-cover
-                    transition-transform duration-300
-                    group-hover:scale-105">
-
-                        <!-- Promotional Banner Image -->
-                        <img src="./assets/products/promotion.webp" class="absolute bottom-0 left-0 w-full
-                    h-auto object-contain z-10
-                    pointer-events-none">
-
-                        <!-- Discount -->
-                        <span class="absolute top-0 right-0 z-20
-                     bg-[#ee4d2d]/80 text-white
-                     text-xs px-2 py-1">
-                            -50%
-                        </span>
-
-                    </div>
-
-                    <!-- Product Details -->
-                    <div class="p-2">
-
-                        <div class="line-clamp-2">
-                            <span class="border border-[#ee4d2d] text-white text-xs bg-red-700 w-6 h-5">Mall</span>
-
-                            Anchi Eleectric Bike (e-bike)
-
-
-                        </div>
-
-                        <div>
-                            <span class="border border-[#ee4d2d] text-[#ee4d2d] text-xs p-1 rounded-sm">Cheap On
-                                Shopee
-                            </span>
-
-                        </div>
-
-                        <div class="flex justify-between items-center mt-3">
-
-                            <span class="text-[#ee4d2d] text-base">
-                                ฿137
-                            </span>
-
-                            <span class="text-xs text-gray-500">
-                                289 sold
-                            </span>
-
-                        </div>
-
-                    </div>
-
-                    <!-- Find Similar -->
-                    <div class="absolute top-full left-0 w-full
-                bg-[#ee4d2d] text-white text-center
-                py-2 text-sm z-20
-                opacity-0 invisible
-                group-hover:opacity-100
-                group-hover:visible
-                transition-all duration-200">
-
-
-                        Find Similar
-
-                    </div>
-                </div>
-
-                <!-- PRODUCT 24 -->
-                <div class="bg-white group cursor-pointer
-            border border-transparent hover:border-[#ee4d2d]
-            relative">
-
-                    <!-- Product Image -->
-                    <div class="relative overflow-hidden">
-
-                        <!-- Main Product Image -->
-                        <img src="./assets/products/makeup.jpeg" class="w-full aspect-square object-cover
-                    transition-transform duration-300
-                    group-hover:scale-105">
-
-                        <!-- Promotional Banner Image -->
-                        <img src="./assets/products/promo-banner.png" class="absolute bottom-0 left-0 w-full
-                    h-auto object-contain z-10
-                    pointer-events-none">
-
-                        <!-- Discount -->
-                        <span class="absolute top-0 right-0 z-20
-                     bg-[#ee4d2d]/80 text-white
-                     text-xs px-2 py-1">
-                            -50%
-                        </span>
-
-                    </div>
-
-                    <!-- Product Details -->
-                    <div class="p-2">
-
-                        <div class="line-clamp-2">
-                            <span class="border border-[#ee4d2d] text-white text-xs bg-red-700 w-6 h-5">Mall</span>
-
-                            Cosmetic and makeup gift set
-
-
-                        </div>
-                        <div class="flex gap-x-2">
-                            <span
-                                class="border border-[#ee4d2d] text-[#ee4d2d] text-xs p-1 rounded-sm w-30 line-clamp-1 tracking-wider">Cheap
-                                On
-                                Shopee
-                            </span>
-                            <span
-                                class="border border-[#ee4d2d] text-[#ee4d2d] text-xs p-1 rounded-sm w-30 line-clamp-1 tracking-wider">New
-                                User
-                                Exclusive
-                            </span>
-                        </div>
-
-                        <div class="flex justify-between items-center mt-3">
-
-                            <span class="text-[#ee4d2d] text-base">
-                                ฿137
-                            </span>
-
-                            <span class="text-xs text-gray-500">
-                                289 sold
-                            </span>
-
-                        </div>
-
-                    </div>
-
-                    <!-- Find Similar -->
-                    <div class="absolute top-full left-0 w-full
-                bg-[#ee4d2d] text-white text-center
-                py-2 text-sm z-20
-                opacity-0 invisible
-                group-hover:opacity-100
-                group-hover:visible
-                transition-all duration-200">
-
-
-                        Find Similar
-
-                    </div>
-                </div>
-
-                <!-- PRODUCT 26 -->
-                <div class="bg-white group cursor-pointer
-            border border-transparent hover:border-[#ee4d2d]
-            relative">
-
-                    <!-- Product Image -->
-                    <div class="relative overflow-hidden">
-
-                        <!-- Main Product Image -->
-                        <img src="./assets/products/tiny.jpeg" class="w-full aspect-square object-cover
-                    transition-transform duration-300
-                    group-hover:scale-105">
-
-                        <!-- Promotional Banner Image -->
-                        <img src="./assets/products/promo-banner.png" class="absolute bottom-0 left-0 w-full
-                    h-auto object-contain z-10
-                    pointer-events-none">
-
-                        <!-- Discount -->
-                        <span class="absolute top-0 right-0 z-20
-                     bg-[#ee4d2d]/80 text-white
-                     text-xs px-2 py-1">
-                            -50%
-                        </span>
-
-                    </div>
-
-                    <!-- Product Details -->
-                    <div class="p-2">
-
-                        <div class="line-clamp-2">
-                            <span class="border border-[#ee4d2d] text-white text-xs bg-red-700 w-6 h-5">Mall</span>
-
-                            Tiny Sticker (size A7, 7.4 x 10.5 cm)
-
-
-                        </div>
-                        <div class="flex gap-x-2">
-                            <span
-                                class="border border-[#ee4d2d] text-[#ee4d2d] text-xs p-1 rounded-sm w-30 line-clamp-1 tracking-wider">CheapOn
-                                Shopee
-                            </span>
-                            <span
-                                class="border border-[#ee4d2d] text-[#ee4d2d] text-xs p-1 rounded-sm w-30 line-clamp-1 tracking-wider">VIP
-                                Exclusive Price 1% off
-                            </span>
-                        </div>
-
-                        <div class="flex justify-between items-center mt-3">
-
-                            <span class="text-[#ee4d2d] text-base">
-                                ฿137
-                            </span>
-
-                            <span class="text-xs text-gray-500">
-                                289 sold
-                            </span>
-
-                        </div>
-
-                    </div>
-
-                    <!-- Find Similar -->
-                    <div class="absolute top-full left-0 w-full
-                bg-[#ee4d2d] text-white text-center
-                py-2 text-sm z-20
-                opacity-0 invisible
-                group-hover:opacity-100
-                group-hover:visible
-                transition-all duration-200">
-
-
-                        Find Similar
-
-                    </div>
-                </div>
-
-                <div class="bg-white group cursor-pointer
-            border border-transparent hover:border-[#ee4d2d]
-            relative">
-
-                    <!-- Product Image -->
-                    <div class="relative overflow-hidden">
-
-                        <!-- Main Product Image -->
-                        <img src="./assets/products/camera.jpeg" class="w-full aspect-square object-cover
-                    transition-transform duration-300
-                    group-hover:scale-105">
-
-                        <!-- Promotional Banner Image -->
-                        <img src="./assets/products/promotion.webp" class="absolute bottom-0 left-0 w-full
-                    h-auto object-contain z-10
-                    pointer-events-none">
-
-                        <!-- Discount -->
-                        <span class="absolute top-0 right-0 z-20
-                     bg-[#ee4d2d]/80 text-white
-                     text-xs px-2 py-1">
-                            -50%
-                        </span>
-
-                    </div>
-
-                    <!-- Product Details -->
-                    <div class="p-2">
-
-                        <div class="line-clamp-2">
-                            <span class="border border-[#ee4d2d] text-white text-xs bg-red-700 w-6 h-5">Mall</span>
-
-                            Yoosee Dual-Lens Wireless Outdoor IP Camera
-
-
-                        </div>
-
-                        <div>
-                            <span class="border border-[#ee4d2d] text-[#ee4d2d] text-xs p-1 rounded-sm">Cheap On
-                                Shopee
-                            </span>
-
-                        </div>
-                        <div class="flex justify-between items-center mt-3">
-
-                            <span class="text-[#ee4d2d] text-base">
-                                ฿137
-                            </span>
-
-                            <span class="text-xs text-gray-500">
-                                289 sold
-                            </span>
-
-                        </div>
-
-                    </div>
-
-                    <!-- Find Similar -->
-                    <div class="absolute top-full left-0 w-full
-                bg-[#ee4d2d] text-white text-center
-                py-2 text-sm z-20
-                opacity-0 invisible
-                group-hover:opacity-100
-                group-hover:visible
-                transition-all duration-200">
-
-
-                        Find Similar
-
-                    </div>
-                </div>
-
-                <div class="bg-white group cursor-pointer
-            border border-transparent hover:border-[#ee4d2d]
-            relative">
-
-                    <!-- Product Image -->
-                    <div class="relative overflow-hidden">
-
-                        <!-- Main Product Image -->
-                        <img src="./assets/products/pajama1.jpeg" class="w-full aspect-square object-cover
-                    transition-transform duration-300
-                    group-hover:scale-105">
-
-                        <!-- Promotional Banner Image -->
-                        <img src="./assets/products/promo-banner.png" class="absolute bottom-0 left-0 w-full
-                    h-auto object-contain z-10
-                    pointer-events-none">
-
-                        <!-- Discount -->
-                        <span class="absolute top-0 right-0 z-20
-                     bg-[#ee4d2d]/80 text-white
-                     text-xs px-2 py-1">
-                            -40%
-                        </span>
-
-                    </div>
-
-                    <!-- Product Details -->
-                    <div class="p-2">
-
-                        <div class="line-clamp-2">
-                            <span class="border border-[#ee4d2d] text-white text-xs bg-red-700 w-6 h-5">Mall</span>
-
-
-                            Pink cartoon-printed short-sleeve
-
-                        </div>
-
-                        <div class="flex gap-x-3">
-                            <span
-                                class="border border-[#ee4d2d] text-[#ee4d2d] text-xs p-1 rounded-sm w-30 line-clamp-1 tracking-wider">Cheap
-                                On
-                                Shopee
-                            </span>
-                            <span
-                                class="border border-[#ee4d2d] text-[#ee4d2d] text-xs p-1 rounded-sm w-30 line-clamp-1 tracking-wider">VIP
-                                Exclusive Price 1% off
-                            </span>
-                        </div>
-                        <div class="flex justify-between items-center mt-3">
-
-                            <span class="text-[#ee4d2d] text-base">
-                                ฿137
-                            </span>
-
-                            <span class="text-xs text-gray-500">
-                                289 sold
-                            </span>
-
-                        </div>
-
-                    </div>
-
-                    <!-- Find Similar -->
-                    <div class="absolute top-full left-0 w-full
-                bg-[#ee4d2d] text-white text-center
-                py-2 text-sm z-20
-                opacity-0 invisible
-                group-hover:opacity-100
-                group-hover:visible
-                transition-all duration-200">
-
-
-                        Find Similar
-
-                    </div>
-                </div>
-
-                <div class="bg-white group cursor-pointer
-            border border-transparent hover:border-[#ee4d2d]
-            relative">
-
-                    <!-- Product Image -->
-                    <div class="relative overflow-hidden">
-
-                        <!-- Main Product Image -->
-                        <img src="./assets/products/flipflot.jpeg" class="w-full aspect-square object-cover
-                    transition-transform duration-300
-                    group-hover:scale-105">
-
-                        <!-- Promotional Banner Image -->
-                        <img src="./assets/products/promotion.webp" class="absolute bottom-0 left-0 w-full
-                    h-auto object-contain z-10
-                    pointer-events-none">
-
-                        <!-- Discount -->
-                        <span class="absolute top-0 right-0 z-20
-                     bg-[#ee4d2d]/80 text-white
-                     text-xs px-2 py-1">
-                            -50%
-                        </span>
-
-                    </div>
-
-                    <!-- Product Details -->
-                    <div class="p-2">
-                        <div class="line-clamp-2">
-                            <span class="border border-[#ee4d2d] text-white text-xs bg-red-700 w-6 h-5">Mall</span>
-
-                            FitFlop Sling Sandals
-
-                        </div>
-
-                        <div class="flex gap-x-2">
-                            <span
-                                class="border border-[#ee4d2d] text-[#ee4d2d] text-xs p-1 rounded-sm w-30 line-clamp-1 tracking-wider">Cheap
-                                On
-                                Shopee
-                            </span>
-                            <span
-                                class="border border-[#ee4d2d] text-[#ee4d2d] text-xs p-1 rounded-sm w-30 line-clamp-1 tracking-wider">VIP
-                                Exclusive Price 1% off
-                            </span>
-                        </div>
-
-                        <div class="flex justify-between items-center mt-3">
-
-                            <span class="text-[#ee4d2d] text-base">
-                                ฿137
-                            </span>
-
-                            <span class="text-xs text-gray-500">
-                                289 sold
-                            </span>
-
-                        </div>
-
-                    </div>
-
-                    <!-- Find Similar -->
-                    <div class="absolute top-full left-0 w-full
-                bg-[#ee4d2d] text-white text-center
-                py-2 text-sm z-20
-                opacity-0 invisible
-                group-hover:opacity-100
-                group-hover:visible
-                transition-all duration-200">
-
-
-                        Find Similar
-
-                    </div>
-                </div>
-
-                <div class="bg-white group cursor-pointer
-            border border-transparent hover:border-[#ee4d2d]
-            relative">
-
-                    <!-- Product Image -->
-                    <div class="relative overflow-hidden">
-
-                        <!-- Main Product Image -->
-                        <img src="./assets/products/tape.jpeg" class="w-full aspect-square object-cover
-                    transition-transform duration-300
-                    group-hover:scale-105">
-
-                        <!-- Promotional Banner Image -->
-                        <img src="./assets/products/promo-banner.png" class="absolute bottom-0 left-0 w-full
-                    h-auto object-contain z-10
-                    pointer-events-none">
-
-                        <!-- Discount -->
-                        <span class="absolute top-0 right-0 z-20
-                     bg-[#ee4d2d]/80 text-white
-                     text-xs px-2 py-1">
-                            -50%
-                        </span>
-
-                    </div>
-
-                    <!-- Product Details -->
-                    <div class="p-2">
-                        <div class="line-clamp-2">
-                            <span
-                                class="border border-[#ee4d2d] text-white text-xs bg-[#ee4d2d] w-6 h-5">Preferred</span>
-
-                            Thank You adhesive packaging stickers
-
-                        </div>
-                        <div class="flex gap-x-2">
-                            <span class="border border-[#ee4d2d] text-[#ee4d2d] text-xs p-1 rounded-sm">
-                                Shopee on trendy
-                            </span>
-                            <span class="border border-[#ee4d2d] text-[#ee4d2d] text-xs p-1 rounded-sm">New User
-                                Exclusive
-                            </span>
-                        </div>
-                        <div class="flex justify-between items-center mt-3">
-
-                            <span class="text-[#ee4d2d] text-base">
-                                ฿137
-                            </span>
-
-                            <span class="text-xs text-gray-500">
-                                289 sold
-                            </span>
-
-                        </div>
-
-                    </div>
-
-                    <!-- Find Similar -->
-                    <div class="absolute top-full left-0 w-full
-                bg-[#ee4d2d] text-white text-center
-                py-2 text-sm z-20
-                opacity-0 invisible
-                group-hover:opacity-100
-                group-hover:visible
-                transition-all duration-200">
-
-
-                        Find Similar
-
-                    </div>
-                </div>
-
-                <div class="bg-white group cursor-pointer
-            border border-transparent hover:border-[#ee4d2d]
-            relative">
-
-                    <!-- Product Image -->
-                    <div class="relative overflow-hidden">
-
-                        <!-- Main Product Image -->
-                        <img src="./assets/products/moyenne.jpeg" class="w-full aspect-square object-cover
-                    transition-transform duration-300
-                    group-hover:scale-105">
-
-                        <!-- Promotional Banner Image -->
-                        <img src="./assets/products/promo-banner.png" class="absolute bottom-0 left-0 w-full
-                    h-auto object-contain z-10
-                    pointer-events-none">
-
-                        <!-- Discount -->
-                        <span class="absolute top-0 right-0 z-20
-                     bg-[#ee4d2d]/80 text-white
-                     text-xs px-2 py-1">
-                            -50%
-                        </span>
-
-                    </div>
-
-                    <!-- Product Details -->
-                    <div class="p-2">
-
-                        <div class="line-clamp-2">
-                            <span
-                                class="border border-[#ee4d2d] text-white text-xs bg-[#ee4d2d] w-6 h-5">Preferred</span>
-
-                            Analog women's quartz watch
-
-                        </div>
-                        <div class="flex gap-x-2">
-                            <span
-                                class="border border-[#ee4d2d] text-[#ee4d2d] text-xs p-1 rounded-sm w-30 line-clamp-1 tracking-wider">Cheap
-                                On
-                                Shopee
-                            </span>
-                            <span
-                                class="border border-[#ee4d2d] text-[#ee4d2d] text-xs p-1 rounded-sm w-30 line-clamp-1 tracking-wider">VIP
-                                Exclusive Price 1% off
-                            </span>
-
-                        </div>
-
-                        <div class="flex justify-between items-center mt-3">
-
-                            <span class="text-[#ee4d2d] text-base">
-                                ฿137
-                            </span>
-
-                            <span class="text-xs text-gray-500">
-                                289 sold
-                            </span>
-
-                        </div>
-
-                    </div>
-
-                    <!-- Find Similar -->
-                    <div class="absolute top-full left-0 w-full
-                bg-[#ee4d2d] text-white text-center
-                py-2 text-sm z-20
-                opacity-0 invisible
-                group-hover:opacity-100
-                group-hover:visible
-                transition-all duration-200">
-
-
-                        Find Similar
-
-                    </div>
-                </div>
-
-
+            <!-- Products will be added by JavaScript -->
+            <div id="dailyDiscoverProducts"
+                class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gap-[2px] bg-gray-200">
             </div>
+
         </div>
     </div>
 
-    </div>
+    <script src="./js/daily-discover.js" defer></script>
 
 
     <div class=" flex justify-center items-center mt-5 mb-5">
@@ -5090,21 +1695,21 @@
 
                     <div class="grid grid-cols-3 gap-2">
 
-                        <img src="/img/c1.webp" class="w-full h-7 object-contain bg-white shadow-sm p-1">
-                        <img src="/img/c2.webp" class="w-full h-7 object-contain bg-white shadow-sm p-1">
-                        <img src="/img/c3.webp" class="w-full h-7 object-contain bg-white shadow-sm p-1">
-                        <img src="/img/c4.webp" class="w-full h-7 object-contain bg-white shadow-sm p-1">
-                        <img src="/img/c5.webp" class="w-full h-7 object-contain bg-white shadow-sm p-1">
-                        <img src="/img/c6.webp" class="w-full h-7 object-contain bg-white shadow-sm p-1">
-                        <img src="/img/c7.webp" class="w-full h-7 object-contain bg-white shadow-sm p-1">
-                        <img src="/img/c8.webp" class="w-full h-7 object-contain bg-white shadow-sm p-1">
-                        <img src="/img/c9.webp" class="w-full h-7 object-contain bg-white shadow-sm p-1">
-                        <img src="/img/c10.webp" class="w-full h-7 object-contain bg-white shadow-sm p-1">
-                        <img src="/img/c11.webp" class="w-full h-7 object-contain bg-white shadow-sm p-1">
-                        <img src="/img/c12.webp" class="w-full h-7 object-contain bg-white shadow-sm p-1">
-                        <img src="/img/c13.webp" class="w-full h-7 object-contain bg-white shadow-sm p-1">
-                        <img src="/img/c14.webp" class="w-full h-7 object-contain bg-white shadow-sm p-1">
-                        <img src="/img/c15.webp" class="w-full h-7 object-contain bg-white shadow-sm p-1">
+                        <img src="./assets/img/c1.webp" class="w-full h-7 object-contain bg-white shadow-sm p-1">
+                        <img src="./assets/img/c2.webp" class="w-full h-7 object-contain bg-white shadow-sm p-1">
+                        <img src="./assets/img/c3.webp" class="w-full h-7 object-contain bg-white shadow-sm p-1">
+                        <img src="./assets/img/c4.webp" class="w-full h-7 object-contain bg-white shadow-sm p-1">
+                        <img src="./assets/img/c5.webp" class="w-full h-7 object-contain bg-white shadow-sm p-1">
+                        <img src="./assets/img/c6.webp" class="w-full h-7 object-contain bg-white shadow-sm p-1">
+                        <img src="./assets/img/c7.webp" class="w-full h-7 object-contain bg-white shadow-sm p-1">
+                        <img src="./assets/img/c8.webp" class="w-full h-7 object-contain bg-white shadow-sm p-1">
+                        <img src="./assets/img/c9.webp" class="w-full h-7 object-contain bg-white shadow-sm p-1">
+                        <img src="./assets/img/c10.webp" class="w-full h-7 object-contain bg-white shadow-sm p-1">
+                        <img src="./assets/img/c11.webp" class="w-full h-7 object-contain bg-white shadow-sm p-1">
+                        <img src="./assets/img/c12.webp" class="w-full h-7 object-contain bg-white shadow-sm p-1">
+                        <img src="./assets/img/c13.webp" class="w-full h-7 object-contain bg-white shadow-sm p-1">
+                        <img src="./assets/img/c14.webp" class="w-full h-7 object-contain bg-white shadow-sm p-1">
+                        <img src="./assets/img/c15.webp" class="w-full h-7 object-contain bg-white shadow-sm p-1">
 
                     </div>
 
@@ -5114,12 +1719,12 @@
                     </span>
                     <div class="grid grid-cols-3 gap-2">
 
-                        <img src="/img/c1.webp" class="w-full h-7 object-contain bg-white shadow-sm p-1">
-                        <img src="/img/c17.webp" class="w-full h-7 object-contain bg-white shadow-sm p-1">
-                        <img src="/img/c18.webp" class="w-full h-7 object-contain bg-white shadow-sm p-1">
-                        <img src="/img/c19.webp" class="w-full h-7 object-contain bg-white shadow-sm p-1">
-                        <img src="/img/c20.webp" class="w-full h-7 object-contain bg-white shadow-sm p-1">
-                        <img src="/img/c21.webp" class="w-full h-7 object-contain bg-white shadow-sm p-1">
+                        <img src="./assets/img/c1.webp" class="w-full h-7 object-contain bg-white shadow-sm p-1">
+                        <img src="./assets/img/c17.webp" class="w-full h-7 object-contain bg-white shadow-sm p-1">
+                        <img src="./assets/img/c18.webp" class="w-full h-7 object-contain bg-white shadow-sm p-1">
+                        <img src="./assets/img/c19.webp" class="w-full h-7 object-contain bg-white shadow-sm p-1">
+                        <img src="./assets/img/c20.webp" class="w-full h-7 object-contain bg-white shadow-sm p-1">
+                        <img src="./assets/img/c21.webp" class="w-full h-7 object-contain bg-white shadow-sm p-1">
 
 
 
@@ -5133,22 +1738,22 @@
                     </span>
 
                     <a href="#" class="flex items-center gap-2 hover:text-[#ee4d2d]">
-                        <img src="/img/facebook.webp" class="w-5 h-5 object-contain">
+                        <img src="./assets/img/facebook.webp" class="w-5 h-5 object-contain">
                         Facebook
                     </a>
 
                     <a href="#" class="flex items-center gap-2 hover:text-[#ee4d2d]">
-                        <img src="/img/instagram.webp" class="w-5 h-5 object-contain">
+                        <img src="./assets/img/instagram.webp" class="w-5 h-5 object-contain">
                         Instagram
                     </a>
 
                     <a href="#" class="flex items-center gap-2 hover:text-[#ee4d2d]">
-                        <img src="/img/line.webp" class="w-5 h-5 object-contain">
+                        <img src="./assets/img/line.webp" class="w-5 h-5 object-contain">
                         Line
                     </a>
 
                     <a href="#" class="flex items-center gap-2 hover:text-[#ee4d2d]">
-                        <img src="/img/linkedin.webp" class="w-5 h-5 object-contain">
+                        <img src="./assets/img/linkedin.webp" class="w-5 h-5 object-contain">
                         LinkedIn
                     </a>
 
@@ -5160,12 +1765,12 @@
                         SHOPEE APP DOWNLOAD
                     </span>
                     <div class="flex flex-cols space-x-1">
-                        <img src="/img/scan.webp" class="w-30 h-28 object-contain">
+                        <img src="./assets/img/scan.webp" class="w-30 h-28 object-contain">
 
                         <div class="grid grid-cols space-y-1">
-                            <img src="/img/app.webp" class="w-22 h-9 object-contain bg-white rounded-sm  ">
-                            <img src="/img/google.webp" class="w-22 h-9 object-contain bg-white rounded-sm  ">
-                            <img src="/img/gallery.webp" class="w-22 h-9 object-contain bg-white rounded-sm  ">
+                            <img src="./assets/img/app.webp" class="w-22 h-9 object-contain bg-white rounded-sm  ">
+                            <img src="./assets/img/google.webp" class="w-22 h-9 object-contain bg-white rounded-sm  ">
+                            <img src="./assets/img/gallery.webp" class="w-22 h-9 object-contain bg-white rounded-sm  ">
                         </div>
                     </div>
 
@@ -5210,164 +1815,10 @@
 
 
 
-
-
-
-
-    <!-- Flash Sale Slider -->
-
-    <script>
-
-        let currentFlashPage = 0;
-
-        function scrollFlashProducts(direction) {
-
-            const slider = document.getElementById('flashSlider');
-            const viewport = document.getElementById('flashViewport');
-
-            const products = slider.querySelectorAll('.flash-product');
-
-            const productsPerPage = 6;
-
-            const totalPages = Math.ceil(products.length / productsPerPage);
-
-            const pageWidth = viewport.clientWidth;
-
-            currentFlashPage += direction;
-
-            currentFlashPage = Math.max(
-                0,
-                Math.min(currentFlashPage, totalPages - 1)
-            );
-
-            slider.style.transform =
-                `translateX(-${currentFlashPage * pageWidth}px)`;
-        }
-    </script>
-
-
-
-    <!-- Shopee Mall Slider -->
-
-    <script>
-
-        let currentCategoryPage2 = 0;
-
-        function scrollProducts(direction) {
-
-            const slider = document.getElementById('productSlider');
-
-            const viewport = document.getElementById('productViewport');
-            const totalProducts = slider.children.length;
-            const totalColumns = Math.ceil(totalProducts / 2);
-            const columnsPerPage = 4;
-
-
-            // Total Pages
-            const totalPages = Math.ceil(
-                totalColumns / columnsPerPage
-            );
-
-
-            // Update Page
-            currentCategoryPage2 = Math.max(
-                0,
-                Math.min(
-                    currentCategoryPage2 + direction,
-                    totalPages - 1
-                )
-            );
-
-
-            // Calculate Slider Movement
-            const translateX =
-                -(currentCategoryPage2 * viewport.clientWidth);
-
-
-            // Move Slider
-            slider.style.transform =
-                `translateX(${translateX}px)`;
-
-        }
-
-
-        // Reset Slider When Window Resize
-        window.addEventListener('resize', function () {
-
-            currentCategoryPage2 = 0;
-
-            const slider = document.getElementById('productSlider');
-
-            slider.style.transform = 'translateX(0px)';
-
-        });
-
-    </script>
-
-    <!-- Top Product Section Slider -->
-    <script>
-        let topProductPage = 0;
-
-        function scrollTopProducts(direction) {
-
-            const slider = document.getElementById('topProductSlider');
-            const viewport = document.getElementById('topProductViewport');
-
-            const totalProducts = slider.children.length;
-
-            const productsPerPage = 6;
-
-            const totalPages = Math.ceil(totalProducts / productsPerPage);
-
-            const pageWidth = viewport.clientWidth;
-
-            topProductPage += direction;
-
-            topProductPage = Math.max(
-                0,
-                Math.min(topProductPage, totalPages - 1)
-            );
-
-            slider.style.transform =
-                `translateX(-${topProductPage * pageWidth}px)`;
-        }
-    </script>
     <script src="./js/flash.js"></script>
+    <script src="./js/searchresult.js"></script>
+
     <!-- Slider JavaScript -->
-
-    <script>
-        let currentCategoryPage = 0;
-
-        function scrollCategories(direction) {
-
-            const slider = document.getElementById('categorySlider');
-            const viewport = document.getElementById('categoryViewport');
-
-            const categoryWidth = slider.children[0].offsetWidth;
-
-
-            const scrollAmount = categoryWidth * 2;
-
-
-            const totalWidth = slider.scrollWidth;
-
-
-            const maxScroll = totalWidth - viewport.clientWidth;
-
-
-            currentCategoryPage += direction * scrollAmount;
-
-            currentCategoryPage = Math.max(
-                0,
-                Math.min(currentCategoryPage, maxScroll)
-            );
-
-            slider.style.transform =
-                `translateX(-${currentCategoryPage}px)`;
-        }
-
-    </script>
-
     <script>
         let currentCategoryPage1 = 0;
 
@@ -5401,54 +1852,7 @@
 
     <!-- For Shopee Mall Div -->
     <script>
-        let currentCategoryPage2 = 0;
 
-        function scrollProducts(direction) {
-            const slider = document.getElementById('productSlider');
-            const viewport = document.getElementById('productViewport');
-
-            const firstProduct = slider.children[0];
-
-            if (!firstProduct) return;
-
-            // Get actual product column width
-            const productWidth = firstProduct.offsetWidth;
-
-            // Get grid gap
-            const styles = window.getComputedStyle(slider);
-            const gap = parseFloat(styles.columnGap) || 0;
-
-            // Calculate visible columns
-            const visibleColumns = Math.floor(
-                viewport.clientWidth / (productWidth + gap)
-            );
-
-            // Calculate total columns (2 rows)
-            const totalColumns = Math.ceil(slider.children.length / 2);
-
-            const totalPages = Math.ceil(
-                totalColumns / visibleColumns
-            );
-
-            // Update page
-            currentCategoryPage2 = Math.max(
-                0,
-                Math.min(currentCategoryPage2 + direction, totalPages - 1)
-            );
-
-            // Move slider
-            const translateX = -currentCategoryPage2 *
-                visibleColumns * (productWidth + gap);
-
-            slider.style.transform = `translateX(${translateX}px)`;
-        }
-
-        window.addEventListener('resize', () => {
-            currentCategoryPage2 = 0;
-
-            document.getElementById('productSlider')
-                .style.transform = 'translateX(0px)';
-        });
     </script>
 
     <script src="../path/to/flowbite/dist/flowbite.min.js"></script>
