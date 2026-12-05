@@ -1,15 +1,150 @@
 
 const products = [
 
-    { id: 2, name: "Tote Bag", image: "./assets/searchproducts/b2.jpeg", price: 299, rating: 4.8, sold: "10k" },
-    { id: 3, name: "Leather Bag", image: "./assets/searchproducts/b3.jpeg", price: 399, rating: 4.7, sold: "8k" },
-    { id: 4, name: "Travel Bag", image: "./assets/searchproducts/b4.jpeg", price: 499, rating: 5.0, sold: "12k" },
-    { id: 5, name: "Mini Bag", image: "./assets/searchproducts/b5.jpeg", price: 159, rating: 4.8, sold: "5k" },
-    { id: 6, name: "Mini Bag", image: "./assets/searchproducts/b6.jpeg", price: 159, rating: 4.8, sold: "5k" },
-    { id: 7, name: "Anello black canvas tote bag", image: "./assets/searchproducts/b7.jpeg", price: 200, rating: 4.8, sold: "10k" },
-    { id: 8, name: "Fixie Bicycle Messenger Bag", image: "./assets/searchproducts/b8.jpeg", price: 100, rating: 4.8, sold: "5k" },
-    { id: 9, name: "Laptop and travel backpacks", image: "./assets/searchproducts/b9.jpeg", price: 200, rating: 4.8, sold: "5k" },
-    { id: 10, name: "Crossbody or shoulder bag", image: "./assets/searchproducts/b10.jpeg", price: 159, rating: 4.8, sold: "5k" },
+   {
+    id: 2,
+    name: " COS Oversized Quilted Crossbody Bag",
+    image: "./assets/searchproducts/b2.jpeg",
+    images: [
+        "./assets/searchproducts/b2.jpeg",
+        "./assets/bag/bag1.jpeg",
+        "./assets/bag/bag2.jpeg",
+        "./assets/bag/bag3.jpeg",
+        "./assets/bag/bag4.jpeg"
+    ],
+    price: 299,
+    rating: 4.8,
+    sold: "10k",
+    shop: "Preferred"
+},
+{
+    id: 3,
+    name: "Leather Bag",
+    image: "./assets/searchproducts/b3.jpeg",
+    images: [
+        "./assets/searchproducts/b3.jpeg",
+        "./assets/bag/bag5.jpeg",
+        "./assets/bag/bag6.jpeg",
+        "./assets/bag/bag7.jpeg",
+        "./assets/bag/bag8.jpeg"
+    ],
+    price: 399,
+    rating: 4.7,
+    sold: "8k",
+    shop: "Mall"
+},
+{
+    id: 4,
+    name: "Travel Bag",
+    image: "./assets/searchproducts/b4.jpeg",
+    images: [
+        "./assets/searchproducts/b4.jpeg",
+        "./assets/bag/bag9.jpeg",
+        "./assets/bag/bag10.jpeg",
+        "./assets/bag/bag11.jpeg",
+        "./assets/bag/bag12.jpeg"
+    ],
+    price: 499,
+    rating: 5.0,
+    sold: "12k",
+    shop: "Mall"
+},
+{
+    id: 5,
+    name: "Mini Bag",
+    image: "./assets/searchproducts/b5.jpeg",
+    images: [
+        "./assets/searchproducts/b5.jpeg",
+        "./assets/bag/bag13.jpeg",
+        "./assets/bag/bag14.jpeg",
+        "./assets/bag/bag15.jpeg",
+        "./assets/bag/bag16.jpeg"
+    ],
+    price: 159,
+    rating: 4.8,
+    sold: "5k",
+    shop: "Mall"
+},
+{
+    id: 6,
+    name: " Everyday Tote Bag ",
+    image: "./assets/searchproducts/b6.jpeg",
+    images: [
+        "./assets/searchproducts/b6.jpeg",
+        "./assets/bag/bag17.jpeg",
+        "./assets/bag/bag18.jpeg",
+        "./assets/bag/bag19.jpeg",
+        "./assets/bag/bag20.jpeg"
+    ],
+    price: 159,
+    rating: 4.8,
+    sold: "5k",
+    shop: "Mall"
+},
+{
+    id: 7,
+    name: " Anello Tote Bag",
+    image: "./assets/searchproducts/b7.jpeg",
+    images: [
+        "./assets/searchproducts/b7.jpeg",
+        "./assets/bag/bag21.jpeg",
+        "./assets/bag/bag22.jpeg",
+        "./assets/bag/bag23.jpeg",
+        "./assets/bag/bag24.jpeg"
+    ],
+    price: 200,
+    rating: 4.8,
+    sold: "10k",
+    shop: "Mall"
+},
+{
+    id: 8,
+    name: "Fixie Bicycle Messenger Bag",
+    image: "./assets/searchproducts/b8.jpeg",
+    images: [
+        "./assets/searchproducts/b8.jpeg",
+        "./assets/bag/bag25.jpeg",
+        "./assets/bag/bag26.jpeg",
+        "./assets/bag/bag27.jpeg",
+        "./assets/bag/bag28.jpeg"
+    ],
+    price: 100,
+    rating: 4.8,
+    sold: "5k",
+    shop: "Mall"
+},
+{
+    id: 9,
+    name: "Laptop and travel backpacks",
+    image: "./assets/searchproducts/b9.jpeg",
+    images: [
+        "./assets/searchproducts/b9.jpeg",
+        "./assets/bag/bag29.jpeg",
+        "./assets/bag/bag30.jpeg",
+        "./assets/bag/bag31.jpeg",
+        "./assets/bag/bag32.jpeg"
+    ],
+    price: 200,
+    rating: 4.8,
+    sold: "5k",
+    shop: "Mall"
+},
+{
+    id: 10,
+    name: "Crossbody or shoulder bag",
+    image: "./assets/searchproducts/b10.jpeg",
+    images: [
+        "./assets/searchproducts/b10.jpeg",
+        "./assets/bag/bag33.jpeg",
+        "./assets/bag/bag34.jpeg",
+        "./assets/bag/bag35.jpeg",
+        "./assets/bag/bag36.jpeg"
+    ],
+    price: 159,
+    rating: 4.8,
+    sold: "5k",
+    shop: "Mall"
+},
     { id: 11, name: "Black faux leather crescent hobo", image: "./assets/searchproducts/b11.jpeg", price: 200, rating: 4.8, sold: "11k" },
     { id: 12, name: "Sling shoulder bag", image: "./assets/searchproducts/b12.jpeg", price: 250, rating: 4.8, sold: "5k" },
     { id: 13, name: "Minimalist canvas messenger bag", image: "./assets/searchproducts/b13.jpeg", price: 200, rating: 4.8, sold: "5k" },
@@ -30,27 +165,328 @@ const products = [
     { id: 28, name: "Black flap-top backpack", image: "./assets/searchproducts/b28.jpeg", price: 200, rating: 4.8, sold: "10.1k" },
     { id: 29, name: "Brown canvas messenger or crossbody", image: "./assets/searchproducts/b29.jpeg", price: 159, rating: 4.8, sold: "5k" },
     { id: 30, name: "Dumpling Crossbody Shoulder Bags", image: "./assets/searchproducts/b30.jpeg", price: 159, rating: 4.8, sold: "5k" },
-    { id: 31, name: "Dress", image: "./assets/searchproducts/c1.jpeg", price: 299, rating: 4.8, sold: "10k" },
-    { id: 32, name: "Dress", image: "./assets/searchproducts/c2.jpeg", price: 299, rating: 4.8, sold: "10k" },
-    { id: 33, name: "Dress", image: "./assets/searchproducts/c3.jpeg", price: 299, rating: 4.8, sold: "10k" },
-    { id: 34, name: "Dress", image: "./assets/searchproducts/c4.jpeg", price: 299, rating: 4.8, sold: "10k" },
-    { id: 35, name: "Dress", image: "./assets/searchproducts/c5.jpeg", price: 299, rating: 4.8, sold: "10k" },
-    { id: 36, name: "Dress", image: "./assets/searchproducts/c6.jpeg", price: 299, rating: 4.8, sold: "10k" },
-    { id: 37, name: "Dress", image: "./assets/searchproducts/c7.jpeg", price: 299, rating: 4.8, sold: "10k" },
-    { id: 38, name: "Dress", image: "./assets/searchproducts/c8.jpeg", price: 299, rating: 4.8, sold: "10k" },
-    { id: 39, name: "Dress", image: "./assets/searchproducts/c9.jpeg", price: 299, rating: 4.8, sold: "10k" },
-    { id: 40, name: "Dress", image: "./assets/searchproducts/c10.jpeg", price: 299, rating: 4.8, sold: "10k" },
-    { id: 41, name: "Dress", image: "./assets/searchproducts/c11.jpeg", price: 299, rating: 4.8, sold: "10k" },
-    { id: 42, name: "Dress", image: "./assets/searchproducts/c12.jpeg", price: 299, rating: 4.8, sold: "10k" },
-    { id: 43, name: "Dress", image: "./assets/searchproducts/c13.jpeg", price: 299, rating: 4.8, sold: "10k" },
-    { id: 44, name: "Dress", image: "./assets/searchproducts/c14.jpeg", price: 299, rating: 4.8, sold: "10k" },
-    { id: 45, name: "Dress", image: "./assets/searchproducts/c15.jpeg", price: 299, rating: 4.8, sold: "10k" },
-    { id: 45, name: "Dress", image: "./assets/searchproducts/c16.jpeg", price: 299, rating: 4.8, sold: "10k" },
-    { id: 46, name: "Dress", image: "./assets/searchproducts/c17.jpeg", price: 299, rating: 4.8, sold: "10k" },
-    { id: 47, name: "Dress", image: "./assets/searchproducts/c18.jpeg", price: 299, rating: 4.8, sold: "10k" },
-    { id: 48, name: "Dress", image: "./assets/searchproducts/c19.jpeg", price: 299, rating: 4.8, sold: "10k" },
-    { id: 49, name: "Dress", image: "./assets/searchproducts/c20.jpeg", price: 299, rating: 4.8, sold: "10k" },
-    { id: 50, name: "Dress", image: "./assets/searchproducts/c21.jpeg", price: 299, rating: 4.8, sold: "10k" },
+    {
+        id: 31,
+        name: "Floral Mini Dress",
+        image: "./assets/searchproducts/c1.jpeg",
+        images: [
+            "./assets/searchproducts/c1.jpeg",
+            "./assets/dress/dress1.jpeg",
+            "./assets/dress/dress2.jpeg",
+            "./assets/dress/dress3.jpeg",
+            "./assets/dress/dress4.jpeg"
+        ],
+        price: 300,
+        rating: 5.0,
+        sold: "11.4k",
+        shop: "Mall"
+    },
+    {
+        id: 32,
+        name: "Pink Floral Dress",
+        image: "./assets/searchproducts/c2.jpeg",
+        images: [
+            "./assets/searchproducts/c2.jpeg",
+            "./assets/dress/dress5.jpeg",
+            "./assets/dress/dress6.jpeg",
+            "./assets/dress/dress7.jpeg",
+            "./assets/dress/dress8.jpeg"
+        ],
+        price: 299,
+        rating: 4.8,
+        sold: "10k",
+        shop: "Mall"
+    },
+
+    {
+        id: 33,
+        name: "Korean-style square-neck puff-sleeve mini dress",
+        image: "./assets/searchproducts/c4.jpeg",
+        images: [
+            "./assets/searchproducts/c4.jpeg",
+            "./assets/dress/dress9.jpeg",
+            "./assets/dress/dress10.jpeg",
+            "./assets/dress/dress11.jpeg",
+            "./assets/dress/dress12.jpeg"
+        ],
+        price: 299,
+        rating: 4.8,
+        sold: "10k",
+        shop: "Mall"
+    },
+    {
+        id: 34,
+        name: "Floral-print smocked summer dress ",
+        image: "./assets/searchproducts/c5.jpeg",
+        images: [
+            "./assets/searchproducts/c5.jpeg",
+            "./assets/dress/dress13.jpg",
+            "./assets/dress/dress14.jpg",
+            "./assets/dress/dress15.webp",
+            "./assets/dress/dress16.jpeg"
+        ],
+        price: 299,
+        rating: 4.8,
+        sold: "10k",
+        shop: "Mall"
+    },
+    {
+        id: 35,
+        name: "Rust short-sleeve V-neck peplum top ",
+        image: "./assets/searchproducts/c6.jpeg",
+        images: [
+            "./assets/searchproducts/c6.jpeg",
+            "./assets/dress/dress17.jpeg",
+            "./assets/dress/dress18.jpeg",
+            "./assets/dress/dress19.jpeg",
+            "./assets/dress/dress20.jpeg"
+        ],
+        price: 305,
+        rating: 55.8,
+        sold: "10k",
+        shop: "Preferred"
+    },
+    {
+        id: 36,
+        name: "Slim-fit knit mini dress",
+        image: "./assets/searchproducts/c7.jpeg",
+        images: [
+            "./assets/searchproducts/c7.jpeg",
+            "./assets/dress/dress21.avif",
+            "./assets/dress/dress22.avif",
+            "./assets/dress/dress23.jpeg",
+            "./assets/dress/dress24.avif"
+        ],
+        price: 299,
+        rating: 4.8,
+        sold: "10k",
+        shop: "Mall"
+    },
+    {
+        id: 37,
+        name: "Cap-sleeve bodycon mini dress",
+        image: "./assets/searchproducts/c8.jpeg",
+        images: [
+            "./assets/searchproducts/c8.jpeg",
+            "./assets/dress/dress25.jpg",
+            "./assets/dress/dress26.jpeg",
+            "./assets/dress/dress27.webp",
+            "./assets/dress/dress28.jpg"
+        ],
+        price: 299,
+        rating: 4.8,
+        sold: "10k",
+        shop: "Mall"
+    },
+    {
+        id: 38,
+        name: "Square-neck short-sleeve",
+        image: "./assets/searchproducts/c9.jpeg",
+        images: [
+            "./assets/searchproducts/c9.jpeg",
+            "./assets/dress/dress29.jpeg",
+            "./assets/dress/dress30.jpeg",
+            "./assets/dress/dress31.jpeg",
+            "./assets/dress/dress32.jpeg"
+        ],
+        price: 300,
+        rating: 5.8,
+        sold: "11.1k",
+        shop: "Preferred"
+    },
+    {
+        id: 39,
+        name: "Fairy mini dress ",
+        image: "./assets/searchproducts/c10.jpeg",
+        images: [
+            "./assets/searchproducts/c10.jpeg",
+            "./assets/dress/dress33.jpeg",
+            "./assets/dress/dress34.jpeg",
+            "./assets/dress/dress35.jpeg",
+            "./assets/dress/dress36.jpeg"
+        ],
+        price: 299,
+        rating: 4.8,
+        sold: "10k",
+        shop: "Mall"
+    },
+    {
+        id: 40,
+        name: "Floral Summer Dress",
+        image: "./assets/searchproducts/c11.jpeg",
+        images: [
+            "./assets/searchproducts/c11.jpeg",
+            "./assets/dress/dress37.jpeg",
+            "./assets/dress/dress38.jpeg",
+            "./assets/dress/dress39.jpeg",
+            "./assets/dress/dress40.jpeg"
+        ],
+        price: 299,
+        rating: 4.8,
+        sold: "10k",
+        shop: "Mall"
+    },
+    {
+        id: 41,
+        name: "Women's Party Dress",
+        image: "./assets/searchproducts/c12.jpeg",
+        images: [
+            "./assets/searchproducts/c12.jpeg",
+            "./assets/dress/dress41.jpeg",
+            "./assets/dress/dress42.jpeg",
+            "./assets/dress/dress43.jpeg",
+            "./assets/dress/dress44.jpeg"
+        ],
+        price: 299,
+        rating: 4.8,
+        sold: "10k",
+        shop: "Mall"
+    },
+    {
+        id: 42,
+        name: "Elegant Floral Dress",
+        image: "./assets/searchproducts/c13.jpeg",
+        images: [
+            "./assets/searchproducts/c13.jpeg",
+            "./assets/dress/dress45.jpeg",
+            "./assets/dress/dress46.jpeg",
+            "./assets/dress/dress47.jpeg",
+            "./assets/dress/dress48.jpeg"
+        ],
+        price: 299,
+        rating: 4.8,
+        sold: "10k",
+        shop: "Mall"
+    },
+    {
+        id: 43,
+        name: "Women's Casual Dress",
+        image: "./assets/searchproducts/c14.jpeg",
+        images: [
+            "./assets/searchproducts/c14.jpeg",
+            "./assets/dress/dress49.jpeg",
+            "./assets/dress/dress50.jpeg",
+            "./assets/dress/dress51.jpeg",
+            "./assets/dress/dress52.jpeg"
+        ],
+        price: 299,
+        rating: 4.8,
+        sold: "10k",
+        shop: "Mall"
+    },
+    {
+        id: 44,
+        name: "Pink Summer Dress",
+        image: "./assets/searchproducts/c15.jpeg",
+        images: [
+            "./assets/searchproducts/c15.jpeg",
+            "./assets/dress/dress53.jpeg",
+            "./assets/dress/dress54.jpeg",
+            "./assets/dress/dress55.jpeg",
+            "./assets/dress/dress56.jpeg"
+        ],
+        price: 299,
+        rating: 4.8,
+        sold: "10k",
+        shop: "Mall"
+    },
+    {
+        id: 45,
+        name: "Women's Trendy Dress",
+        image: "./assets/searchproducts/c16.jpeg",
+        images: [
+            "./assets/searchproducts/c16.jpeg",
+            "./assets/dress/dress57.jpeg",
+            "./assets/dress/dress58.jpeg",
+            "./assets/dress/dress59.jpeg",
+            "./assets/dress/dress60.jpeg"
+        ],
+        price: 299,
+        rating: 4.8,
+        sold: "10k",
+        shop: "Mall"
+    },
+    {
+        id: 46,
+        name: "Cute Floral Dress",
+        image: "./assets/searchproducts/c17.jpeg",
+        images: [
+            "./assets/searchproducts/c17.jpeg",
+            "./assets/dress/dress61.jpeg",
+            "./assets/dress/dress62.jpeg",
+            "./assets/dress/dress63.jpeg",
+            "./assets/dress/dress64.jpeg"
+        ],
+        price: 299,
+        rating: 4.8,
+        sold: "10k",
+        shop: "Mall"
+    },
+    {
+        id: 47,
+        name: "Women's Fashion Dress",
+        image: "./assets/searchproducts/c18.jpeg",
+        images: [
+            "./assets/searchproducts/c18.jpeg",
+            "./assets/dress/dress65.jpeg",
+            "./assets/dress/dress66.jpeg",
+            "./assets/dress/dress67.jpeg",
+            "./assets/dress/dress68.jpeg"
+        ],
+        price: 299,
+        rating: 4.8,
+        sold: "10k",
+        shop: "Mall"
+    },
+    {
+        id: 48,
+        name: "Elegant Pink Dress",
+        image: "./assets/searchproducts/c19.jpeg",
+        images: [
+            "./assets/searchproducts/c19.jpeg",
+            "./assets/dress/dress69.jpeg",
+            "./assets/dress/dress70.jpeg",
+            "./assets/dress/dress71.jpeg",
+            "./assets/dress/dress72.jpeg"
+        ],
+        price: 299,
+        rating: 4.8,
+        sold: "10k",
+        shop: "Mall"
+    },
+    {
+        id: 49,
+        name: "Women's Printed Mini Dress",
+        image: "./assets/searchproducts/c20.jpeg",
+        images: [
+            "./assets/searchproducts/c20.jpeg",
+            "./assets/dress/dress73.jpeg",
+            "./assets/dress/dress74.jpeg",
+            "./assets/dress/dress75.jpeg",
+            "./assets/dress/dress76.jpeg"
+        ],
+        price: 299,
+        rating: 4.8,
+        sold: "10k",
+        shop: "Mall"
+    },
+    {
+        id: 50,
+        name: "Floral Casual Dress",
+        image: "./assets/searchproducts/c21.jpeg",
+        images: [
+            "./assets/searchproducts/c21.jpeg",
+            "./assets/dress/dress77.jpeg",
+            "./assets/dress/dress78.jpeg",
+            "./assets/dress/dress79.jpeg",
+            "./assets/dress/dress80.jpeg"
+        ],
+        price: 299,
+        rating: 4.8,
+        sold: "10k",
+        shop: "Mall"
+    },
+
 
     { id: 51, name: "Shoe", image: "./assets/searchproducts/s1.jpeg", price: 299, rating: 4.8, sold: "10k" },
     { id: 52, name: "Shoe", image: "./assets/searchproducts/s2.jpeg", price: 299, rating: 4.8, sold: "10k" },
@@ -76,24 +512,36 @@ const products = [
 
 ];
 
+
 function openProductDetail(productId) {
     const selectedProduct = products.find(
-        product => product.id === Number(productId)
+        item => Number(item.id) === Number(productId)
     );
 
     if (!selectedProduct) {
-        console.error("Product not found!");
+        console.error("Product not found:", productId);
         return;
     }
 
+    // Save selected product
     localStorage.setItem(
         "selectedProduct",
         JSON.stringify(selectedProduct)
     );
 
+    // Save all products
+    localStorage.setItem(
+        "searchProducts",
+        JSON.stringify(products)
+    );
+
+    console.log("Selected Product:", selectedProduct);
+
     window.location.href =
         `product-detail.html?id=${selectedProduct.id}`;
 }
+
+
 
 // Get Product Grid
 const productGrid = document.getElementById("productGrid");

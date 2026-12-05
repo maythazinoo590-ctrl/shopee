@@ -366,17 +366,74 @@ const products = [
 ];
 
 
-const productId = Number(new URLSearchParams(window.location.search).get("id"));
-const product = products.find(item => item.id === productId) || products[0];
-const formatPrice = price => `฿${price.toLocaleString()}`;
+const shelfProductId = Number(
+    new URLSearchParams(window.location.search).get("id")
+);
+
+let shelfCurrentProduct =
+    products.find(item => Number(item.id) === shelfProductId) || products[0];
+
+try {
+    const savedProduct = JSON.parse(
+        localStorage.getItem("selectedProduct") || "null"
+    );
+
+    if (
+        savedProduct &&
+        Number(savedProduct.id) === shelfProductId
+    ) {
+        shelfCurrentProduct = {
+            ...shelfCurrentProduct,
+            ...savedProduct,
+            shop: savedProduct.shop || "Mall"
+        };
+    }
+} catch (error) {
+    console.error("Cannot load selected product:", error);
+}
+
+// Load Search Result products
+let searchProducts = [];
+
+try {
+    const savedSearchProducts = JSON.parse(
+        localStorage.getItem("searchProducts") || "[]"
+    );
+
+    if (Array.isArray(savedSearchProducts)) {
+        searchProducts = savedSearchProducts;
+    }
+} catch (error) {
+    console.error("Cannot load search products:", error);
+}
+
+// Combine both product lists
+const shelfProducts = [
+    ...products,
+    ...searchProducts
+];
+
+const shelfFormatPrice = price =>
+    `฿${Number(price || 0).toLocaleString()}`;
 
 function createProductCard(item, compact = false) {
     const card = document.createElement("a");
+
     card.href = `product-detail.html?id=${item.id}`;
+
     card.className = compact
         ? "flash-product w-[calc((100%-16px)/2)] sm:w-[calc((100%-48px)/4)] lg:w-[calc((100%-80px)/6)] shrink-0 bg-white border hover:shadow-lg"
         : "bg-white group cursor-pointer border border-transparent hover:border-[#ee4d2d] relative";
+
     card.setAttribute("aria-label", `View ${item.name}`);
+
+    // Save exact clicked product before opening detail page
+    card.addEventListener("click", function () {
+        localStorage.setItem(
+            "selectedProduct",
+            JSON.stringify(item)
+        );
+    });
 
     const imageContainer = document.createElement("div");
     imageContainer.className = "relative overflow-hidden";
@@ -384,26 +441,38 @@ function createProductCard(item, compact = false) {
     const image = document.createElement("img");
     image.src = item.image;
     image.alt = item.name;
+
     image.className = compact
         ? "w-full aspect-square object-cover"
         : "w-full aspect-square object-cover transition-transform duration-300 group-hover:scale-105";
+
     imageContainer.append(image);
 
-    const discount = document.createElement("span");
-    discount.className = "absolute top-0 right-0 bg-[#ee4d2d]/80 text-white text-xs px-2 py-1";
-    discount.textContent = `-${item.discount}%`;
-    imageContainer.append(discount);
+    if (Number(item.discount) > 0) {
+        const discount = document.createElement("span");
+
+        discount.className =
+            "absolute top-0 right-0 bg-[#ee4d2d]/80 text-white text-xs px-2 py-1";
+
+        discount.textContent = `-${item.discount}%`;
+
+        imageContainer.append(discount);
+    }
+
     card.append(imageContainer);
 
     const details = document.createElement("div");
     details.className = compact ? "p-3" : "p-2";
 
     const name = document.createElement(compact ? "h3" : "div");
-    name.className = compact ? "text-sm line-clamp-2" : "line-clamp-2 text-sm";
+    name.className = compact
+        ? "text-sm line-clamp-2"
+        : "line-clamp-2 text-sm";
 
     const shop = document.createElement("span");
     shop.className = "mr-1 text-xs text-white px-1 bg-[#ee4d2d]";
-    shop.textContent = item.shop;
+    shop.textContent = item.shop || "Mall";
+
     name.append(shop, document.createTextNode(item.name));
     details.append(name);
 
@@ -412,35 +481,84 @@ function createProductCard(item, compact = false) {
 
     const price = document.createElement("span");
     price.className = "text-[#ee4d2d]";
-    price.textContent = formatPrice(item.price);
+    price.textContent = shelfFormatPrice(item.price);
 
     const sold = document.createElement("span");
     sold.className = "text-xs text-gray-500";
-    sold.textContent = `${item.sold.toLocaleString()} sold`;
+    sold.textContent = `${item.sold ?? 0} sold`;
 
     footer.append(price, sold);
     details.append(footer);
+
     card.append(details);
+
     return card;
 }
 
 function renderProductShelves() {
-    const recommendations = document.getElementById("productRecommendations");
-    const slider = document.getElementById("flashSlider");
+    const recommendations =
+        document.getElementById("productRecommendations");
 
+    const slider =
+        document.getElementById("flashSlider");
+
+    if (!recommendations || !slider) {
+        console.error("Product shelf elements not found!");
+        return;
+    }
+
+    // You May Also Like
     recommendations.replaceChildren(
-        ...products
-            .filter(item => item.id !== product.id)
+        ...shelfProducts
+            .filter(item =>
+                Number(item.id) !== Number(shelfCurrentProduct.id) ||
+                item.name !== shelfCurrentProduct.name
+            )
             .map(item => createProductCard(item))
     );
 
+    // From The Same Shop
     slider.replaceChildren(
-        ...products
-            .filter(item => item.shop === product.shop && item.id !== product.id)
+        ...shelfProducts
+            .filter(item =>
+                (item.shop || "Mall") ===
+                (shelfCurrentProduct.shop || "Mall")
+            )
+            .filter(item =>
+                item.name !== shelfCurrentProduct.name
+            )
             .map(item => createProductCard(item, true))
     );
 }
+function renderProductShelves() {
+    const recommendations =
+        document.getElementById("productRecommendations");
 
+    const slider =
+        document.getElementById("flashSlider");
+
+    if (!recommendations || !slider) {
+        console.error("Product shelf elements not found!");
+        return;
+    }
+
+    // You May Also Like
+    recommendations.replaceChildren(
+        ...products
+            .filter(item => item.id !== shelfCurrentProduct.id)
+            .map(item => createProductCard(item))
+    );
+
+    // From The Same Shop
+    slider.replaceChildren(
+        ...products
+            .filter(item =>
+                item.shop === shelfCurrentProduct.shop &&
+                item.id !== shelfCurrentProduct.id
+            )
+            .map(item => createProductCard(item, true))
+    );
+}
 function toggleFavorite() {
     const icon = document.getElementById("heartIcon");
     const label = document.getElementById("favoriteText");
@@ -450,40 +568,90 @@ function toggleFavorite() {
 }
 
 function changeQuantity(amount) {
-    const quantity = document.getElementById("quantity");
-    quantity.value = Math.max(1, Number(quantity.value) + amount);
+    const quantityInput = document.getElementById("quantity");
+
+    if (!quantityInput) return;
+
+    let quantity = Math.max(
+        1,
+        Number(quantityInput.value || 1) + amount
+    );
+
+    quantityInput.value = quantity;
+
+    // Update cart quantity
+    let cart = JSON.parse(
+        localStorage.getItem("cart") || "[]"
+    );
+
+    const existingItem = cart.find(item =>
+        Number(item.id) === Number(shelfCurrentProduct.id) &&
+        item.name === shelfCurrentProduct.name
+    );
+
+    if (existingItem) {
+        existingItem.quantity = quantity;
+
+        localStorage.setItem("cart", JSON.stringify(cart));
+
+        // Update header count
+        if (typeof updateCartCount === "function") {
+            updateCartCount();
+        }
+    }
 }
 
+
 function addToCart() {
-    let cart;
+    let cart = [];
+
     try {
-        cart = JSON.parse(localStorage.getItem("cart") || "[]");
-    } catch {
-        alert("Unable to read your saved cart. Please check your cart data and try again.");
+        cart = JSON.parse(
+            localStorage.getItem("cart") || "[]"
+        );
+    } catch (error) {
+        alert("Unable to read your cart.");
         return;
     }
 
     if (!Array.isArray(cart)) {
-        alert("Unable to read your saved cart. Please check your cart data and try again.");
-        return;
+        cart = [];
     }
 
-    const quantity = Number(document.getElementById("quantity").value);
-    const cartItem = cart.find(item => item.id === product.id);
+    const quantityInput = document.getElementById("quantity");
 
-    if (cartItem) {
-        cartItem.quantity += quantity;
+    const quantity = Math.max(
+        1,
+        Number(quantityInput?.value || 1)
+    );
+
+    const existingItem = cart.find(item =>
+        Number(item.id) === Number(shelfCurrentProduct.id) &&
+        item.name === shelfCurrentProduct.name
+    );
+
+    if (existingItem) {
+        existingItem.quantity =
+            Number(existingItem.quantity || 0) + quantity;
     } else {
-        cart.push({ id: product.id, name: product.name, price: product.price, image: product.image, quantity });
+        cart.push({
+            id: shelfCurrentProduct.id,
+            name: shelfCurrentProduct.name,
+            price: shelfCurrentProduct.price,
+            image: shelfCurrentProduct.image,
+            quantity: quantity
+        });
     }
 
     localStorage.setItem("cart", JSON.stringify(cart));
-    alert(`${product.name} added to cart`);
+
+    // Update Header Cart Count
+    updateCartCount();
+
+    alert(`${shelfCurrentProduct.name} added to cart`);
 }
 
-function buyNow() {
-    addToCart();
-}
 
 
 renderProductShelves();
+//alert(`${shelfCurrentProduct.name} added to cart`);

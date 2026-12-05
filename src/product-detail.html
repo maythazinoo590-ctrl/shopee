@@ -33,7 +33,7 @@
             <a href="#" class="text-blue-600">Others</a>
             <i class="fa-solid fa-chevron-right text-gray-400"></i>
 
-            <span id="productBreadcrumb" class="text-gray-700">
+            <span class="text-gray-700">
                 vivo Y05 (4+64/128GB)
             </span>
 
@@ -51,15 +51,14 @@
                 <div class="min-w-0">
 
                     <!-- Main Product Image -->
-                    <div class="relative w-full aspect-square overflow-hidden bg-white">
-
-                        <img id="galleryMainImage" src="./assets/main/phone.webp" alt="Product image"
+                    <!-- Main Product Image -->
+                    <div class="w-full aspect-square bg-white">
+                        <img id="mainImage" src="./assets/main/phone.webp" alt="Product image"
                             class="w-full h-full object-contain">
-
                     </div>
 
                     <!-- Thumbnail Images -->
-                    <div id="galleryThumbnails" class="grid grid-cols-5 gap-1.5 sm:gap-2 mt-3">
+                    <div id="productGallery" class="grid grid-cols-5 gap-2 mt-3">
                     </div>
 
                     <!-- Share & Favorite -->
@@ -120,7 +119,7 @@
 
                         <div class="flex items-center gap-1">
 
-                            <span class="underline decoration-[#ee4d2d] text-gray-800">
+                            <span id="productRating" class="underline decoration-[#ee4d2d] text-gray-800">
                                 4.9
                             </span>
 
@@ -230,19 +229,12 @@
 
                         <div class="flex flex-wrap items-center gap-2 sm:gap-3">
 
-                            <div class="flex items-center border border-gray-200">
+                            <div class="flex items-center gap-3">
+                                <button onclick="changeQuantity(-1)">−</button>
 
-                                <button onclick="changeQuantity(-1)" class="w-8 h-8 text-gray-500 hover:bg-gray-100">
-                                    -
-                                </button>
+                                <input type="number" id="quantity" value="1" min="1" class="w-14 text-center border">
 
-                                <input id="quantity" type="text" value="1" readonly
-                                    class="w-10 sm:w-12 h-8 text-center text-sm outline-none border-x border-gray-200">
-
-                                <button onclick="changeQuantity(1)" class="w-8 h-8 text-gray-500 hover:bg-gray-100">
-                                    +
-                                </button>
-
+                                <button onclick="changeQuantity(1)">+</button>
                             </div>
 
                             <span class="text-xs text-gray-500">
@@ -638,9 +630,13 @@
     </script>
 
     <!-- JavaScript -->
-    <script src="./js/products.js"></script>
+
     <script src="./js/product-detail.js"></script>
-    <script src="./js/product-gallery.js"></script>
+    <script src="./js/mainproduct.js"></script>
+    <script src="./js/header.js"></script>
+
+
+
 
 </body>
 
