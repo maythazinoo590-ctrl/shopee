@@ -32,3 +32,4 @@ fetch("./layout/header.html")
 
 // Update when cart changes in another tab
 window.addEventListener("storage", updateCartCount);
+//localStorage.removeItem("cart");
