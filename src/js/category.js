@@ -3,29 +3,17 @@
 
 const categories = [
     {
-        name: "Beauty & Personal Care",
-        image: "./assets/categories/beauty.webp",
-        link: "https://shopee.co.th/Beauty-Personal-Care-cat.11044959"
-    },
-    {
-        name: "Health & Wellness",
-        image: "./assets/categories/mask.webp",
-        link: "https://shopee.co.th/Health-Wellness-cat.11044942"
-    },
-    {
-        name: "Men Clothes",
-        image: "./assets/categories/men.webp",
-        link: "https://shopee.co.th/Men-Clothes-cat.11044945"
-    },
-    {
-        name: "Women Clothes",
-        image: "./assets/categories/dress.webp",
-        link: "https://shopee.co.th/Women-Clothes-cat.11044944"
-    },
-    {
         name: "Bags",
         image: "./assets/categories/bags.webp",
-        link: "https://shopee.co.th/Bags-cat.11044964"
+        category: "bags",
+        link: "searchresult.html"
+    },
+    {
+
+        name: "Men Clothes",
+        image: "./assets/categories/men.webp",
+        category: "men-clothes",
+        link: "searchresult.html"
     },
     {
         name: "Men Shoes",
@@ -33,19 +21,35 @@ const categories = [
         link: "https://shopee.co.th/Men-Shoes-cat.11044949"
     },
     {
+        name: "Health & Wellness",
+        image: "./assets/categories/mask.webp",
+        link: "https://shopee.co.th/Health-Wellness-cat.11044942"
+    },
+    {
+        name: "Women Clothes",
+        image: "./assets/categories/dress.webp",
+        category: "women-clothes",
+        link: "searchresult.html"
+    },
+    {
+        name: "Beauty & Personal Care",
+        image: "./assets/categories/beauty.webp",
+        link: "beauty&personal.html"
+    },
+    {
         name: "Women Shoes",
         image: "./assets/categories/womanshoes.webp",
-        link: "https://shopee.co.th/Women-Shoes-cat.11044948"
+        //link: "https://shopee.co.th/Women-Shoes-cat.11044948"
     },
     {
         name: "Fashion Accessories",
         image: "./assets/categories/necklace.webp",
-        link: "https://shopee.co.th/Fashion-Accessories-cat.11044954"
+        //link: "https://shopee.co.th/Fashion-Accessories-cat.11044954"
     },
     {
         name: "Watches & Glasses",
         image: "./assets/categories/watch.webp",
-        link: "https://shopee.co.th/Watches-Glasses-cat.11044952"
+        //link: "https://shopee.co.th/Watches-Glasses-cat.11044952"
     },
     {
         name: "Home & Living",
@@ -55,12 +59,12 @@ const categories = [
     {
         name: "Electronics Accessories",
         image: "./assets/categories/headphone.webp",
-        link: "https://shopee.co.th/Electronics-Accessories-cat.11044946"
+        //link: "https://shopee.co.th/Electronics-Accessories-cat.11044946"
     },
     {
         name: "Mobile & Tablets",
         image: "./assets/categories/phone.webp",
-        link: "https://shopee.co.th/Mobile-Tablets-cat.11044951"
+        //link: "https://shopee.co.th/Mobile-Tablets-cat.11044951"
     },
     {
         name: "Home Appliances",
@@ -70,27 +74,27 @@ const categories = [
     {
         name: "Computers & Laptops",
         image: "./assets/categories/computer.webp",
-        link: "https://shopee.co.th/Computers-Laptops-cat.11044958"
+        //link: "https://shopee.co.th/Computers-Laptops-cat.11044958"
     },
     {
         name: "Cameras",
         image: "./assets/categories/camera.webp",
-        link: "https://shopee.co.th/Cameras-cat.11044963"
+        //link: "https://shopee.co.th/Cameras-cat.11044963"
     },
     {
         name: "Food & Beverages",
         image: "./assets/categories/food.webp",
-        link: "https://shopee.co.th/Food-Beverages-cat.11044943"
+        //link: "https://shopee.co.th/Food-Beverages-cat.11044943"
     },
     {
         name: "Baby & Toys",
         image: "./assets/categories/milk.webp",
-        link: "https://shopee.co.th/Baby-Toys-cat.11044960"
+        //link: "https://shopee.co.th/Baby-Toys-cat.11044960"
     },
     {
         name: "Sports & Outdoors",
         image: "./assets/categories/bicycle.webp",
-        link: "https://shopee.co.th/Sports-Outdoors-cat.11044962"
+        //link: "https://shopee.co.th/Sports-Outdoors-cat.11044962"
     },
     {
         name: "Pets",
@@ -100,87 +104,111 @@ const categories = [
     {
         name: "Gaming & Accessories",
         image: "./assets/categories/gaming.webp",
-        link: "https://shopee.co.th/Gaming-Accessories-cat.11044961"
+        //link: "https://shopee.co.th/Gaming-Accessories-cat.11044961"
     },
     {
         name: "Motors",
         image: "./assets/categories/motors.webp",
-        link: "https://shopee.co.th/Gaming-Accessories-cat.11044961"
+        // link: "https://shopee.co.th/Gaming-Accessories-cat.11044961"
     },
     {
         name: "Tickets and Vouchers",
         image: "./assets/categories/Voucher.webp",
-        link: "https://shopee.co.th/Gaming-Accessories-cat.11044961"
+        //
     },
     {
         name: "Stationery, Books & Hobbies",
         image: "./assets/categories/Book.webp",
-        link: "https://shopee.co.th/Gaming-Accessories-cat.11044961"
+        //
     },
     {
         name: "ShopeePay Near Me",
         image: "./assets/categories/shopeepay.webp",
-        link: "https://shopee.co.th/Gaming-Accessories-cat.11044961"
+        // link: "https://shopee.co.th/Gaming-Accessories-cat.11044961"
     }
 ];
-
 
 // DISPLAY CATEGORIES
 
 const categorySlider = document.getElementById("categorySlider");
 
+function openCategory(category) {
+
+    if (!category) return;
+
+    window.location.href =
+        `searchresult.html?category=${encodeURIComponent(category)}`;
+}
+
 function displayCategories() {
 
     if (!categorySlider) return;
 
-    categorySlider.innerHTML = categories.map(category => `
-        <a href="${category.link}"
-            class="flex flex-col items-center text-center min-w-0 group p-2 hover:border hover:border-orange-500 transition border border-gray-100">
+    categorySlider.innerHTML = categories.map(category => {
 
-            <img src="${category.image}"
-                alt="${category.name}"
-                class="w-16 h-16 object-contain group-hover:scale-105 transition">
+        return `
+            <div
+                onclick="${category.category
+                ? `openCategory('${category.category}')`
+                : category.link
+                    ? `window.location.href='${category.link}'`
+                    : ''
+            }"
+                class="flex flex-col items-center text-center
+                       min-w-0 group p-2 hover:border
+                       hover:border-orange-500 transition
+                       border border-gray-100
+                       cursor-pointer">
 
-            <p class="text-xs mt-2 line-clamp-2">
-                ${category.name}
-            </p>
+                <img src="${category.image}"
+                    alt="${category.name}"
+                    class="w-16 h-16 object-contain
+                           group-hover:scale-105 transition">
 
-        </a>
-    `).join("");
+                <p class="text-xs mt-2 line-clamp-2">
+                    ${category.name}
+                </p>
+
+            </div>
+        `;
+
+    }).join("");
 }
+
+
 
 
 // CATEGORY SLIDER
 
 let currentCategoryPage = 0;
 
-        function scrollCategories(direction) {
+function scrollCategories(direction) {
 
-            const slider = document.getElementById('categorySlider');
-            const viewport = document.getElementById('categoryViewport');
+    const slider = document.getElementById('categorySlider');
+    const viewport = document.getElementById('categoryViewport');
 
-            const categoryWidth = slider.children[0].offsetWidth;
-
-
-            const scrollAmount = categoryWidth * 2;
+    const categoryWidth = slider.children[0].offsetWidth;
 
 
-            const totalWidth = slider.scrollWidth;
+    const scrollAmount = categoryWidth * 2;
 
 
-            const maxScroll = totalWidth - viewport.clientWidth;
+    const totalWidth = slider.scrollWidth;
 
 
-            currentCategoryPage += direction * scrollAmount;
+    const maxScroll = totalWidth - viewport.clientWidth;
 
-            currentCategoryPage = Math.max(
-                0,
-                Math.min(currentCategoryPage, maxScroll)
-            );
 
-            slider.style.transform =
-                `translateX(-${currentCategoryPage}px)`;
-        }
+    currentCategoryPage += direction * scrollAmount;
+
+    currentCategoryPage = Math.max(
+        0,
+        Math.min(currentCategoryPage, maxScroll)
+    );
+
+    slider.style.transform =
+        `translateX(-${currentCategoryPage}px)`;
+}
 
 // INITIALIZE
 

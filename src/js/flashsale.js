@@ -107,15 +107,21 @@ const flashSlider = document.getElementById("flashSlider");
 
 function displayFlashProducts() {
 
-    if (!flashSlider) return;
+    const slider = document.getElementById("flashSlider");
 
-    flashSlider.innerHTML = flashProducts.map(product => `
+    if (!slider) {
+        console.log("Flash slider not found!");
+        return;
+    }
+
+    slider.innerHTML = flashProducts.map((product, index) => `
         <div class="flash-product flex-none
             basis-[calc((100%-8px)/2)]
             sm:basis-[calc((100%-16px)/3)]
             md:basis-[calc((100%-24px)/4)]
             lg:basis-[calc((100%-50px)/6)]
-            relative group cursor-pointer min-w-0">
+            relative group cursor-pointer min-w-0"
+            onclick="openFlashProduct(${index})">
 
             <div class="relative overflow-hidden">
 
@@ -123,19 +129,16 @@ function displayFlashProducts() {
                     alt="${product.name}"
                     class="w-full aspect-square object-contain">
 
-                <!-- Discount -->
                 <span class="absolute top-0 right-0 bg-yellow-400 text-white
                     text-[10px] sm:text-xs px-1 py-1 text-center">
                     ${product.discount}%<br>OFF
                 </span>
 
-                <!-- Mall -->
                 <span class="absolute top-1 left-0 bg-red-600 text-white
                     text-[9px] sm:text-[10px] px-1">
                     Mall
                 </span>
 
-                <!-- Promotion -->
                 <span class="absolute bottom-0 left-0 bg-red-600 text-white
                     text-[8px] sm:text-[9px] px-1 sm:px-2">
                     Super Brand Day
@@ -143,7 +146,6 @@ function displayFlashProducts() {
 
             </div>
 
-            <!-- Product Price and Stock -->
             <div class="text-center mt-2 sm:mt-3">
 
                 <p class="text-[#ee4d2d] text-xs sm:text-sm font-medium">
@@ -168,6 +170,38 @@ function displayFlashProducts() {
     `).join("");
 }
 
+// Click Flash Sale Product
+flashSlider.querySelectorAll(".flash-product").forEach(card => {
+
+    card.addEventListener("click", function () {
+
+        const index = Number(this.dataset.productIndex);
+        const selected = flashProducts[index];
+
+        const product = {
+            id: 101 + index,
+            name: selected.name,
+            shop: "Mall",
+            price: selected.price,
+            discount: selected.discount,
+            sold: "10k",
+            rating: 4.8,
+            image: selected.image,
+            images: [selected.image],
+            description: selected.name,
+            badges: ["Mall", "Super Brand Day"]
+        };
+
+        localStorage.setItem(
+            "selectedProduct",
+            JSON.stringify(product)
+        );
+
+        window.location.href =
+            `product-detail.html?id=${product.id}`;
+    });
+
+});
 
 // FLASH SALE SLIDER
 
@@ -214,3 +248,31 @@ window.addEventListener("resize", () => {
     }
 
 });
+function openFlashProduct(index) {
+
+    const selected = flashProducts[index];
+
+    if (!selected) return;
+
+    const product = {
+        id: 9001 + index,
+        name: selected.name,
+        shop: "Mall",
+        price: selected.price,
+        discount: selected.discount,
+        sold: "10k",
+        rating: 4.8,
+        image: selected.image,
+        images: [selected.image],
+        description: selected.name,
+        badges: ["Mall", "Super Brand Day"]
+    };
+
+    localStorage.setItem(
+        "selectedProduct",
+        JSON.stringify(product)
+    );
+
+    window.location.href =
+        `product-detail.html?id=${product.id}`;
+}

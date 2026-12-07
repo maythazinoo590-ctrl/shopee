@@ -478,11 +478,8 @@
         <div class="border-b border-gray-200"></div>
 
         <!-- Shopee Mall Products -->
-        <div id="mallSlider" class="relative flex flex-col sm:flex-row w-full
-        min-w-0 bg-white
-        min-h-[420px]
-        sm:h-[380px]
-        lg:h-[460px]">
+        <div id="mallSlider"
+            class="relative flex flex-col sm:flex-row w-full min-w-0 bg-white min-h-[420px] sm:h-[380px] lg:h-[460px]">
 
             <!-- LEFT BANNER -->
             <div class="w-full sm:w-[32%] sm:shrink-0
@@ -539,13 +536,8 @@
         </div>
     </div>
 
-
     <!-- Shopee Mall JS -->
     <script src="./js/shopeemall.js"></script>
-
-
-
-
 
     <!-- Top Product Div -->
     <div class="w-full max-w-7xl mx-auto px-2 sm:px-3 mt-5 sm:mt-8 shadow-lg">
@@ -1826,43 +1818,9 @@
     <script src="./js/searchresult.js"></script>
 
     <!-- Slider JavaScript -->
-    <script>
-        let currentCategoryPage1 = 0;
-
-        function scrollCategories1(direction) {
-            const slider = document.getElementById('categorySlider1');
-            const viewport = document.getElementById('categoryViewport1');
-
-            // Calculate total pages based on content width vs viewport width
-            const totalContentWidth = slider.scrollWidth;
-            const viewportWidth = viewport.clientWidth;
-            const totalPages = Math.ceil(totalContentWidth / viewportWidth);
-
-            // Update page index
-            currentCategoryPage = Math.max(
-                0,
-                Math.min(currentCategoryPage + direction, totalPages - 1)
-            );
-
-            // Move slider
-            const translateX = -(currentCategoryPage * viewportWidth);
-            slider.style.transform = `translateX(${translateX}px)`;
-        }
-
-        // Reset slider position on window resize
-        window.addEventListener('resize', () => {
-            currentCategoryPage = 0;
-            document.getElementById('categorySlider').style.transform = 'translateX(0px)';
-        });
-    </script>
 
 
-    <!-- For Shopee Mall Div -->
-    <script>
-
-    </script>
-
-    <script src="../path/to/flowbite/dist/flowbite.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
-
+    <script src="./js/flashsale.js"></script>
+    <script src="./js/category.js"></script>
 </body>

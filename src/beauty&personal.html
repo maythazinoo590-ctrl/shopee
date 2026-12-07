@@ -1,0 +1,740 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./output.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css" rel="stylesheet" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Shopee Thailand - Online Shopping</title>
+</head>
+
+<body class="bg-[#f5f5f5]">
+    <!-- nav bar -->
+    <div id="header"></div>
+
+    <script src="./js/header.js"></script>
+
+
+
+    <!-- MAIN -->
+    <div class="max-w-7xl mx-auto px-4 py-6">
+
+        <div class="grid grid-cols-12 gap-5 scrollbar-thin overflow-auto">
+            <!-- SideBar -->
+            <aside class="col-span-3">
+
+                <!-- SEARCH FILTER -->
+                <div class="flex items-center gap-2 mb-5">
+                    <i class="fa-solid fa-filter"></i>
+                    <h2 class="font-bold uppercase">
+                        Search Filter
+                    </h2>
+                </div>
+
+                <!-- SERVICE -->
+
+                <div class="pb-5 border-b border-gray-200">
+
+                    <h3 class="font-semibold mb-3 text-sm">
+                        Service & Promotion
+                    </h3>
+
+                    <div class="space-y-3 text-sm text-gray-700">
+
+                        <label class="flex items-center gap-2">
+                            <input type="checkbox">
+                            Free Shipping Xtra
+                        </label>
+
+                        <label class="flex items-center gap-2">
+                            <input type="checkbox">
+                            0% SPayLater Installment
+                        </label>
+
+                        <label class="flex items-center gap-2">
+                            <input type="checkbox">
+                            With Discount
+                        </label>
+
+                        <label class="flex items-center gap-2">
+                            <input type="checkbox">
+                            Wholesale
+                        </label>
+
+                        <!-- More / Less -->
+                        <details class="group">
+
+                            <summary class="list-none cursor-pointer pl-5 font-medium flex items-center gap-2">
+
+                                <span class="group-open:hidden">More</span>
+                                <span class="hidden group-open:inline">Less</span>
+
+                                <svg class="w-3 h-3 transition-transform group-open:rotate-180" fill="none"
+                                    stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+
+                                    <path d="m6 9 6 6 6-6"></path>
+
+                                </svg>
+
+                            </summary>
+
+                            <div class="space-y-3 mt-3">
+
+                                <label class="flex items-center gap-2">
+                                    <input type="checkbox">
+                                    With Video
+                                </label>
+
+                                <label class="flex items-center gap-2">
+                                    <input type="checkbox">
+                                    Ready Stock
+                                </label>
+
+                            </div>
+
+                        </details>
+
+                    </div>
+                </div>
+
+
+                <!-- CATEGORY -->
+                <div class="pb-5 border-b border-gray-200">
+
+                    <h3 class="font-semibold mb-3 text-sm">
+                        By Category
+                    </h3>
+
+                    <div class="space-y-3 text-sm text-gray-700">
+
+                        <label class="flex items-center gap-2">
+                            <input type="checkbox">
+                            Trash and Bins
+                        </label>
+
+                        <label class="flex items-center gap-2">
+                            <input type="checkbox">
+                            Bags/CrossBody Bags
+                        </label>
+
+                        <label class="flex items-center gap-2">
+                            <input type="checkbox">
+                            Luxry Bags/ CrossBody Bags
+                        </label>
+
+                        <label class="flex items-center gap-2">
+                            <input type="checkbox">
+                            Stationery,Books &Hobbies
+                        </label>
+
+                        <label class="flex items-center gap-2">
+                            <input type="checkbox">
+                            Foods & Beverages
+                        </label>
+
+                        <label class="flex items-center gap-2">
+                            <input type="checkbox">
+                            Motors
+                        </label>
+
+                        <label class="flex items-center gap-2">
+                            <input type="checkbox">
+                            Bags/Hand Bags
+                        </label>
+
+                        <label class="flex items-center gap-2">
+                            <input type="checkbox">
+                            Luxry Bags/Hand Bags
+                        </label>
+
+
+                        <label class="flex items-center gap-2">
+                            <input type="checkbox">
+                            Tote Bags
+                        </label>
+
+
+                        <label class="flex items-center gap-2">
+                            <input type="checkbox">
+                            Beauty & Personal Care
+                        </label>
+
+                        <!-- More / Less -->
+                        <details class="group">
+
+                            <summary class="list-none cursor-pointer pl-5 font-medium flex items-center gap-2">
+
+                                <span class="group-open:hidden">More</span>
+                                <span class="hidden group-open:inline">Less</span>
+
+                                <svg class="w-3 h-3 transition-transform group-open:rotate-180" fill="none"
+                                    stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+
+                                    <path d="m6 9 6 6 6-6"></path>
+
+                                </svg>
+
+                            </summary>
+
+                            <div class="space-y-3 mt-3">
+
+                                <label class="flex items-center gap-2">
+                                    <input type="checkbox">
+                                    Travel & Luggage
+                                </label>
+
+                                <label class="flex items-center gap-2">
+                                    <input type="checkbox">
+                                    Kitchen & Dining
+                                </label>
+
+                            </div>
+
+                        </details>
+
+                    </div>
+                </div>
+
+                <!-- Shipped Form -->
+                <div class="pb-5 border-b border-gray-200">
+
+                    <h3 class="font-semibold mb-3 text-sm">
+                        Shipped Form
+                    </h3>
+
+                    <div class="space-y-3 text-sm text-gray-700">
+
+                        <label class="flex items-center gap-2">
+                            <input type="checkbox">
+                            Domestic
+                        </label>
+
+                        <label class="flex items-center gap-2">
+                            <input type="checkbox">
+                            Overseas
+                        </label>
+
+                        <label class="flex items-center gap-2">
+                            <input type="checkbox">
+                            Bangkok Metropolitan Region
+                        </label>
+
+                        <label class="flex items-center gap-2">
+                            <input type="checkbox">
+                            Central Region
+                        </label>
+
+
+
+                        <!-- More / Less -->
+                        <details class="group">
+
+                            <summary class="list-none cursor-pointer pl-5 font-medium flex items-center gap-2">
+
+                                <span class="group-open:hidden">More</span>
+                                <span class="hidden group-open:inline">Less</span>
+
+                                <svg class="w-3 h-3 transition-transform group-open:rotate-180" fill="none"
+                                    stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+
+                                    <path d="m6 9 6 6 6-6"></path>
+
+                                </svg>
+
+                            </summary>
+
+                            <div class="space-y-3 mt-3">
+
+                                <label class="flex items-center gap-2">
+                                    <input type="checkbox">
+                                    Northeastern Region
+                                </label>
+
+                                <label class="flex items-center gap-2">
+                                    <input type="checkbox">
+                                    Southern Region
+                                </label>
+
+                                <label class="flex items-center gap-2">
+                                    <input type="checkbox">
+                                    Eastern Region
+                                </label>
+
+                                <label class="flex items-center gap-2">
+                                    <input type="checkbox">
+                                    Western Region
+                                </label>
+
+                            </div>
+
+                        </details>
+
+                    </div>
+                </div>
+                <!-- Shipping Channel -->
+                <div class="pb-5 border-b border-gray-200">
+
+                    <h3 class="font-semibold mb-3 text-sm">
+                        Shipping Channel
+                    </h3>
+
+                    <div class="space-y-3 text-sm text-gray-700">
+
+                        <label class="flex items-center gap-2">
+                            <input type="checkbox">
+                            Self Collection Point(in selected areas)
+                        </label>
+
+
+                    </div>
+                </div>
+                <!-- Brands -->
+                <div class="pb-5 border-b border-gray-200">
+
+                    <h3 class="font-semibold mb-3 text-sm">
+                        Brands
+                    </h3>
+
+                    <div class="space-y-3 text-sm text-gray-700">
+
+                        <label class="flex items-center gap-2">
+                            <input type="checkbox">
+                            HOTANK
+                        </label>
+
+                        <label class="flex items-center gap-2">
+                            <input type="checkbox">
+                            David Jones
+                        </label>
+
+                        <label class="flex items-center gap-2">
+                            <input type="checkbox">
+                            GP Bags
+                        </label>
+
+                        <label class="flex items-center gap-2">
+                            <input type="checkbox">
+                            Labrador
+                        </label>
+
+
+
+                        <!-- More / Less -->
+                        <details class="group">
+
+                            <summary class="list-none cursor-pointer pl-5 font-medium flex items-center gap-2">
+
+                                <span class="group-open:hidden">More</span>
+                                <span class="hidden group-open:inline">Less</span>
+
+                                <svg class="w-3 h-3 transition-transform group-open:rotate-180" fill="none"
+                                    stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+
+                                    <path d="m6 9 6 6 6-6"></path>
+
+                                </svg>
+
+                            </summary>
+
+                            <div class="space-y-3 mt-3">
+
+                                <label class="flex items-center gap-2">
+                                    <input type="checkbox">
+                                    Eastpak
+                                </label>
+
+                                <label class="flex items-center gap-2">
+                                    <input type="checkbox">
+                                    Melinee
+                                </label>
+
+                                <label class="flex items-center gap-2">
+                                    <input type="checkbox">
+                                    AIIGIFT
+                                </label>
+
+                                <label class="flex items-center gap-2">
+                                    <input type="checkbox">
+                                    Longchamp
+                                </label>
+
+                                <label class="flex items-center gap-2">
+                                    <input type="checkbox">
+                                    Albedo
+                                </label>
+
+                                <label class="flex items-center gap-2">
+                                    <input type="checkbox">
+                                    Menspe
+                                </label>
+
+                                <label class="flex items-center gap-2">
+                                    <input type="checkbox">
+                                    HelloLulu
+                                </label>
+
+                                <label class="flex items-center gap-2">
+                                    <input type="checkbox">
+                                    JEEP
+                                </label>
+
+                                <label class="flex items-center gap-2">
+                                    <input type="checkbox">
+                                    UUMIR
+                                </label>
+
+
+                                <label class="flex items-center gap-2">
+                                    <input type="checkbox">
+                                    resilver
+                                </label>
+
+                                <label class="flex items-center gap-2">
+                                    <input type="checkbox">
+                                    Fashion & Bags
+                                </label>
+
+
+                                <label class="flex items-center gap-2">
+                                    <input type="checkbox">
+                                    GIFTHUB
+                                </label>
+
+
+
+                                <label class="flex items-center gap-2">
+                                    <input type="checkbox">
+                                    Louis Motini
+                                </label>
+
+
+                                <label class="flex items-center gap-2">
+                                    <input type="checkbox">
+                                    Jelly Bunny
+                                </label>
+
+                                <label class="flex items-center gap-2">
+                                    <input type="checkbox">
+                                    Villain SF
+                                </label>
+
+                            </div>
+
+                        </details>
+
+                    </div>
+                </div>
+                <!-- PRICE -->
+                <div class="py-5 border-b border-gray-200">
+
+                    <h3 class="font-semibold mb-3">
+                        Price Range
+                    </h3>
+
+                    <div class="flex gap-2 mb-3">
+
+                        <input type="number" placeholder="฿ MIN" class="w-full border p-2 text-sm">
+
+                        <input type="number" placeholder="฿ MAX" class="w-full border p-2 text-sm">
+
+                    </div>
+
+                    <button class="w-full bg-[#ee4d2d] text-white py-2">
+
+                        APPLY
+
+                    </button>
+
+                </div>
+
+                <!-- RATING -->
+                <div class="py-5 border-b border-gray-200">
+
+                    <h3 class="font-semibold mb-3">
+                        Rating
+                    </h3>
+
+                    <div class="space-y-2 text-yellow-400">
+
+                        <div>★★★★★</div>
+                        <div>★★★★☆ & Up</div>
+                        <div>★★★☆☆ & Up</div>
+                        <div>★★☆☆☆ & Up</div>
+
+                    </div>
+
+                </div>
+
+                <!-- SHOP TYPE -->
+                <div class="py-5">
+
+                    <h3 class="font-semibold mb-3">
+                        Shop Type
+                    </h3>
+
+                    <label class="flex gap-2 mb-2">
+                        <input type="checkbox">
+                        Shopee Mall
+                    </label>
+
+                    <label class="flex gap-2 mb-2">
+                        <input type="checkbox">
+                        Shopee Preferred
+                    </label>
+
+                    <label class="flex gap-2">
+                        <input type="checkbox">
+                        Fulfilled by Shopee
+                    </label>
+
+                </div>
+
+                <!-- Condition -->
+                <div class="pb-5 border-b border-gray-200">
+
+                    <h3 class="font-semibold mb-3 text-sm">
+                        Condition
+                    </h3>
+
+                    <div class="space-y-3 text-sm text-gray-700">
+
+                        <label class="flex items-center gap-2">
+                            <input type="checkbox">
+                            New
+                        </label>
+
+                        <label class="flex items-center gap-2">
+                            <input type="checkbox">
+                            Used
+                        </label>
+
+                    </div>
+                </div>
+                <!-- Payment Channel -->
+
+                <div class="pb-5 border-b border-gray-200">
+
+                    <h3 class="font-semibold mb-3 text-sm">
+                        Payment Channel
+                    </h3>
+
+                    <div class="space-y-3 text-sm text-gray-700">
+
+                        <label class="flex items-center gap-2">
+                            <input type="checkbox">
+                            COD
+                        </label>
+
+                        <label class="flex items-center gap-2">
+                            <input type="checkbox">
+                            Credit card/Debit Card
+                        </label>
+
+                        <label class="flex items-center gap-2">
+                            <input type="checkbox">
+                            Installment
+                        </label>
+                    </div>
+                </div>
+                <button class="w-full bg-[#ee4d2d] text-white py-2">
+
+                    CLEAR ALL
+
+                </button>
+
+
+            </aside>
+
+            <!-- Content -->
+            <main class="col-span-9">
+
+                <!-- SHOP BANNER -->
+
+                <!-- SHOP BANNER -->
+                <div class="bg-white p-4 mb-5">
+
+                    <h2 class="mb-4 text-lg">
+                        SHOPS RELATED TO
+                        <span id="shopCategoryTitle" class="text-[#ee4d2d]">
+                            "BAGS"
+                        </span>
+                    </h2>
+
+                    <div class="grid grid-cols-5 gap-4" id="shopBannerGrid">
+
+                        <!-- Shop 1 -->
+                        <div class="text-center">
+                            <img id="shopImage1" src="./assets/searchproducts/pasaya.jpeg"
+                                class="w-full h-40 object-cover border">
+
+                            <h3 id="shopName1" class="mt-2 font-medium">
+                                PASAYA
+                            </h3>
+
+                            <button class="mt-2 border border-[#ee4d2d] text-[#ee4d2d] px-4 py-1">
+                                Visit Shop
+                            </button>
+                        </div>
+
+                        <!-- Product 2 -->
+                        <div>
+                            <img id="shopImage2" src="./assets/searchproducts/bag1.jpeg"
+                                class="w-full h-40 object-cover border">
+
+                            <p id="shopName2" class="mt-2 text-sm">
+                                PASAYA Bag
+                            </p>
+
+                            <p id="shopPrice2" class="text-[#ee4d2d]">
+                                ฿990
+                            </p>
+                        </div>
+
+                        <!-- Product 3 -->
+                        <div>
+                            <img id="shopImage3" src="./assets/searchproducts/bag2.jpeg"
+                                class="w-full h-40 object-cover border">
+
+                            <p id="shopName3" class="mt-2 text-sm">
+                                PASAYA Bag
+                            </p>
+
+                            <p id="shopPrice3" class="text-[#ee4d2d]">
+                                ฿1390
+                            </p>
+                        </div>
+
+                        <!-- Product 4 -->
+                        <div>
+                            <img id="shopImage4" src="./assets/searchproducts/bag3.jpeg"
+                                class="w-full h-40 object-cover border">
+
+                            <p id="shopName4" class="mt-2 text-sm">
+                                PASAYA Bag
+                            </p>
+
+                            <p id="shopPrice4" class="text-[#ee4d2d]">
+                                ฿999
+                            </p>
+                        </div>
+
+                        <!-- Discount -->
+                        <div class="border border-[#ee4d2d] p-5 text-center">
+
+                            <h3 id="shopDiscount" class="text-4xl text-[#ee4d2d] font-bold">
+                                ฿1.3k
+                            </h3>
+
+                            <p class="text-[#ee4d2d]">
+                                Discount
+                            </p>
+
+                            <button class="mt-4 bg-[#ee4d2d] text-white px-5 py-2">
+                                Claim
+                            </button>
+
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!-- Sort Bar -->
+                <div class="bg-[#ededed] p-4 flex items-center gap-3 mb-5">
+
+                    <span class="text-gray-500">
+                        Sort By
+                    </span>
+
+                    <button class="bg-[#ee4d2d] text-white px-4 py-2">
+                        Relevance
+                    </button>
+
+                    <button class="bg-white px-4 py-2">
+                        Latest
+                    </button>
+
+                    <button class="bg-white px-4 py-2">
+                        Top Sales
+                    </button>
+
+                    <button class="bg-white px-4 py-2">
+                        Price
+                    </button>
+
+                    <div class="ml-auto flex items-center gap-3">
+
+                        <span class="text-sm">
+                            <span id="currentPage" class="text-[#ee4d2d] font-medium">
+                                1
+                            </span>/17
+                        </span>
+
+                        <div class="flex border border-gray-300">
+
+                            <button id="prevBtn"
+                                class="w-8 h-8 flex items-center justify-center bg-gray-100 text-gray-400">
+                                <i class="fa-solid fa-chevron-left text-xs"></i>
+                            </button>
+
+                            <button id="nextBtn"
+                                class="w-8 h-8 flex items-center justify-center bg-white hover:bg-gray-50">
+                                <i class="fa-solid fa-chevron-right text-xs"></i>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Product Grid -->
+                <div class="grid grid-cols-5 gap-4" id="productGrid">
+
+                </div>
+
+            </main>
+
+        </div>
+    </div>
+
+    <div class="border border-2 border-amber-600"></div>
+
+    <div id="footer"></div>
+
+    <script src="./js/footer.js"></script>
+    <script src="./js/searchresult.js"></script>
+
+
+
+    <!-- For Card -->
+    <script>
+        let page = 1;
+        const totalPages = 17;
+
+        const currentPage = document.getElementById("currentPage");
+        const prevBtn = document.getElementById("prevBtn");
+        const nextBtn = document.getElementById("nextBtn");
+
+        prevBtn.addEventListener("click", () => {
+            if (page > 1) {
+                page--;
+                currentPage.textContent = page;
+            }
+        });
+
+        nextBtn.addEventListener("click", () => {
+            if (page < totalPages) {
+                page++;
+                currentPage.textContent = page;
+            }
+        });
+    </script>
+</body>
+
+</html>

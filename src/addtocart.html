@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopee Shopping Cart</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body class="bg-[#f5f5f5] min-h-screen">
+
+    <!-- Top Navigation -->
+    <div class="bg-gradient-to-r from-[#ee4d2d] to-[#ff7337] text-white text-xs">
+        <div class="max-w-6xl mx-auto flex justify-between items-center px-3 py-2">
+
+            <div class="flex gap-2 sm:gap-4">
+                <span>Seller Centre</span>
+                <span>|</span>
+                <span>Start Selling</span>
+                <span>|</span>
+                <span>Download</span>
+                <span>|</span>
+                <span>Follow us on</span>
+                <i class="fab fa-facebook"></i>
+                <i class="fab fa-instagram"></i>
+            </div>
+
+            <div class="hidden sm:flex gap-4 items-center">
+                <span><i class="far fa-bell"></i> Notifications</span>
+                <span><i class="far fa-circle-question"></i> Help</span>
+                <details class="relative group">
+
+                    <summary class="flex items-center gap-1 cursor-pointer list-none whitespace-nowrap">
+
+                        <i class="fa-solid fa-globe"></i>
+                        <span>English</span>
+
+                        <i class="fa-solid fa-chevron-down text-xs transition-transform group-open:rotate-180"></i>
+
+                    </summary>
+
+                    <!-- Dropdown Menu -->
+                    <div class="absolute right-0 top-full mt-3 w-44 bg-white text-gray-800
+                    shadow-lg rounded-sm z-50 py-2">
+
+                        <!-- Arrow -->
+                        <div class="absolute -top-2 right-7 w-0 h-0
+                        border-l-8 border-l-transparent
+                        border-r-8 border-r-transparent
+                        border-b-8 border-b-white"></div>
+
+                        <a href="#" class="block px-4 py-2 text-[#ee4d2d] hover:bg-gray-100">
+                            English
+                        </a>
+
+                        <a href="#" class="block px-4 py-2 hover:bg-gray-100">
+                            Thailand
+                        </a>
+
+                    </div>
+
+                </details>
+                <span>Sign up</span>
+                <span>|</span>
+                <span>Log in</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Shopping Cart Header -->
+    <header class="bg-white border-b">
+        <div class="max-w-6xl mx-auto px-4 py-6">
+
+            <div class="flex flex-col md:flex-row items-center justify-between gap-5">
+
+                <div class="flex items-center gap-4">
+                    <a href="index.html" class="text-[#ee4d2d] text-3xl font-semibold">
+                        <i class="fas fa-shopping-bag"></i> Shopee
+                    </a>
+
+                    <div class="h-8 border-l border-[#ee4d2d]"></div>
+
+                    <h1 class="text-xl text-[#ee4d2d]">
+                        Shopping Cart
+                    </h1>
+                </div>
+
+                <!-- Search -->
+                <form action="searchresult.html" method="GET"
+                    class="flex w-full md:w-[50%] border-2 border-[#ee4d2d] h-11">
+
+                    <input type="search" name="search" placeholder="Search for products, brands and shops"
+                        class="flex-1 px-3 outline-none text-sm min-w-0">
+
+                    <button class="bg-[#ee4d2d] text-white px-8">
+                        <i class="fas fa-search"></i>
+                    </button>
+
+                </form>
+
+            </div>
+        </div>
+    </header>
+
+   <!-- Main Content -->
+    <main class="max-w-6xl mx-auto px-3 py-5">
+
+        <!-- Table Heading -->
+        <div class="bg-white rounded-sm shadow-sm mb-3 p-5">
+
+            <div class="grid grid-cols-12 items-center text-sm text-gray-500">
+
+                <div class="col-span-1 flex justify-center">
+                    <input type="checkbox" id="selectAll" class="w-5 h-5 accent-[#ee4d2d]">
+                </div>
+
+                <div class="col-span-5 text-gray-800">Product</div>
+                <div class="col-span-2 text-center">Unit Price</div>
+                <div class="col-span-2 text-center">Quantity</div>
+                <div class="col-span-1 text-center">Total Price</div>
+                <div class="col-span-1 text-center">Actions</div>
+
+            </div>
+        </div>
+
+        <!-- Shop -->
+        <div class="bg-white shadow-sm">
+
+            <!-- Shop Name -->
+            <div class="p-5 border-b flex items-center gap-3 text-sm">
+                <input type="checkbox" id="shopCheck" class="w-5 h-5 accent-[#ee4d2d]">
+
+                <span class="bg-red-600 text-white text-xs px-1 rounded">
+                    Mall
+                </span>
+
+                <span class="font-semibold">Big C Official Shop</span>
+
+                <i class="fas fa-comment-dots text-[#ee4d2d]"></i>
+            </div>
+
+            <!-- Dynamic Cart Products -->
+            <div id="cartItems"></div>
+
+            <!-- Voucher -->
+            <div class="px-5 py-5 flex items-center gap-4 text-sm">
+                <i class="fas fa-ticket text-[#ee4d2d]"></i>
+                <span>Up to ฿100 off voucher available</span>
+                <a href="#" class="text-blue-700">More Vouchers</a>
+            </div>
+
+        </div>
+
+
+        <!-- Platform Voucher -->
+        <div class="bg-white mt-7 shadow-sm">
+
+            <div class="flex justify-end items-center px-5 py-4 border-b gap-3">
+
+                <i class="fas fa-ticket text-[#ee4d2d]"></i>
+
+                <span class="font-semibold text-sm">
+                    Platform Voucher
+                </span>
+
+                <a href="#" class="text-blue-700 text-sm ml-auto">
+                    Select or enter code
+                </a>
+
+            </div>
+
+            <!-- Shopee Coins -->
+            <div class="flex justify-end items-center gap-3 px-5 py-4 border-b text-sm">
+
+                <input type="checkbox" disabled>
+
+                <span class="text-gray-300">
+                    <i class="fas fa-coins"></i> Shopee Coins
+                </span>
+
+                <span class="text-gray-500">
+                    No item selected
+                </span>
+
+                <span class="text-gray-400">-฿0</span>
+
+            </div>
+
+            <!-- CheckOut -->
+            <div class="p-5 flex flex-wrap items-center justify-between gap-4">
+
+                <div class="flex items-center gap-4 text-sm">
+
+                    <label class="flex items-center gap-2 cursor-pointer">
+                        <input type="checkbox" id="bottomSelectAll" class="w-5 h-5 accent-[#ee4d2d]">
+                        Select All (<span id="productCount">1</span>)
+                    </label>
+
+                    <button onclick="deleteProduct()" class="hover:text-[#ee4d2d]">
+                        Delete
+                    </button>
+
+                    <button class="text-[#ee4d2d]">
+                        Move to My Likes
+                    </button>
+
+                </div>
+
+                <div class="flex items-center gap-4">
+
+                    <div class="text-sm">
+                        Total (<span id="selectedCount">0</span> item):
+                        <span class="text-2xl text-[#ee4d2d] font-semibold">
+                            ฿<span id="grandTotal">0</span>
+                        </span>
+                    </div>
+
+                    <button onclick="checkout()"
+                        class="bg-[#ee4d2d] hover:bg-[#d73211] text-white px-8 py-3 rounded-sm text-sm">
+                        Check Out
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+        <div class="px-2 mt-8 sm:px-3">
+            <span clas="text-gray-500 font-bold text-sm sm:text-base">
+                YOU MAY ALSO LIKE
+            </span>
+        </div>
+
+        <div class="w-full max-w-8xl mx-auto px-2 sm:px-3 mt-4 sm:mt-5 mb-6 sm:mb-10">
+
+            <div class="bg-white shadow-lg">
+
+                <!-- Product Grid -->
+                <div id="productRecommendations"
+                    class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gap-0.5 bg-gray-200">
+                </div>
+
+            </div>
+        </div>
+
+        </div>
+    </main>
+    <div class="border border-2 border-amber-600"></div>
+    <div id="footer" class="max-w-7xl mx-auto px-3 py-5"></div>
+    <script src="./js/footer.js"></script>
+    <script src="./js/addtocart.js"></script>
+
+</body>
+
+</html>

@@ -44,8 +44,6 @@ try {
 }
 
 
-
-
 function renderProduct() {
     const originalPrice = product.discount
         ? product.price / (1 - product.discount / 100)
@@ -76,9 +74,9 @@ function renderProduct() {
     if (shopBadge) shopBadge.textContent = product.shop || "Mall";
     if (productName) productName.textContent = product.name;
 
-  if (productSold) {
-    productSold.textContent = product.sold ?? 0;
-}
+    if (productSold) {
+        productSold.textContent = product.sold ?? 0;
+    }
 
     if (productPrice) {
         productPrice.textContent = formatPrice(product.price);
@@ -109,7 +107,7 @@ function renderProduct() {
         return;
     }
 
-    
+
 
     mainImage.src = images[0];
     mainImage.alt = product.name;

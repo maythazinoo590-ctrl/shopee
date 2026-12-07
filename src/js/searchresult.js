@@ -1,150 +1,150 @@
 
 const products = [
 
-   {
-    id: 2,
-    name: " COS Oversized Quilted Crossbody Bag",
-    image: "./assets/searchproducts/b2.jpeg",
-    images: [
-        "./assets/searchproducts/b2.jpeg",
-        "./assets/bag/bag1.jpeg",
-        "./assets/bag/bag2.jpeg",
-        "./assets/bag/bag3.jpeg",
-        "./assets/bag/bag4.jpeg"
-    ],
-    price: 299,
-    rating: 4.8,
-    sold: "10k",
-    shop: "Preferred"
-},
-{
-    id: 3,
-    name: "Leather Bag",
-    image: "./assets/searchproducts/b3.jpeg",
-    images: [
-        "./assets/searchproducts/b3.jpeg",
-        "./assets/bag/bag5.jpeg",
-        "./assets/bag/bag6.jpeg",
-        "./assets/bag/bag7.jpeg",
-        "./assets/bag/bag8.jpeg"
-    ],
-    price: 399,
-    rating: 4.7,
-    sold: "8k",
-    shop: "Mall"
-},
-{
-    id: 4,
-    name: "Travel Bag",
-    image: "./assets/searchproducts/b4.jpeg",
-    images: [
-        "./assets/searchproducts/b4.jpeg",
-        "./assets/bag/bag9.jpeg",
-        "./assets/bag/bag10.jpeg",
-        "./assets/bag/bag11.jpeg",
-        "./assets/bag/bag12.jpeg"
-    ],
-    price: 499,
-    rating: 5.0,
-    sold: "12k",
-    shop: "Mall"
-},
-{
-    id: 5,
-    name: "Mini Bag",
-    image: "./assets/searchproducts/b5.jpeg",
-    images: [
-        "./assets/searchproducts/b5.jpeg",
-        "./assets/bag/bag13.jpeg",
-        "./assets/bag/bag14.jpeg",
-        "./assets/bag/bag15.jpeg",
-        "./assets/bag/bag16.jpeg"
-    ],
-    price: 159,
-    rating: 4.8,
-    sold: "5k",
-    shop: "Mall"
-},
-{
-    id: 6,
-    name: " Everyday Tote Bag ",
-    image: "./assets/searchproducts/b6.jpeg",
-    images: [
-        "./assets/searchproducts/b6.jpeg",
-        "./assets/bag/bag17.jpeg",
-        "./assets/bag/bag18.jpeg",
-        "./assets/bag/bag19.jpeg",
-        "./assets/bag/bag20.jpeg"
-    ],
-    price: 159,
-    rating: 4.8,
-    sold: "5k",
-    shop: "Mall"
-},
-{
-    id: 7,
-    name: " Anello Tote Bag",
-    image: "./assets/searchproducts/b7.jpeg",
-    images: [
-        "./assets/searchproducts/b7.jpeg",
-        "./assets/bag/bag21.jpeg",
-        "./assets/bag/bag22.jpeg",
-        "./assets/bag/bag23.jpeg",
-        "./assets/bag/bag24.jpeg"
-    ],
-    price: 200,
-    rating: 4.8,
-    sold: "10k",
-    shop: "Mall"
-},
-{
-    id: 8,
-    name: "Fixie Bicycle Messenger Bag",
-    image: "./assets/searchproducts/b8.jpeg",
-    images: [
-        "./assets/searchproducts/b8.jpeg",
-        "./assets/bag/bag25.jpeg",
-        "./assets/bag/bag26.jpeg",
-        "./assets/bag/bag27.jpeg",
-        "./assets/bag/bag28.jpeg"
-    ],
-    price: 100,
-    rating: 4.8,
-    sold: "5k",
-    shop: "Mall"
-},
-{
-    id: 9,
-    name: "Laptop and travel backpacks",
-    image: "./assets/searchproducts/b9.jpeg",
-    images: [
-        "./assets/searchproducts/b9.jpeg",
-        "./assets/bag/bag29.jpeg",
-        "./assets/bag/bag30.jpeg",
-        "./assets/bag/bag31.jpeg",
-        "./assets/bag/bag32.jpeg"
-    ],
-    price: 200,
-    rating: 4.8,
-    sold: "5k",
-    shop: "Mall"
-},
-{
-    id: 10,
-    name: "Crossbody or shoulder bag",
-    image: "./assets/searchproducts/b10.jpeg",
-    images: [
-        "./assets/searchproducts/b10.jpeg",
-        "./assets/bag/bag33.jpeg",
-        "./assets/bag/bag34.jpeg",
-        "./assets/bag/bag35.jpeg",
-        "./assets/bag/bag36.jpeg"
-    ],
-    price: 159,
-    rating: 4.8,
-    sold: "5k",
-    shop: "Mall"
-},
+    {
+        id: 2,
+        name: " COS Oversized Quilted Crossbody Bag",
+        image: "./assets/searchproducts/b2.jpeg",
+        images: [
+            "./assets/searchproducts/b2.jpeg",
+            "./assets/bag/bag1.jpeg",
+            "./assets/bag/bag2.jpeg",
+            "./assets/bag/bag3.jpeg",
+            "./assets/bag/bag4.jpeg"
+        ],
+        price: 299,
+        rating: 4.8,
+        sold: "10k",
+        shop: "Preferred"
+    },
+    {
+        id: 3,
+        name: "Leather Bag",
+        image: "./assets/searchproducts/b3.jpeg",
+        images: [
+            "./assets/searchproducts/b3.jpeg",
+            "./assets/bag/bag5.jpeg",
+            "./assets/bag/bag6.jpeg",
+            "./assets/bag/bag7.jpeg",
+            "./assets/bag/bag8.jpeg"
+        ],
+        price: 399,
+        rating: 4.7,
+        sold: "8k",
+        shop: "Mall"
+    },
+    {
+        id: 4,
+        name: "Travel Bag",
+        image: "./assets/searchproducts/b4.jpeg",
+        images: [
+            "./assets/searchproducts/b4.jpeg",
+            "./assets/bag/bag9.jpeg",
+            "./assets/bag/bag10.jpeg",
+            "./assets/bag/bag11.jpeg",
+            "./assets/bag/bag12.jpeg"
+        ],
+        price: 499,
+        rating: 5.0,
+        sold: "12k",
+        shop: "Mall"
+    },
+    {
+        id: 5,
+        name: "Mini Bag",
+        image: "./assets/searchproducts/b5.jpeg",
+        images: [
+            "./assets/searchproducts/b5.jpeg",
+            "./assets/bag/bag13.jpeg",
+            "./assets/bag/bag14.jpeg",
+            "./assets/bag/bag15.jpeg",
+            "./assets/bag/bag16.jpeg"
+        ],
+        price: 159,
+        rating: 4.8,
+        sold: "5k",
+        shop: "Mall"
+    },
+    {
+        id: 6,
+        name: " Everyday Tote Bag ",
+        image: "./assets/searchproducts/b6.jpeg",
+        images: [
+            "./assets/searchproducts/b6.jpeg",
+            "./assets/bag/bag17.jpeg",
+            "./assets/bag/bag18.jpeg",
+            "./assets/bag/bag19.jpeg",
+            "./assets/bag/bag20.jpeg"
+        ],
+        price: 159,
+        rating: 4.8,
+        sold: "5k",
+        shop: "Mall"
+    },
+    {
+        id: 7,
+        name: " Anello Tote Bag",
+        image: "./assets/searchproducts/b7.jpeg",
+        images: [
+            "./assets/searchproducts/b7.jpeg",
+            "./assets/bag/bag21.jpeg",
+            "./assets/bag/bag22.jpeg",
+            "./assets/bag/bag23.jpeg",
+            "./assets/bag/bag24.jpeg"
+        ],
+        price: 200,
+        rating: 4.8,
+        sold: "10k",
+        shop: "Mall"
+    },
+    {
+        id: 8,
+        name: "Fixie Bicycle Messenger Bag",
+        image: "./assets/searchproducts/b8.jpeg",
+        images: [
+            "./assets/searchproducts/b8.jpeg",
+            "./assets/bag/bag25.jpeg",
+            "./assets/bag/bag26.jpeg",
+            "./assets/bag/bag27.jpeg",
+            "./assets/bag/bag28.jpeg"
+        ],
+        price: 100,
+        rating: 4.8,
+        sold: "5k",
+        shop: "Mall"
+    },
+    {
+        id: 9,
+        name: "Laptop and travel backpacks",
+        image: "./assets/searchproducts/b9.jpeg",
+        images: [
+            "./assets/searchproducts/b9.jpeg",
+            "./assets/bag/bag29.jpeg",
+            "./assets/bag/bag30.jpeg",
+            "./assets/bag/bag31.jpeg",
+            "./assets/bag/bag32.jpeg"
+        ],
+        price: 200,
+        rating: 4.8,
+        sold: "5k",
+        shop: "Mall"
+    },
+    {
+        id: 10,
+        name: "Crossbody or shoulder bag",
+        image: "./assets/searchproducts/b10.jpeg",
+        images: [
+            "./assets/searchproducts/b10.jpeg",
+            "./assets/bag/bag33.jpeg",
+            "./assets/bag/bag34.jpeg",
+            "./assets/bag/bag35.jpeg",
+            "./assets/bag/bag36.jpeg"
+        ],
+        price: 159,
+        rating: 4.8,
+        sold: "5k",
+        shop: "Mall"
+    },
     { id: 11, name: "Black faux leather crescent hobo", image: "./assets/searchproducts/b11.jpeg", price: 200, rating: 4.8, sold: "11k" },
     { id: 12, name: "Sling shoulder bag", image: "./assets/searchproducts/b12.jpeg", price: 250, rating: 4.8, sold: "5k" },
     { id: 13, name: "Minimalist canvas messenger bag", image: "./assets/searchproducts/b13.jpeg", price: 200, rating: 4.8, sold: "5k" },
@@ -546,37 +546,70 @@ function openProductDetail(productId) {
 // Get Product Grid
 const productGrid = document.getElementById("productGrid");
 
-// Get Search Keyword from URL
+// Get Search Keyword and Category from URL
 const searchParams = new URLSearchParams(window.location.search);
-const searchKeyword = (searchParams.get("search") || "").trim().toLowerCase();
+
+const searchKeyword = (searchParams.get("search") || "")
+    .trim().toLowerCase();
+
+const selectedCategory = (searchParams.get("category") || "")
+    .trim().toLowerCase();
 
 // Filter Products
 
+
 function getFilteredProducts() {
-    if (!searchKeyword) {
-        return products;
-    }
 
     const searchWords = {
         cloth: ["cloth", "clothes", "clothing", "shirt", "dress", "fashion"],
         clothes: ["cloth", "clothes", "clothing", "shirt", "dress", "fashion"],
         clothing: ["cloth", "clothes", "clothing", "shirt", "dress", "fashion"],
         dress: ["dress", "cloth", "clothes", "clothing", "fashion"],
+
         bag: ["bag", "bags", "backpack", "tote", "crossbody", "shoulder"],
+        bags: ["bag", "bags", "backpack", "tote", "crossbody", "shoulder"],
+
         shoe: ["shoe", "shoes", "sneaker", "sneakers", "footwear"],
         shoes: ["shoe", "shoes", "sneaker", "sneakers", "footwear"],
+
         phone: ["phone", "mobile", "smartphone"],
         beauty: ["beauty", "makeup", "cosmetic", "skincare"]
     };
 
-    const keywords = searchWords[searchKeyword] || [searchKeyword];
-
     return products.filter(product => {
-        const productName = product.name.toLowerCase();
 
-        return keywords.some(keyword =>
-            productName.includes(keyword)
-        );
+        const productName = (product.name || "").toLowerCase();
+
+        // Search condition
+        const keywords = searchKeyword
+            ? (searchWords[searchKeyword] || [searchKeyword])
+            : [];
+
+        const matchesSearch =
+            !searchKeyword ||
+            keywords.some(keyword => productName.includes(keyword));
+
+        // Category condition
+        const id = Number(product.id);
+
+        let productCategory = (product.category || "").toLowerCase();
+
+        // Fallback for existing product IDs
+        if (!productCategory) {
+            if (id >= 1 && id <= 30) {
+                productCategory = "bags";
+            } else if (id >= 31 && id <= 50) {
+                productCategory = "women-clothes";
+            } else if (id >= 51 && id <= 71) {
+                productCategory = "shoes";
+            }
+        }
+
+        const matchesCategory =
+            !selectedCategory ||
+            productCategory === selectedCategory;
+
+        return matchesSearch && matchesCategory;
     });
 }
 

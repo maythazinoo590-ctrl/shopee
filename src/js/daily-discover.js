@@ -129,7 +129,7 @@ const dailyDiscoverProducts = [
     },
     {
         image: "./assets/products/hoodie.jpeg",
-        banner: "/img/promotion.webp",
+        banner: "./assets/products/promotion.webp",
         discount: "-65%",
         badge: "Mall",
         name: "Brown, coffee-colored Stay Humble zip-up hoodie",
@@ -301,8 +301,8 @@ const dailyDiscoverProducts = [
 
 // DISPLAY DAILY DISCOVER PRODUCTS
 
-function displayDailyDiscover() {
 
+function displayDailyDiscover() {
     const container = document.getElementById("dailyDiscoverProducts");
 
     if (!container) {
@@ -310,18 +310,17 @@ function displayDailyDiscover() {
         return;
     }
 
-    container.innerHTML = dailyDiscoverProducts.map(product => {
-
+    container.innerHTML = dailyDiscoverProducts.map((product, index) => {
         const badge = product.badge
             ? `<span class="border border-[#ee4d2d] text-white text-xs px-1 ${
                 product.badge === "Mall" ? "bg-red-700" : "bg-[#ee4d2d]"
             }">${product.badge}</span>`
             : "";
 
-        const tags = product.tags.length
+        const tags = product.tags?.length
             ? `<div class="flex flex-wrap gap-1 mt-2">
                 ${product.tags.map(tag => `
-                    <span class="border border-[#ee4d2d] text-[#ee4d2d] text-[10px] sm:text-xs p-1 rounded-sm line-clamp-1">
+                    <span class="border border-[#ee4d2d] text-[#ee4d2d] text-[10px] sm:text-xs p-1 rounded-sm">
                         ${tag}
                     </span>
                 `).join("")}
@@ -335,34 +334,23 @@ function displayDailyDiscover() {
             : "";
 
         return `
-            <div class="bg-white group cursor-pointer
-                border border-transparent hover:border-[#ee4d2d]
-                relative">
+            <div onclick="openDailyProduct(${index})"
+                class="bg-white group cursor-pointer border border-transparent hover:border-[#ee4d2d] relative">
 
-                <!-- Product Image -->
                 <div class="relative overflow-hidden">
-
                     <img src="${product.image}"
                         alt="${product.name}"
                         onerror="this.style.display='none'"
-                        class="w-full aspect-square object-cover
-                        transition-transform duration-300
-                        group-hover:scale-105">
+                        class="w-full aspect-square object-cover transition-transform duration-300 group-hover:scale-105">
 
                     ${banner}
 
-                    <!-- Discount -->
-                    <span class="absolute top-0 right-0 z-20
-                        bg-[#ee4d2d]/80 text-white
-                        text-xs px-2 py-1">
+                    <span class="absolute top-0 right-0 z-20 bg-[#ee4d2d]/80 text-white text-xs px-2 py-1">
                         ${product.discount}
                     </span>
-
                 </div>
 
-                <!-- Product Details -->
                 <div class="p-2">
-
                     <div class="line-clamp-2 text-sm text-gray-700">
                         ${badge}
                         ${product.name}
@@ -371,7 +359,6 @@ function displayDailyDiscover() {
                     ${tags}
 
                     <div class="flex justify-between items-center gap-1 mt-3">
-
                         <span class="text-[#ee4d2d] text-sm sm:text-base">
                             ${product.price}
                         </span>
@@ -379,29 +366,56 @@ function displayDailyDiscover() {
                         <span class="text-[10px] sm:text-xs text-gray-500 whitespace-nowrap">
                             ${product.sold}
                         </span>
-
                     </div>
-
                 </div>
 
-                <!-- Find Similar -->
-                <div class="absolute top-full left-0 w-full
-                    bg-[#ee4d2d] text-white text-center
-                    py-2 text-sm z-30
-                    opacity-0 invisible
-                    group-hover:opacity-100
-                    group-hover:visible
-                    transition-all duration-200">
-
+                <div class="absolute top-full left-0 w-full bg-[#ee4d2d] text-white text-center py-2 text-sm z-30 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
                     Find Similar
-
                 </div>
-
             </div>
         `;
-
     }).join("");
 }
+
+// CLICK PRODUCT
+function openDailyProduct(index) {
+    const selected = dailyDiscoverProducts[index];
+
+    if (!selected) return;
+
+    // Convert price string, e.g. ฿21,999 to number
+    const price = Number(
+        String(selected.price).replace(/[฿,]/g, "")
+    ) || 0;
+
+    const product = {
+        id: 4001 + index,
+        name: selected.name,
+        shop: selected.badge || "Shopee Store",
+        price: price,
+        discount: Number(
+            String(selected.discount).replace(/[^0-9.]/g, "")
+        ) || 0,
+        sold: selected.sold,
+        rating: 4.8,
+        image: selected.image,
+        images: [selected.image],
+        description: selected.name,
+        badges: selected.tags || []
+    };
+
+    localStorage.setItem("selectedProduct", JSON.stringify(product));
+
+    window.location.href = `product-detail.html?id=${product.id}`;
+}
+
+// LOAD PRODUCTS
+if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", displayDailyDiscover);
+} else {
+    displayDailyDiscover();
+}
+
 
 
 // LOAD PRODUCTS

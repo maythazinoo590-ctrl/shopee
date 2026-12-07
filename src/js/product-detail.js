@@ -499,11 +499,14 @@ function renderProductShelves() {
     const recommendations =
         document.getElementById("productRecommendations");
 
-    const slider =
+    const flashSlider =
         document.getElementById("flashSlider");
 
-    if (!recommendations || !slider) {
-        console.error("Product shelf elements not found!");
+    console.log("productRecommendations:", recommendations);
+    console.log("flashSlider:", flashSlider);
+
+    if (!recommendations || !flashSlider) {
+        console.error("Missing shelf element!");
         return;
     }
 
@@ -601,14 +604,11 @@ function changeQuantity(amount) {
     }
 }
 
-
 function addToCart() {
     let cart = [];
 
     try {
-        cart = JSON.parse(
-            localStorage.getItem("cart") || "[]"
-        );
+        cart = JSON.parse(localStorage.getItem("cart") || "[]");
     } catch (error) {
         alert("Unable to read your cart.");
         return;
@@ -618,16 +618,19 @@ function addToCart() {
         cart = [];
     }
 
-    const quantityInput = document.getElementById("quantity");
+    // Get current product
+    const currentProduct = product;
 
-    const quantity = Math.max(
-        1,
-        Number(quantityInput?.value || 1)
-    );
+    if (!currentProduct || !currentProduct.id) {
+        alert("Product not found!");
+        return;
+    }
+
+    const quantityInput = document.getElementById("quantity");
+    const quantity = Math.max(1, Number(quantityInput?.value || 1));
 
     const existingItem = cart.find(item =>
-        Number(item.id) === Number(shelfCurrentProduct.id) &&
-        item.name === shelfCurrentProduct.name
+        Number(item.id) === Number(currentProduct.id)
     );
 
     if (existingItem) {
@@ -635,20 +638,19 @@ function addToCart() {
             Number(existingItem.quantity || 0) + quantity;
     } else {
         cart.push({
-            id: shelfCurrentProduct.id,
-            name: shelfCurrentProduct.name,
-            price: shelfCurrentProduct.price,
-            image: shelfCurrentProduct.image,
+            id: currentProduct.id,
+            name: currentProduct.name,
+            price: Number(currentProduct.price),
+            image: currentProduct.image,
             quantity: quantity
         });
     }
 
     localStorage.setItem("cart", JSON.stringify(cart));
 
-    // Update Header Cart Count
     updateCartCount();
 
-    alert(`${shelfCurrentProduct.name} added to cart`);
+    alert(currentProduct.name + " added to cart!");
 }
 
 
